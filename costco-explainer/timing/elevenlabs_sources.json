@@ -1,0 +1,9 @@
+{
+  "flow": "https://elevenlabs.io/app/flows/x7ww0b6jDKustKuU6yBy",
+  "voice": {"id": "8Ilp640GtgxrL0NkxiUv", "name": "Steven - Warm Explainer & Narrator", "model": "eleven_v4"},
+  "note": "Download each take from the flow (or the TTS history) and save as audio/vo/sceneN.mp3. Scene 2 was sent with a leading [slowly] delivery tag (not spoken).",
+  "history_items": {
+    "1": "ikPV7oLXvELnnuQ84WEs", "2": "MSgT7jpSKfHSDxiTRpaw", "3": "KQFSF76Up5fwbFw2yo0c",
+    "4": "saPcKpwOo92npJuZxlvr", "5": "VTIsdSayNtTGn082uvRx", "6": "VLPaN9pZPB1PI6LWBybn"
+  }
+}

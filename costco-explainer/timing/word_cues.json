@@ -1,0 +1,6 @@
+{
+  "_note": "Scene 1 paragraph starts taken from ElevenLabs word timestamps (seconds from start of scene audio).",
+  "1": {"para_starts": [0.0, 6.36, 12.96, 24.8, 30.92],
+        "words": {"sixty-five": 4.84, "cart": 9.28, "nearly six billion": 21.73, "two cents": 27.84,
+                  "three-hundred-billion": 33.52, "paywall": 39.68}}
+}
