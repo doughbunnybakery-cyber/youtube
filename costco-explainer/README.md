@@ -27,9 +27,8 @@ edited and re-rendered.
   See the flow linked in `timing/elevenlabs_sources.json`.
 - The text sent to ElevenLabs is exactly `narration/sceneN.txt`. Scene 2's take had a leading
   `[slowly]` delivery tag, which isn't spoken.
-- **The MP3s aren't in the repo yet.** Downloading them from inside the build container was
-  blocked. To add them, download each take from the flow and save it as
-  `audio/vo/scene1.mp3` … `scene6.mp3`, then run `./build.sh`. Until then, the soundtrack is music only.
+- The MP3s live in `audio/vo/scene1.mp3` … `scene6.mp3`. They aren't committed (audio is
+  gitignored), so in a fresh checkout, download them from the flow again, then run `./build.sh`.
 
 ## Runtime: 7:04, short of the 8–9 minute target
 
@@ -63,8 +62,8 @@ No filler or long pauses were added. Ways to reach 8+ minutes without padding:
       are scene 2's last paragraph (supplier/trucks), scene 3's pallet lanes (warehouse forklifts),
       and scene 4's first paragraph (shoppers with carts). Use clips you have a license for, and
       don't use footage that shows Costco's logo or store unless the license covers that.
-- [ ] **Scene 3's VO is exactly 90.00 s.** Listen to the end and confirm the last sentence
-      (“…is part of the explanation.”) isn't cut off.
+- [ ] **Scene 3's VO is exactly 90.00 s.** It ends on about 0.25 s of silence, so it doesn't
+      look cut off, but listen to the last sentence (“…is part of the explanation.”) to be sure.
 - [ ] **Caption timing:** scene 1 is timed from word timestamps. Scenes 2–6 are estimated by
       character count. For exact sync, upload `output/transcript.txt` to YouTube and use its
       auto-sync, or re-align once the MP3s are local.
