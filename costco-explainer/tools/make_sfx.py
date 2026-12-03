@@ -64,9 +64,9 @@ def punch(st):
     for x in st:
         x = x / (np.max(np.abs(x)) + 1e-9)
         envf = filt(np.abs(x), "low", 30); envs = filt(np.abs(x), "low", 4)
-        x = x * (1 + 2.5 * np.clip(envf - envs, 0, None) / (np.max(envf) + 1e-9))   # transient shaper
-        x = x + .55 * filt(x, "band", [1800, 5000]) + .35 * np.tanh(4 * filt(x, "low", 200))  # presence + low harmonics
-        out.append(np.tanh(2.2 * x / (np.max(np.abs(x)) + 1e-9)))                  # saturation
+        x = x * (1 + 1.2 * np.clip(envf - envs, 0, None) / (np.max(envf) + 1e-9))   # transient shaper
+        x = x + .28 * filt(x, "band", [1800, 5000]) + .22 * np.tanh(3 * filt(x, "low", 200))  # presence + low harmonics
+        out.append(np.tanh(1.3 * x / (np.max(np.abs(x)) + 1e-9)))                  # saturation
     return np.array(out)
 def save(name, st, peak=.95):
     st = punch(st)
