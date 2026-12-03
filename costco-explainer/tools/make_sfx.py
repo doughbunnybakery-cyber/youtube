@@ -1,5 +1,5 @@
 """Synthesize a small library of original sound effects (no samples, nothing licensed).
-Writes 48 kHz mono WAVs to audio/sfx/: pop, tick, whoosh, ding, sparkle, buzz, stamp, coin.
+Writes 48 kHz mono WAVs to audio/sfx/: pop, tick, whoosh, ding, sparkle, buzz, stamp, coin, print.
 Usage: python3 tools/make_sfx.py"""
 import pathlib, wave
 import numpy as np
@@ -59,4 +59,8 @@ slap = env(lowpass(rng.standard_normal(int(0.12 * SR)), 0.35), d=0.03)
 save("stamp", mix((0, thump), (0, slap * 0.7)))
 # coin: two bright quick tones
 save("coin", mix((0, tone(1976, 0.12, 0.05)), (0.07, tone(2637, 0.4, 0.12))), peak=0.6)
+# print: thermal-printer line feed: short buzzy motor burst with a click at the end
+pm = np.sign(np.sin(2 * np.pi * 95 * t(0.11))) * 0.5 + lowpass(rng.standard_normal(int(0.11 * SR)), 0.3)
+pm *= np.minimum(1, t(0.11) / 0.01) * np.minimum(1, (0.11 - t(0.11)) / 0.02)
+save("print", mix((0, lowpass(pm, 0.25)), (0.1, 0.6 * tone(2600, 0.03, 0.006))), peak=0.5)
 print("wrote", sorted(p.name for p in OUT.glob("*.wav")))

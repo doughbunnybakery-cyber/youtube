@@ -2,65 +2,280 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Short 01 — style test</title>
+<title>Short 01 — receipt world</title>
+<!--
+  Short 01 v2: "How many Costco trips cover the $65 fee?" Native 9:16, 1x speed, original VO.
+  Built to bang-motion rules: one continuous world (a cutting mat with two printing receipts) that the
+  camera travels through, no slides; at most two text levels; moving background; every frame is a pure
+  function of time (window.seek), so the render is deterministic. Style brief: short01_brief.md.
+  Preview: open this file (?t=SECONDS in long-form time, ?play to play from there).
+-->
 <style>
+  @font-face { font-family: "Fraunces"; font-weight: 600; src: url(fonts/fraunces-latin-600-normal.woff2) format("woff2"); }
+  @font-face { font-family: "Fraunces"; font-weight: 900; src: url(fonts/fraunces-latin-900-normal.woff2) format("woff2"); }
+  @font-face { font-family: "Caveat"; font-weight: 700; src: url(fonts/caveat-latin-700-normal.woff2) format("woff2"); }
   :root {
-    --bg: #F4EFE6; --ink: #1E2533; --muted: #5E6573; --line: #D9D1C3;
-    --blue: #2D5BA8; --blue-soft: #DCE6F5; --red: #C8433A; --red-soft: #F6DCD8;
-    --green: #2F8F5B; --green-soft: #D8EEDF; --amber: #D9921F; --card: #FFFFFF;
+    --mat: #1F2B40; --mat-2: #2A3A55; --line: rgba(220, 232, 255, .07); --line-2: rgba(220, 232, 255, .14);
+    --paper: #FFFDF7; --ink: #23262D; --ink-soft: #7B7F88;
+    --cream: #F7E8C6; --green: #45C486; --red: #FF6A5C; --amber: #FFC24B; --stamp: #E0473F;
   }
-  html, body { margin: 0; background: #111; }
-  #frame { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--bg); }
-  #stage { transform-origin: 50% 42%;
-    position: relative; width: 1080px; height: 1920px; overflow: hidden;
-    background: var(--bg); color: var(--ink);
-    font-family: "Inter", "Liberation Sans", sans-serif; font-feature-settings: "tnum" 1;
+  html, body { margin: 0; background: #0c1018; }
+  #frame { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--mat); }
+  #world { position: absolute; left: 0; top: 0; width: 2000px; height: 2800px; transform-origin: 0 0; }
+  .abs { position: absolute; }
+  #mat {
+    position: absolute; left: -600px; top: -900px; width: 3200px; height: 4400px;
+    background:
+      repeating-linear-gradient(0deg, var(--line-2) 0 3px, transparent 3px 400px),
+      repeating-linear-gradient(90deg, var(--line-2) 0 3px, transparent 3px 400px),
+      repeating-linear-gradient(0deg, var(--line) 0 2px, transparent 2px 80px),
+      repeating-linear-gradient(90deg, var(--line) 0 2px, transparent 2px 80px),
+      radial-gradient(ellipse at 45% 40%, var(--mat-2), var(--mat) 70%);
   }
-  .item { position: absolute; box-sizing: border-box; }
-  .h1 { font-size: 84px; font-weight: 800; letter-spacing: -1.5px; line-height: 1.08; }
-  .h2 { font-size: 62px; font-weight: 750; letter-spacing: -1px; line-height: 1.12; }
-  .h3 { font-size: 46px; font-weight: 700; line-height: 1.2; }
-  .body { font-size: 40px; font-weight: 500; line-height: 1.35; }
-  .muted { color: var(--muted); }
-  .center { text-align: center; }
-  .chapter { font-size: 24px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); }
-  .tag {
-    font-size: 22px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase;
-    padding: 10px 20px; border-radius: 999px; background: var(--amber); color: #fff;
-  }
-  .source { font-size: 26px; color: var(--muted); font-weight: 500; }
-  .card {
-    background: var(--card); border-radius: 28px; padding: 36px 44px;
-    box-shadow: 0 10px 30px rgba(30, 37, 51, .10), 0 2px 6px rgba(30, 37, 51, .06);
-  }
-  .pill { display: inline-block; padding: 14px 26px; border-radius: 18px; font-weight: 700; font-size: 34px; }
-  .receipt {
-    background: #fff; border-radius: 10px; padding: 40px 44px; font-family: "JetBrains Mono", monospace;
-    box-shadow: 0 10px 30px rgba(30, 37, 51, .12);
-    -webkit-mask: radial-gradient(14px at 50% 100%, transparent 98%, #000) 50% 100% / 40px 100% repeat-x;
-  }
-  .receipt .row { display: flex; justify-content: space-between; font-size: 32px; padding: 10px 0; }
-  .receipt hr { border: none; border-top: 3px dashed var(--line); margin: 14px 0; }
-  .bigchip { display: flex; align-items: center; justify-content: center; text-align: center;
-    border-radius: 26px; font-size: 38px; font-weight: 750; line-height: 1.15; padding: 20px; }
-  .strike { position: relative; }
-  .x { color: var(--red); font-weight: 900; }
-  .ok { color: var(--green); font-weight: 900; }
+  .ruler { position: absolute; font: 600 30px "JetBrains Mono", monospace; color: rgba(220, 232, 255, .22); }
+  /* receipt */
+  .paperwrap { position: absolute; filter: drop-shadow(0 18px 24px rgba(0, 0, 0, .35)); }
+  .paper { position: absolute; left: 0; bottom: 0; width: 640px; background: var(--paper);
+    clip-path: inset(-40px -600px 0 -600px); }
+  .content { position: absolute; left: 0; top: 0; width: 640px; }
+  .zig { position: absolute; left: 0; top: -22px; width: 640px; height: 24px; }
+  .row { position: absolute; left: 44px; right: 44px; height: 80px; display: flex; align-items: center;
+    justify-content: space-between; font: 500 40px "JetBrains Mono", monospace; color: var(--ink); white-space: nowrap; }
+  .row.c { justify-content: center; }
+  .row.hd { font-weight: 800; letter-spacing: 2px; }
+  .row.sm { font-size: 34px; color: var(--ink-soft); justify-content: center; letter-spacing: 3px; }
+  .row.dash::after { content: ""; flex: 1; border-top: 4px dashed #CFC8B8; }
+  .row.big { font-weight: 800; font-size: 54px; }
+  .row.fee { color: #C8433A; }
+  .row.pos { color: #1F8A57; }
+  .row.neg { color: #C8433A; }
+  .tally { position: absolute; font: 700 64px "Caveat", cursive; color: var(--cream); white-space: nowrap; }
+  .printer { position: absolute; width: 760px; height: 190px; border-radius: 34px;
+    background: linear-gradient(180deg, #3C4250 0%, #2B303B 40%, #20242D 100%);
+    box-shadow: 0 30px 40px rgba(0, 0, 0, .45), inset 0 3px 0 rgba(255, 255, 255, .12); }
+  .printer .slot { position: absolute; left: 50px; right: 50px; top: 22px; height: 18px; border-radius: 9px; background: #0B0D12; }
+  .printer .led { position: absolute; right: 54px; bottom: 44px; width: 22px; height: 22px; border-radius: 50%; background: #1d3b2b; }
+  .printer .brand { position: absolute; left: 54px; bottom: 34px; font: 600 30px "JetBrains Mono", monospace; color: rgba(255, 255, 255, .32); letter-spacing: 4px; }
+  /* text in the world */
+  .huge { font: 900 300px/1 "Fraunces", serif; color: var(--cream); letter-spacing: -6px; white-space: nowrap; }
+  .hand { font: 700 72px/1.05 "Caveat", cursive; color: var(--cream); white-space: nowrap; }
+  .stamp { font: 900 150px/1 "Fraunces", serif; color: var(--stamp); letter-spacing: 2px; white-space: nowrap;
+    padding: 26px 50px 34px; border: 14px solid var(--stamp); border-radius: 28px; mix-blend-mode: normal; }
+  .tag { display: flex; align-items: center; gap: 22px; padding: 26px 46px 30px; border-radius: 26px;
+    font: 900 104px/1 "Fraunces", serif; white-space: nowrap; box-shadow: 0 16px 30px rgba(0, 0, 0, .35); }
+  .tag.yes { background: var(--green); color: #0F2E1F; }
+  .tag.no { background: var(--red); color: #3A0E0A; }
+  /* screen space layers over the world */
+  #lamp, #grain, #vig { position: absolute; inset: 0; pointer-events: none; }
+  #lamp { mix-blend-mode: soft-light; }
+  #vig { background: radial-gradient(ellipse at 50% 46%, transparent 55%, rgba(5, 8, 14, .55) 100%); }
+  #grain { opacity: .16; mix-blend-mode: overlay; }
 </style>
 </head>
 <body>
-<div id="frame"><div id="stage"></div></div>
-<script src="timeline.js"></script>
-<script src="engine.js"></script>
-<script src="short01.js"></script>
+<div id="frame">
+  <div id="world">
+    <div id="mat"></div>
+  </div>
+  <div id="lamp"></div>
+  <svg id="grain" width="1080" height="1920"><filter id="gf" x="0" y="0" width="100%" height="100%">
+    <feTurbulence id="turb" type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="1"/>
+    <feColorMatrix type="saturate" values="0"/></filter><rect width="1080" height="1920" filter="url(#gf)"/></svg>
+  <div id="vig"></div>
+</div>
 <script>
-  // Preview controls: ?t=SECONDS to jump; ?play to play in real time.
+(function () {
+  // ---------- time ----------
+  // Long-form time t -> L = seconds into the scene-5 voiceover. The Short spans L 4.45 .. 31.85.
+  const VO = 290.88;
+  // Word/sentence cues in the VO (L seconds), snapped to the real audio.
+  const C = { say: 4.61, ten: 5.2, seven: 8.36, sevenTrips: 8.75, seventy: 10.0, ahead: 11.34, fiveAhead: 12.8,
+              fee: 14.1, three: 15.85, threeTrips: 16.4, thirty: 17.9, short: 18.91, stillShort: 20.0,
+              imag: 21.23, imaginary: 21.6, but: 25.87, easyYes: 28.9, badDeal: 30.3, end: 31.64 };
+
+  const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+  const io = (x) => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+  const out = (x) => 1 - Math.pow(1 - clamp(x), 3);
+  const back = (x) => { x = clamp(x); const c = 1.9; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+  const world = document.getElementById("world");
+  const el = (html, x, y, parent = world) => {
+    const d = document.createElement("div"); d.className = "abs"; d.style.left = x + "px"; d.style.top = y + "px";
+    d.innerHTML = html; parent.appendChild(d); return d.firstElementChild && d.children.length === 1 && !d.firstElementChild.classList.contains("abs") ? d : d;
+  };
+  const SFX = (window.SFX = []);
+  const sfx = (L, name, db) => SFX.push({ t: VO + L, name, db });
+
+  // ---------- the mat: ruler numbers so camera moves read as travel ----------
+  for (let i = 0; i < 6; i++) el(`<div class="ruler">${i * 5}</div>`, 8 + i * 400, -10);
+  for (let i = 0; i < 8; i++) el(`<div class="ruler">${i * 5}</div>`, -50, 6 + i * 400);
+
+  // ---------- receipts ----------
+  const ROW = 80, PAD = 40, PRINT = 0.16;
+  function receipt(cx, slotY, rows, name) {
+    const wrap = el(`<div class="paperwrap"><div class="paper"><div class="content">
+        <svg class="zig" viewBox="0 0 640 24" preserveAspectRatio="none"><path fill="#FFFDF7"
+        d="M0 24 ${Array.from({ length: 33 }, (_, k) => `L${k * 20} ${k % 2 ? 4 : 22}`).join(" ")} L640 24Z"/></svg>
+        ${rows.map((r, i) => `<div class="row ${r.cls || ""}" style="top:${PAD + i * ROW}px">${r.html}</div>`).join("")}
+      </div></div></div>`, cx - 320, slotY);
+    const paper = wrap.querySelector(".paper");
+    const pr = el(`<div class="printer"><div class="slot"></div><div class="led"></div><div class="brand">${name}</div></div>`, cx - 380, slotY - 30);
+    const led = pr.querySelector(".led");
+    rows.forEach((r) => { if (r.t > 4.45) sfx(r.t, "print", -24); });
+    return {
+      rows, cx, slotY, wrap, paper, led,
+      height(L) { return PAD + 40 + rows.reduce((h, r) => h + ROW * clamp((L - r.t) / PRINT), 0); },
+      rowY(i, L) { return slotY - this.height(L) + PAD + i * ROW; },   // world y of row i's top
+      update(L) {
+        const H = this.height(L), busy = rows.some((r) => L > r.t && L < r.t + PRINT + .05);
+        paper.style.height = H + "px";
+        paper.style.transform = busy ? `translateX(${Math.sin(L * 190) * 1.5}px)` : "";
+        led.style.background = busy ? "#5CF0A0" : "#1d3b2b"; led.style.boxShadow = busy ? "0 0 18px #5CF0A0" : "none";
+      },
+    };
+  }
+  const R = (t, l, r, cls) => ({ t, html: r == null ? l : `<span>${l}</span><span>${r}</span>`, cls });
+  // Receipt A: seven trips. Header rows are already printed when the Short opens.
+  const A = receipt(440, 1640, [
+    R(0, "SHOPPER 1", null, "hd c"), R(0.2, "HYPOTHETICAL", null, "sm"), R(0.4, "", null, "dash"),
+    R(C.ten, "TRIP 1", "SAVED $10"),
+    ...[2, 3, 4, 5, 6, 7].map((k, j) => R(C.sevenTrips + j * 0.19, `TRIP ${k}`, "SAVED $10")),
+    R(C.seventy - 0.25, "", null, "dash"),
+    R(C.seventy, "SAVED", "$70", "big"),
+    R(12.05, "FEE", "−$65", "fee"),
+    R(C.fiveAhead - 0.15, "NET", "+$5", "big pos"),
+  ], "TILL 01");
+  // Receipt B: three trips.
+  const B = receipt(1420, 1640, [
+    R(0, "SHOPPER 2", null, "hd c"), R(0.2, "HYPOTHETICAL", null, "sm"), R(0.4, "", null, "dash"),
+    ...[1, 2, 3].map((k, j) => R(C.threeTrips + .1 + j * 0.22, `TRIP ${k}`, "SAVED $10")),
+    R(C.thirty - 0.25, "", null, "dash"),
+    R(C.thirty, "SAVED", "$30", "big"),
+    R(19.15, "FEE", "−$65", "fee"),
+    R(C.stillShort - 0.1, "NET", "−$35", "big neg"),
+  ], "TILL 02");
+
+  // ---------- annotations living on the mat ----------
+  const anims = [];   // {node, at, kind, until, x, y, follow?}
+  function anno(html, x, y, at, opt = {}) {
+    const d = el(html, x, y); d.style.opacity = 0;
+    anims.push({ node: d, at, until: opt.until ?? 99, kind: opt.kind || "blur", follow: opt.follow, x, y, rot: opt.rot || 0, center: opt.center });
+    return d;
+  }
+  // handwritten running tallies beside each trip row (they ride up with the paper)
+  const tallies = [];
+  function tally(rc, i, text, color) {
+    const d = el(`<div class="tally" style="color:${color || "var(--cream)"}">${text}</div>`, 0, 0);
+    d.style.opacity = 0; tallies.push({ d, rc, i, at: rc.rows[i].t + .12 });
+  }
+  [3, 4, 5, 6, 7, 8, 9].forEach((i, k) => tally(A, i, `$${(k + 1) * 10}`));
+  [3, 4, 5].forEach((i, k) => tally(B, i, `$${(k + 1) * 10}`));
+  [3, 4, 5, 6, 7, 8, 9].forEach((i) => sfx(A.rows[i].t + .12, "pop", -30));
+  [3, 4, 5].forEach((i) => sfx(B.rows[i].t + .12, "pop", -30));
+
+  // beat 1: the big $10
+  const ten = anno(`<div class="huge" style="color:var(--green)">$10</div>`, 140, 790, C.ten - .05, { kind: "pop", until: C.seven - .05 });
+  const tenNote = anno(`<div class="hand">on stuff you’d buy anyway</div>`, 120, 1105, C.ten + .9, { until: C.seven - .05 });
+  sfx(C.ten + .05, "coin", -15); sfx(C.seven - .1, "whoosh", -20);
+  // marker loops drawn around totals
+  function loop(rc, i, color, at) {
+    const svg = `<svg width="700" height="150" viewBox="0 0 700 150" style="overflow:visible"><path pathLength="1" d="M60 20 C 260 -6, 560 4, 660 40 C 712 64, 690 124, 560 136 C 380 152, 120 150, 40 120 C -6 98, 10 40, 120 18"
+        fill="none" stroke="${color}" stroke-width="9" stroke-linecap="round" stroke-dasharray="1" stroke-dashoffset="1"/></svg>`;
+    const d = el(svg, 0, 0); const p = d.querySelector("path");
+    anims.push({ node: d, at, until: 99, kind: "draw", path: p, follow: { rc, i, dx: -30, dy: -34 } });
+  }
+  loop(A, 11, "var(--amber)", C.seventy + .25); sfx(C.seventy + .05, "ding", -17);
+  loop(A, 13, "var(--green)", C.fiveAhead + .15); sfx(C.fiveAhead + .1, "sparkle", -16);
+  anno(`<div class="hand" style="color:var(--green);font-size:110px">$5 ahead</div>`, A.cx, A.slotY + 200, C.fiveAhead + .5, { center: true });
+  // underline the fee when the VO says "sixty-five-dollar fee"
+  const ul = el(`<svg width="560" height="30" style="overflow:visible"><path pathLength="1" d="M0 14 C 180 4, 380 24, 560 10" fill="none" stroke="var(--red)" stroke-width="9" stroke-linecap="round" stroke-dasharray="1" stroke-dashoffset="1"/></svg>`, 0, 0);
+  anims.push({ node: ul, at: C.fee + .05, until: 99, kind: "draw", path: ul.querySelector("path"), follow: { rc: A, i: 12, dx: 40, dy: 70 } });
+  sfx(C.fee + .05, "tick", -20);
+  loop(B, 7, "var(--amber)", C.thirty + .25); sfx(C.thirty + .05, "ding", -19);
+  loop(B, 9, "var(--red)", C.stillShort + .15); sfx(C.stillShort + .02, "buzz", -15);
+  anno(`<div class="hand" style="color:var(--red);font-size:110px">$35 short</div>`, B.cx, B.slotY + 200, C.stillShort + .4, { center: true });
+  sfx(C.three - .15, "whoosh", -17);
+
+  // beat 5: the stamp, once, the expensive moment
+  const stamp = anno(`<div class="stamp">IMAGINARY MATH</div>`, 930, 940, C.imaginary + .12, { kind: "slam", rot: -7, center: true });
+  sfx(C.imag - .05, "whoosh", -22); sfx(C.imaginary + .14, "stamp", -9);
+  anno(`<div class="hand" style="font-size:100px">not what the average member saves</div>`, 930, 2080, 22.9, { center: true });
+  sfx(22.9, "pop", -24);
+  // beat 6: verdict tags clipped to each receipt
+  anno(`<div class="tag yes">✓ Easy yes</div>`, 440 - 330, 0, C.easyYes - .05, { kind: "drop", rot: -4, follow: { rc: A, i: 0, dx: -330 + 320, dy: -260, abs: true } });
+  anno(`<div class="tag no">✕ Bad deal</div>`, 1420 - 330, 0, C.badDeal - .05, { kind: "drop", rot: 4, follow: { rc: B, i: 0, dx: -330 + 320, dy: -260, abs: true } });
+  sfx(C.easyYes, "sparkle", -15); sfx(C.badDeal, "buzz", -21);
+
+  // ---------- camera: world point at frame centre + zoom, eased between keys ----------
+  const K = [ // [L, x, y, z]
+    [4.45, 480, 1300, 1.32], [7.9, 480, 1270, 1.24],                  // close on printer A and the $10
+    [8.6, 560, 1200, 1.02], [10.0, 560, 1150, 1.0],                  // pull back as trips print
+    [10.6, 560, 1210, 1.08], [12.9, 520, 1420, 1.3], [15.6, 520, 1440, 1.36], // push to fee and net
+    [16.05, 1500, 1460, 1.2], [18.0, 1500, 1400, 1.16], [19.95, 1470, 1500, 1.34], [21.05, 1470, 1520, 1.4], // whip to B
+    [21.75, 930, 1150, .6], [25.8, 930, 1130, .63],                   // wide: both receipts, stamp
+    [28.6, 930, 1060, .66], [29.6, 850, 1040, .69], [30.9, 1010, 1040, .69], [31.9, 930, 1050, .67],
+  ];
+  function cam(L) {
+    if (L <= K[0][0]) return K[0].slice(1);
+    for (let i = 0; i < K.length - 1; i++) {
+      const [a, ...p] = K[i], [b, ...q] = K[i + 1];
+      if (L <= b) { const f = io((L - a) / (b - a)); return p.map((v, j) => v + (q[j] - v) * f); }
+    }
+    return K[K.length - 1].slice(1);
+  }
+  const turb = document.getElementById("turb"), lamp = document.getElementById("lamp");
+
+  window.seek = function (t) {
+    const L = t - VO;
+    A.update(L); B.update(L);
+    // camera with velocity motion blur and a hit-shake on "still short" and on the stamp
+    const [x, y, z] = cam(L), [x2, y2] = cam(L - 1 / 30);
+    const v = Math.hypot(x - x2, y - y2) * z;   // screen px per frame
+    let sx = 0, sy = 0;
+    for (const [h, amp] of [[C.stillShort, 16], [C.imaginary + .14, 22]]) {
+      const d = L - h; if (d > 0 && d < .5) { sx += Math.sin(d * 75) * amp * (1 - d / .5); sy += Math.cos(d * 61) * amp * .6 * (1 - d / .5); }
+    }
+    world.style.transform = `translate(${540 - x * z + sx}px, ${960 - y * z + sy}px) scale(${z})`;
+    world.style.filter = v > 8 ? `blur(${Math.min(14, (v - 8) / 6)}px)` : "none";
+    // tallies ride with their rows
+    for (const g of tallies) {
+      const p = clamp((L - g.at) / .25);
+      g.d.style.left = (g.rc.cx - 320 + 670) + "px"; g.d.style.top = (g.rc.rowY(g.i, L) - 2) + "px";
+      g.d.style.opacity = p; g.d.style.transform = `translateX(${(1 - out(p)) * -20}px) rotate(-3deg)`;
+      g.d.style.filter = p < 1 ? `blur(${(1 - p) * 6}px)` : "none";
+    }
+    for (const a of anims) {
+      if (a.center && !a.follow) a.node.style.left = (a.x - a.node.offsetWidth / 2) + "px";
+      if (a.follow) {
+        const f = a.follow, ry = f.rc.rowY(f.i, L);
+        a.node.style.left = (f.abs ? f.rc.cx + f.dx - 320 : f.rc.cx - 320 + f.dx) + "px"; a.node.style.top = (ry + f.dy) + "px";
+      }
+      const d = L - a.at, gone = L > a.until ? clamp((L - a.until) / .35) : 0;
+      if (a.kind === "draw") { a.node.style.opacity = d > 0 ? 1 : 0; a.path.style.strokeDashoffset = 1 - out(d / .45); continue; }
+      let o = clamp(d / .3), tr = "", fl = "none";
+      if (a.kind === "blur") { tr = `translateY(${(1 - out(d / .4)) * 40}px)`; fl = d < .4 ? `blur(${(1 - clamp(d / .4)) * 10}px)` : "none"; }
+      if (a.kind === "pop") { o = clamp(d / .12); tr = `scale(${.4 + .6 * back(d / .45)})`; a.node.style.transformOrigin = "50% 60%"; }
+      if (a.kind === "slam") { o = clamp(d / .05); const s = d < .14 ? 2.4 - 1.4 * (d / .14) : 1 + .03 * Math.exp(-(d - .14) * 9) * Math.sin((d - .14) * 40);
+        tr = `rotate(${a.rot}deg) scale(${s})`; a.node.style.transformOrigin = "50% 50%"; fl = d < .14 ? `blur(${(1 - d / .14) * 6}px)` : "none"; }
+      if (a.kind === "drop") { const p = back(d / .5); tr = `translateY(${(1 - p) * -260}px) rotate(${a.rot * p}deg)`; o = clamp(d / .1); }
+      if (gone) { o *= 1 - gone; tr += ` translateY(${-60 * gone}px)`; fl = `blur(${gone * 12}px)`; }
+      a.node.style.opacity = d < 0 ? 0 : o; a.node.style.transform = tr; a.node.style.filter = fl;
+    }
+    // stamp settles back a bit so the ending tags lead
+    if (L > C.easyYes - .4) stamp.style.opacity = Math.max(.45, 1 - (L - C.easyYes + .4) / .6);
+    // background: living grain + a lamp that drifts and sweeps once per beat
+    turb.setAttribute("seed", Math.floor(L * 15) % 997);
+    const beats = [C.say, C.seven, C.ahead, C.three, C.imag, C.but];
+    let sweep = -1; for (const b of beats) { const d = (L - b) / 1.6; if (d >= 0 && d <= 1) sweep = d; }
+    const lx = 50 + 18 * Math.sin(L * .35), ly = 30 + 10 * Math.cos(L * .27);
+    lamp.style.background = `radial-gradient(ellipse 900px 1100px at ${lx}% ${ly}%, rgba(255,226,170,.55), transparent 70%)` +
+      (sweep >= 0 ? `, linear-gradient(115deg, transparent ${sweep * 140 - 30}%, rgba(255,240,210,.35) ${sweep * 140 - 15}%, transparent ${sweep * 140}%)` : "");
+  };
+
   const q = new URLSearchParams(location.search);
-  if (q.has("play")) {
-    const t0 = performance.now() - 1000 * Number(q.get("t") || 0);
-    const loop = () => { seek((performance.now() - t0) / 1000); requestAnimationFrame(loop); };
-    loop();
-  } else { seek(Number(q.get("t") || 0)); }
+  const start = Number(q.get("t") || VO + 4.45);
+  if (q.has("play")) { const t0 = performance.now() - 1000 * start; const f = () => { seek((performance.now() - t0) / 1000); requestAnimationFrame(f); }; f(); }
+  else seek(start);
+})();
 </script>
 </body>
 </html>
