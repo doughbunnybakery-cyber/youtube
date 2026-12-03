@@ -5,3 +5,4 @@ costco-explainer/output/*.wav
 costco-explainer/audio/
 node_modules/
 __pycache__/
+costco-explainer/output/shorts/
