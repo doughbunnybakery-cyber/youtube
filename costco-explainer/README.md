@@ -64,8 +64,8 @@ No filler or long pauses were added. Ways to reach 8+ minutes without padding:
       don't use footage that shows Costco's logo or store unless the license covers that.
 - [ ] **Scene 3's VO is exactly 90.00 s.** It ends on about 0.25 s of silence, so it doesn't
       look cut off, but listen to the last sentence (“…is part of the explanation.”) to be sure.
-- [ ] **Caption timing:** scene 1 is timed from word timestamps. Scenes 2–6 are estimated by
-      character count. For exact sync, upload `output/transcript.txt` to YouTube and use its
+- [ ] **Caption timing:** `tools/snap_captions.py` snaps sentence breaks to real pauses in the VO (within a few tenths of a second). Spot-check, or
+      upload `output/transcript.txt` to YouTube and use its
       auto-sync, or re-align once the MP3s are local.
 - [ ] **Figures:** every figure on screen comes from the script. The net income (≈ $9.2B) and
       renewal rates appear exactly as the script states them. Please confirm them against the

@@ -6,6 +6,7 @@ python3 extract.py                 # script.md -> narration/*.txt (narration onl
 python3 tools/build_timeline.py    # timing -> timeline.json, video/timeline.js, captions, chapters
 node tools/render.js 4             # picture -> output/picture.mp4
 python3 tools/mix_audio.py         # VO + ducked music -> output/soundtrack.wav
+python3 tools/snap_captions.py     # caption timing snapped to real pauses in the VO
 ffmpeg -v error -y -i output/picture.mp4 -i output/soundtrack.wav -map 0:v -map 1:a \
   -c:v copy -c:a aac -b:a 192k -movflags +faststart output/costco_pay_to_shop_DRAFT.mp4
 node -e '
