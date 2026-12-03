@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Short 03 — two detergent aisles</title>
+<!-- Short 03 "Why Costco gives you fewer choices". 107.24–136.74 of the long-form draft, 1x, original VO.
+     World: the same grid mat as Short 01. Store A shelf with 20 varieties,
+     Store B shelf with 3, the same 60 bottles each (illustration), stock lists, the downside, the trade. -->
+<link rel="stylesheet" href="kit.css">
+<style>
+  .shelf { position: absolute; width: 1000px; height: 760px; border-radius: 20px; background: #F6EEDF;
+    box-shadow: inset 0 0 0 10px #6B4A2E, 0 24px 40px rgba(0,0,0,.35); }
+  .board { position: absolute; left: 10px; right: 10px; height: 18px; background: #8A6440; }
+  .sign { font: 900 90px/1 "Fraunces", serif; color: var(--cream); white-space: nowrap; }
+  .note { font: 700 76px/1.05 "Caveat", cursive; color: var(--amber); white-space: nowrap; }
+  .bottles { font: 800 56px/1 "JetBrains Mono", monospace; color: #1F2B40; background: var(--cream); padding: 16px 28px; border-radius: 14px; white-space: nowrap; box-shadow: 0 12px 24px rgba(0,0,0,.35); }
+  .clip { width: 440px; box-sizing: border-box; padding: 70px 34px 40px; position: relative; }
+  .clip::before { content: ""; position: absolute; left: 150px; top: -22px; width: 140px; height: 54px; border-radius: 12px; background: #5B6470; }
+  .clip .ln { height: 22px; margin: 0 0 12px; border-radius: 6px; display: flex; align-items: center; gap: 12px; }
+  .clip .ln b { width: 22px; height: 22px; border-radius: 5px; border: 4px solid #8A8F98; box-sizing: border-box; }
+  .clip .ln i { flex: 1; height: 12px; border-radius: 6px; background: #D9D2C4; }
+  .clip h { display: block; font: 900 60px/1 "Fraunces", serif; color: var(--ink); margin-bottom: 30px; }
+  .think { font: 900 70px/1 "Fraunces", serif; padding: 34px 46px; border-radius: 60px; white-space: nowrap; }
+  .ptag { font: 900 60px/1 "Fraunces", serif; background: var(--amber); color: #1F2B40; padding: 22px 34px 22px 64px; border-radius: 14px 40px 40px 14px; white-space: nowrap;
+    box-shadow: 0 14px 24px rgba(0,0,0,.35); position: relative; }
+  .ptag::before { content: ""; position: absolute; left: 24px; top: 50%; width: 20px; height: 20px; margin-top: -10px; border-radius: 50%; background: #1F2B40; }
+</style>
+</head>
+<body>
+<div id="frame"></div>
+<script src="kit.js"></script>
+<script>
+(function () {
+  const K = Kit({ A: 107.24 });
+  const { el, anno, draw, count, loop, sfx, cam, hit, beats, tick, clamp, out } = K;
+
+  const jug = (c) => `<svg width="82" height="112" viewBox="0 0 82 112"><path d="M14 24 Q14 14 26 14 H44 V6 H62 V14 Q74 16 74 30 V100 Q74 108 66 108 H16 Q8 108 8 100 V34 Q8 26 14 24Z" fill="${c}"/>
+    <path d="M52 22 h12 q6 0 6 8 v14 q0 6 -6 6 h-6" fill="none" stroke="rgba(0,0,0,.18)" stroke-width="6"/>
+    <rect x="16" y="52" width="50" height="34" rx="6" fill="rgba(255,255,255,.85)"/><rect x="44" y="0" width="18" height="10" rx="3" fill="rgba(0,0,0,.35)"/></svg>`;
+  function shelf(y, name, at) {
+    el(`<div class="shelf">${[250, 500, 742].map((b) => `<div class="board" style="top:${b}px"></div>`).join("")}</div>`, 40, y);
+    anno(`<div class="sign">${name}</div>`, 70, y - 130, at, { kind: "pop" });
+    sfx(at, "pop", -13);
+  }
+  // Grid: 10 columns x 6 rows (two rows per shelf board) = 60 bottles each store
+  const cell = (y0, col, row) => [80 + col * 94, y0 + 22 + Math.floor(row / 2) * 250 + (row % 2) * 112];
+  const AY = 620, BY = 1860;
+  shelf(AY, "Store A", 107.9); shelf(BY, "Store B", 108.3);
+  anno(`<div class="chip">ILLUSTRATION</div>`, 70, AY - 240, 107.6, { kind: "fade" });
+  // Store A: 20 varieties x 3 bottles (each column holds two varieties stacked three high)
+  for (let v = 0; v < 20; v++) for (let k = 0; k < 3; k++) {
+    const col = v % 10, row = (v < 10 ? 0 : 3) + k, [x, y] = cell(AY, col, row);
+    anno(jug(`hsl(${(v * 37) % 360} 62% 54%)`), x, y, 110.35 + v * .05 + k * .02, { kind: "fly", from: [0, -520], dur: .4 });
+  }
+  for (let v = 0; v < 20; v += 4) sfx(110.4 + v * .05, "tick", -20);
+  const aN = anno(`<div class="big">0 varieties</div>`, 540, AY + 790, 110.4, { center: true });
+  count(aN.firstElementChild, 110.4, 1.0, 0, 20, (n) => `${Math.round(n)} varieties`);
+  sfx(111.45, "ding", -16);
+  // Store B: 3 varieties x 20 bottles (two rows each)
+  const BC = ["#2F7DE1", "#F2A93B", "#33B27A"];
+  for (let v = 0; v < 3; v++) for (let k = 0; k < 20; k++) {
+    const [x, y] = cell(BY, k % 10, v * 2 + Math.floor(k / 10));
+    anno(jug(BC[v]), x, y, 112.6 + v * .3 + k * .012, { kind: "fly", from: [0, -520], dur: .4 });
+  }
+  [0, 1, 2].forEach((v) => sfx(112.62 + v * .3, "tick", -18));
+  anno(`<div class="big">3 varieties</div>`, 540, BY + 790, 113.4, { center: true });
+  sfx(113.5, "ding", -16);
+  // same number of bottles overall
+  anno(`<div class="bottles">60 bottles</div>`, 905, AY - 120, 115.65, { kind: "slam", rot: -6, center: true });
+  anno(`<div class="bottles">60 bottles</div>`, 905, BY - 120, 115.9, { kind: "slam", rot: 5, center: true });
+  sfx(115.65, "stamp", -15); sfx(115.9, "stamp", -15); hit(115.7, 8);
+  // more of each variety
+  anno(`<div class="note" style="font-size:64px">3 of each</div>`, 465, AY - 112, 118.7, { kind: "left" });
+  anno(`<div class="note" style="font-size:64px">20 of each</div>`, 465, BY - 112, 119.0, { kind: "left" });
+  sfx(118.7, "pop", -16); sfx(119.0, "pop", -14);
+
+  // stock lists: fewer individual products to manage
+  const LY = 3060;
+  const list = (n, title) => `<div class="paper clip"><h>${title}</h>${Array.from({ length: n }, () => `<div class="ln"><b></b><i></i></div>`).join("")}</div>`;
+  anno(list(20, "A: 20 items"), 70, LY, 121.4, { kind: "fly", from: [-500, 0], rot: -8, dur: .5 });
+  anno(list(3, "B: 3 items"), 570, LY, 121.9, { kind: "fly", from: [500, 0], rot: 8, dur: .5 });
+  anno(`<div class="note" style="color:var(--cream)">to stock and manage</div>`, 540, LY - 150, 123.3, { center: true });
+  sfx(121.2, "whoosh", -18); sfx(121.7, "whoosh", -18); sfx(123.3, "pop", -16);
+
+  // downside: your exact scent might not be there
+  anno(`<div class="paper think">my exact scent?</div>`, 540, BY - 330, 126.4, { kind: "pop", center: true, until: 129.9 });
+  const beam = anno(`<div style="width:220px;height:220px;border-radius:50%;border:16px solid #F7E8C6;background:rgba(255,255,255,.18);box-shadow:0 10px 30px rgba(0,0,0,.25)"></div>`, 0, BY + 120, 126.9, { kind: "fade", dur: .2, until: 129.9 });
+  tick((t) => { beam.style.left = (120 + 600 * (.5 - .5 * Math.cos(clamp((t - 126.9) / 2.3) * Math.PI * 1.5))) + "px"; });
+  anno(`<div style="font:900 400px/1 Archivo, sans-serif;color:#FF6A5C">✕</div>`, 540, BY + 120, 129.4, { kind: "slam", rot: -4, center: true, until: 130.15 });
+  sfx(126.3, "pop", -14); sfx(126.9, "swell", -22); sfx(129.4, "buzz", -11); hit(129.45, 14);
+  // the trade: a version you like at a price you like
+  anno(`<div class="ptag">a price you like ✓</div>`, 120, BY + 300, 132.55, { kind: "drop", rot: -5 });
+  anno(`<div style="font:900 180px/1 Archivo, sans-serif;color:#45C486">♥</div>`, 640, BY + 20, 131.9, { kind: "pop" });
+  anno(`<div class="note" style="font-size:88px;color:var(--green)">not much of a sacrifice</div>`, 540, BY - 290, 134.8, { center: true });
+  sfx(131.9, "sparkle", -15); sfx(132.55, "stamp", -17); sfx(134.8, "coin", -18);
+
+  cam([[107.24, 540, 1520, .6], [109.6, 540, 1500, .63],
+       [110.1, 540, 1060, 1.0], [111.9, 540, 1080, 1.02],
+       [112.4, 540, 2300, 1.0], [113.85, 540, 2320, 1.02],
+       [114.6, 540, 1560, .6], [117.3, 540, 1540, .64], [118.0, 540, 1520, .7], [120.6, 540, 1540, .72],
+       [121.3, 540, 3300, 1.0], [124.3, 540, 3280, 1.04],
+       [125.1, 540, 2100, 1.0], [129.3, 560, 2160, 1.1], [130.3, 560, 2140, 1.04], [133.5, 520, 2200, 1.0], [134.6, 540, 2350, .95], [136.74, 540, 2360, .98]]);
+  hit(129.45, 0);
+  beats([107.44, 110.14, 112.22, 113.88, 117.4, 120.74, 124.52, 130.24, 133.66]);
+})();
+</script>
+</body>
+</html>

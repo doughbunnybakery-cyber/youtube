@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Short 05 — two jobs</title>
+<!-- Short 05 "Why Costco charges you just to shop". 367.72–406.82 of the long-form draft, 1x, original VO.
+     Receipt world (same grid mat as Short 01): card + warehouse as a cycle -> each alone -> the 2% slice ->
+     the two questions. Cues come from the real pauses in the voiceover. Figures only from the script. -->
+<link rel="stylesheet" href="kit.css">
+<style>
+  .mcard { width: 420px; height: 264px; box-sizing: border-box; border-radius: 26px; overflow: hidden; position: relative; }
+  .mcard .band { height: 74px; background: var(--green); }
+  .mcard .t { position: absolute; left: 34px; top: 100px; font: 800 34px "JetBrains Mono", monospace; letter-spacing: 4px; color: var(--ink-soft); }
+  .mcard .p { position: absolute; left: 34px; top: 146px; font: 900 84px/1 "Fraunces", serif; color: var(--ink); }
+  .mcard .chipx { position: absolute; right: 34px; top: 110px; width: 74px; height: 56px; border-radius: 10px; background: #E7C46A; }
+  .ticket { width: 520px; box-sizing: border-box; padding: 34px 40px; text-align: center; }
+  .ticket b { display: block; font: 900 74px/1 "Fraunces", serif; color: var(--ink); }
+  .cells { display: grid; grid-template-columns: repeat(10, 80px); gap: 10px; }
+  .cells i { width: 80px; height: 80px; border-radius: 10px; background: rgba(247,232,198,.18); }
+  .q { width: 900px; box-sizing: border-box; padding: 50px 56px; font: 900 76px/1.1 "Fraunces", serif; }
+  .q .n { display: block; font: 800 30px "JetBrains Mono", monospace; letter-spacing: 4px; color: var(--ink-soft); margin-bottom: 18px; }
+</style>
+</head>
+<body>
+<div id="frame"></div>
+<script src="kit.js"></script>
+<script>
+(function () {
+  const K = Kit({ A: 367.72 });
+  const { el, anno, draw, count, loop, sfx, cam, hit, beats, tick, clamp, out } = K;
+
+  // ---- 1. the hook question, answered by the two objects (367.92–373.89) ----
+  anno(`<div class="big" style="font-size:104px;text-align:center;line-height:1.05">Why charge you<br>to shop there?</div>`, 540, 430, 367.8, { center: true });
+  sfx(367.75, "swell", -22); sfx(367.85, "pop", -15);
+  const card = anno(`<div class="paper mcard"><div class="band"></div><div class="t">MEMBERSHIP</div><div class="p">$65/yr</div><div class="chipx"></div></div>`,
+    70, 900, 371.3, { kind: "drop", rot: -4 });
+  const wh = anno(`<svg width="460" height="330" viewBox="0 0 460 330"><path d="M20 120 L20 320 L440 320 L440 120 L370 60 L300 120 L230 60 L160 120 L90 60 Z" fill="#C8D3E6"/>
+      <path d="M20 120 L90 60 L160 120 L230 60 L300 120 L370 60 L440 120" fill="none" stroke="#8EA0BE" stroke-width="10" stroke-linejoin="round"/>
+      <rect x="160" y="200" width="140" height="120" fill="#2A3A55"/><g stroke="#3B4D6E" stroke-width="6">${[218, 236, 254, 272, 290, 308].map((y) => `<line x1="166" x2="294" y1="${y}" y2="${y}"/>`).join("")}</g>
+      <rect x="50" y="160" width="80" height="50" rx="6" fill="#F7E8C6"/><rect x="330" y="160" width="80" height="50" rx="6" fill="#F7E8C6"/></svg>`,
+    560, 860, 372.35, { kind: "drop", rot: 3 });
+  anno(`<div class="label" style="color:rgba(247,232,198,.7)">ILLUSTRATION</div>`, 905, 1200, 372.6, { center: true, kind: "fade" });
+  anno(`<div class="hand" style="font-size:84px">different jobs</div>`, 540, 1330, 373.2, { center: true, until: 377.4 });
+  sfx(371.35, "stamp", -17); sfx(372.4, "stamp", -16);
+  // warehouse -> card: a reason to pay the fee (374.33–376.71)
+  const top = el(`<svg width="560" height="200" style="overflow:visible"><path d="M520 180 C 420 0, 140 0, 40 170" fill="none" stroke="#F7E8C6" stroke-width="8" stroke-linecap="round"/>
+      <path d="M22 132 L40 172 L80 150" fill="none" stroke="#F7E8C6" stroke-width="8" stroke-linecap="round"/></svg>`, 250, 690);
+  draw(top.querySelector("path"), 374.6, .6); K.animate(top.querySelectorAll("path")[1], 375.15, { kind: "fade", dur: .15 });
+  anno(`<div class="hand amber">a reason to pay</div>`, 540, 640, 375.3, { center: true });
+  sfx(374.55, "whoosh", -19);
+  // card -> earns money from shoppers who come back (377.16–382.40)
+  const bot = el(`<svg width="560" height="200" style="overflow:visible"><path d="M40 10 C 140 190, 420 190, 520 20" fill="none" stroke="#45C486" stroke-width="8" stroke-linecap="round"/>
+      <path d="M484 40 L522 18 L530 62" fill="none" stroke="#45C486" stroke-width="8" stroke-linecap="round"/></svg>`, 250, 1190);
+  draw(bot.querySelector("path"), 377.7, .7); K.animate(bot.querySelectorAll("path")[1], 378.35, { kind: "fade", dur: .15 });
+  anno(`<svg width="110" height="110" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#E7C46A" stroke="#A98326" stroke-width="7"/>
+      <text x="50" y="66" text-anchor="middle" font-family="Fraunces" font-weight="900" font-size="48" fill="#7A5B14">$</text></svg>`, 485, 1290, 378.7, { kind: "pop", until: 382.6 });
+  anno(`<div class="hand green">another way to earn</div>`, 540, 1430, 378.9, { center: true });
+  anno(`<div class="hand" style="font-size:66px">from shoppers who come back</div>`, 540, 1530, 380.8, { center: true });
+  sfx(377.65, "whoosh", -19); sfx(378.75, "coin", -15);
+
+  // ---- 2. each alone (382.85–394.97) ----
+  const ghost = (node, from, to) => tick((t) => {
+    const g = clamp((t - from) / .4) * (1 - clamp((t - to) / .4));
+    node.firstElementChild.style.opacity = 1 - .75 * g; node.firstElementChild.style.filter = g > 0 ? `grayscale(${g})` : "none"; });
+  ghost(wh, 383.4, 387.7); ghost(card, 388.2, 1e9);
+  anno(`<div class="chip">ONLY THE CARD</div>`, 540, 1700, 383.0, { center: true, kind: "fade", until: 387.6 });
+  anno(`<div class="hand red" style="font-size:72px">no reason to carry it</div>`, 280, 1820, 386.0, { center: true, until: 387.6 });
+  anno(`<div class="chip">ONLY THE WAREHOUSE</div>`, 540, 1700, 387.8, { center: true, kind: "fade" });
+  anno(`<svg width="160" height="216" viewBox="0 0 82 112"><path d="M14 24 Q14 14 26 14 H44 V6 H62 V14 Q74 16 74 30 V100 Q74 108 66 108 H16 Q8 108 8 100 V34 Q8 26 14 24Z" fill="#2F7DE1"/>
+      <rect x="16" y="52" width="50" height="34" rx="6" fill="rgba(255,255,255,.85)"/><rect x="44" y="0" width="18" height="10" rx="3" fill="rgba(0,0,0,.35)"/></svg>`,
+    710, 1810, 389.9, { kind: "drop", rot: 6 });
+  anno(`<div class="hand green" style="font-size:72px">still sells detergent</div>`, 360, 1880, 390.1, { center: true });
+  const pass = anno(`<div class="paper ticket"><div class="label">PASS</div><b>1 year of access</b></div>`, 280, 2120, 392.6, { kind: "drop", rot: -3 });
+  const ps = el(`<svg width="600" height="140" style="overflow:visible"><path d="M10 110 C 200 40, 400 80, 590 20" fill="none" stroke="#E0473F" stroke-width="16" stroke-linecap="round"/></svg>`, 240, 2140);
+  draw(ps.querySelector("path"), 393.5, .3);
+  sfx(383.0, "swell", -21); sfx(386.0, "pop", -18); sfx(387.8, "swell", -21); sfx(389.95, "pop", -14); sfx(392.6, "print", -15); sfx(393.5, "buzz", -14); hit(393.55, 8);
+
+  // ---- 3. the little two-percent slice (395.22–399.97) ----
+  const GY = 2900;
+  const grid = el(`<div class="cells">${Array.from({ length: 100 }, (_, k) => `<i></i>`).join("")}</div>`, 85, GY);
+  const cells = [...grid.querySelectorAll("i")];
+  tick((t) => cells.forEach((c, k) => {
+    const isFee = k >= 98, on = isFee ? t > 396.45 : t > 398.95 + (k % 10) * .015 + Math.floor(k / 10) * .02;
+    c.style.background = isFee ? (on ? "#45C486" : "rgba(247,232,198,.18)") : (on ? "rgba(247,232,198,.85)" : "rgba(247,232,198,.18)");
+    c.style.opacity = clamp((t - 395.3 - k * .004) / .25);
+    c.style.boxShadow = isFee && on ? "0 0 0 6px rgba(69,196,134,.35)" : "none"; }));
+  anno(`<div class="huge green" style="font-size:230px">2%</div>`, 80, GY - 330, 396.45, { kind: "pop" });
+  anno(`<div class="hand" style="font-size:72px">membership fees</div>`, 500, GY - 220, 396.8, { kind: "left" });
+  anno(`<div class="src">Costco FY2026 revenue</div>`, 85, GY + 920, 396.9, { kind: "fade" });
+  anno(`<div class="hand amber" style="font-size:80px">most of the money: sales</div>`, 540, GY + 1000, 398.9, { center: true });
+  sfx(395.2, "whoosh", -19); sfx(394.95, "riser", -21); sfx(396.45, "impact", -10); hit(396.5, 12); sfx(398.9, "swell", -21);
+
+  // ---- 4. the two questions (400.36–406.82) ----
+  const QY = 4200;
+  anno(`<div class="paper q"><span class="n">QUESTION 1</span>Would you buy this here today?</div>`, 90, QY, 401.3, { kind: "fly", from: [0, 200], dur: .45 });
+  anno(`<div class="hand" style="font-size:80px">into a second question</div>`, 540, QY + 400, 402.9, { center: true });
+  const q2 = anno(`<div class="paper q" style="background:#45C486"><span class="n" style="color:#1F4A33">QUESTION 2</span>Would you pay to keep shopping here next year?</div>`,
+    90, QY + 540, 404.4, { kind: "fly", from: [0, 200], dur: .45 });
+  sfx(400.35, "whoosh", -19); sfx(401.3, "print", -15); sfx(403.9, "riser", -21); sfx(404.4, "stamp", -12); sfx(404.6, "sparkle", -18);
+
+  cam([[367.72, 540, 640, 1.18], [370.5, 540, 700, 1.1], [371.2, 540, 1050, .98], [374.1, 540, 1050, 1.0],
+       [374.6, 540, 900, 1.04], [376.8, 540, 880, 1.06], [377.4, 540, 1240, 1.04], [382.4, 540, 1260, 1.0],
+       [382.9, 540, 1450, .92], [387.4, 540, 1460, .94], [388.0, 540, 1700, .94], [392.3, 540, 1800, .96], [393.9, 540, 1900, .98],
+       [395.3, 540, 3120, .9], [399.9, 540, 3180, .92],
+       [400.6, 540, 4560, .98], [403.6, 540, 4520, 1.0], [404.5, 540, 4700, 1.02], [406.82, 540, 4700, 1.05]]);
+  beats([367.92, 371.0, 377.16, 382.85, 387.64, 395.22, 400.36, 404.41]);
+})();
+</script>
+</body>
+</html>

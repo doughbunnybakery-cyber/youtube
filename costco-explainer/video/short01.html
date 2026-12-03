@@ -197,7 +197,8 @@
 
   // beat 5: the stamp, once, the expensive moment
   const stamp = anno(`<div class="stamp">IMAGINARY MATH</div>`, 930, 940, C.imaginary + .12, { kind: "slam", rot: -7, center: true });
-  sfx(C.imag - .05, "whoosh", -22); sfx(C.imaginary + .14, "stamp", -9);
+  sfx(C.imaginary + .14 - 1.5, "riser", -19); sfx(C.imag - .05, "whoosh", -20); sfx(C.imaginary + .14, "impact", -8);
+  sfx(C.fiveAhead - .15, "stamp", -20); sfx(C.stillShort - .1, "stamp", -19); sfx(C.easyYes - .9, "swell", -22);
   anno(`<div class="hand" style="font-size:100px">not what the average member saves</div>`, 930, 2080, 22.9, { center: true });
   sfx(22.9, "pop", -24);
   // beat 6: verdict tags clipped to each receipt

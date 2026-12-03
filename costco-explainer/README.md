@@ -71,3 +71,18 @@ No filler or long pauses were added. Ways to reach 8+ minutes without padding:
       renewal rates appear exactly as the script states them. Please confirm them against the
       10-K before publishing.
 - [ ] **Music:** synthesized here and royalty-free. Its level is −24 dB plus sidechain ducking under the VO.
+
+## Shorts (vertical, 1×, original VO)
+
+All five Shorts share Short 01's "receipt world": a dark grid mat the camera travels across, ivory
+receipt paper, Fraunces numbers, handwritten notes and one big moment each. See
+`video/short01_brief.md`. Pages: `video/short01.html` … `short05.html`. Short 01 is self-contained;
+Shorts 02–05 use `video/kit.js` and `video/kit.css`. Visual cues follow the real pauses in the VO.
+
+- Render one Short: `node tools/render_short.js shortNN.html <name> <start> <end>`. This renders the
+  frames, then mixes the VO and music with the page's sound-effect cues. The effects are side-chain
+  ducked under the voice.
+- Sound effects: `python3 tools/make_sfx.py`. These are synthesized cinematic stereo effects (impacts,
+  sub drops, risers, swells, reverb tails), with no samples. It needs numpy and scipy.
+- Times: 01 = 295.33–322.73, 02 = 243.59–279.79, 03 = 107.24–136.74, 04 = 165.89–184.14,
+  05 = 367.72–406.82.

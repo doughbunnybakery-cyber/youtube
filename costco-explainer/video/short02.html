@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Short 02 — two numbers</title>
+<!-- Short 02 "Costco's $5.9 billion isn't profit". 243.59–279.79 of the long-form draft, 1x, original VO.
+     Receipt world (same mat as Short 01): quote card -> red strike -> two paper stacks -> equation ->
+     three things removing the fee could change. Figures exactly as the script states them. -->
+<link rel="stylesheet" href="kit.css">
+<style>
+  .card { width: 900px; box-sizing: border-box; padding: 56px 60px 64px; font: 900 80px/1.08 "Fraunces", serif; letter-spacing: -1px; }
+  .card .l2 { margin-top: 26px; color: #1F8A57; }
+  .q { color: #C79A3A; }
+  .stack { position: absolute; width: 240px; overflow: hidden; border-radius: 6px 6px 0 0; }
+  .stack i { position: absolute; left: 0; width: 240px; height: 36px; border-radius: 6px; box-sizing: border-box; border: 3px solid rgba(0,0,0,.16); }
+  .lab { font: 700 40px/1.15 "JetBrains Mono", monospace; color: rgba(247,232,198,.85); text-align: center; white-space: nowrap; }
+  .row { width: 900px; height: 190px; box-sizing: border-box; display: flex; align-items: center; gap: 34px; padding: 0 50px;
+    font: 900 72px/1 "Fraunces", serif; white-space: nowrap; }
+  .row b { font: 800 44px "JetBrains Mono", monospace; color: #fff; background: #1F2B40; width: 84px; height: 84px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+</style>
+</head>
+<body>
+<div id="frame"></div>
+<script src="kit.js"></script>
+<script>
+(function () {
+  const K = Kit({ A: 243.59 });
+  const { el, anno, draw, count, loop, sfx, cam, hit, beats, tick, clamp, out } = K;
+
+  // ---- beat 1: the tempting shortcut, as a quote card ----
+  anno(`<div class="hand">the tempting shortcut</div>`, 100, 340, 243.75, { kind: "left", until: 263.0 });
+  const card = anno(`<div class="paper card"><div class="dots" style="position:absolute;left:60px;top:54px;font-size:120px;line-height:.6;color:#C79A3A">•••</div>
+      <div class="l1"><span class="q">“</span>Almost $6B from memberships</div>
+      <div class="l2">= almost $6B pure profit<span class="q">”</span></div></div>`, 90, 450, 243.7, { kind: "pop", dur: .5, until: 263.0 });
+  const l1 = card.querySelector(".l1"), l2 = card.querySelector(".l2"), dots = card.querySelector(".dots");
+  tick((t) => { dots.style.opacity = t < 246.9 ? .35 + .65 * Math.abs(Math.sin(t * 4)) : 0; l1.style.opacity = clamp((t - 247.0) / .3);
+    l2.style.opacity = clamp((t - 249.7) / .3); l2.style.transform = `translateY(${(1 - out((t - 249.7) / .4)) * 30}px)`; });
+  sfx(243.6, "whoosh", -19); sfx(243.75, "pop", -13); sfx(247.0, "print", -18); sfx(249.7, "print", -16);
+  // "That's NOT what the numbers say": red marker strike + the one big hit
+  const strike = el(`<svg width="900" height="160" style="overflow:visible"><path d="M30 120 C 260 60, 560 90, 870 20" fill="none" stroke="#E0473F" stroke-width="18" stroke-linecap="round"/></svg>`, 90, 700);
+  draw(strike.querySelector("path"), 253.25, .22); K.animate(strike, 253.2, { kind: "fade", dur: .01, until: 263.0 });
+  anno(`<div class="hand red" style="font-size:96px">not what the numbers say</div>`, 540, 1070, 253.5, { center: true, until: 263.0 });
+  sfx(251.75, "riser", -18); sfx(253.25, "impact", -8); hit(253.27, 22);
+
+  // ---- beat 2: two different numbers as paper stacks on the mat ----
+  const BASE = 2620, PER = 80;
+  function stack(x, val, at, dur, cols) {
+    const n = Math.ceil(val * PER / 40);
+    const d = el(`<div class="stack" style="left:${x - 120}px">${Array.from({ length: n }, (_, k) =>
+      `<i style="bottom:${k * 40}px;background:${cols[k % 2]}"></i>`).join("")}</div>`, 0, 0);
+    tick((t) => { const h = val * PER * out((t - at) / dur); d.firstElementChild.style.height = h + "px"; d.style.top = (BASE - h) + "px"; });
+  }
+  stack(300, 5.9, 256.15, 1.6, ["#45C486", "#3AB078"]);
+  stack(780, 9.2, 260.25, 1.6, ["#FFC24B", "#EDB03E"]);
+  const n1 = anno(`<div class="big">≈ $0.0B</div>`, 300, BASE - 5.9 * PER - 150, 256.15, { center: true, kind: "fade", dur: .2 });
+  const n2 = anno(`<div class="big">≈ $0.0B</div>`, 780, BASE - 9.2 * PER - 150, 260.25, { center: true, kind: "fade", dur: .2 });
+  count(n1.firstElementChild, 256.15, 1.6, 0, 5.9, (v) => `≈ $${v.toFixed(1)}B`);
+  count(n2.firstElementChild, 260.25, 1.6, 0, 9.2, (v) => `≈ $${v.toFixed(1)}B`);
+  el(`<div style="width:900px;height:5px;background:rgba(247,232,198,.45);border-radius:3px"></div>`, 90, BASE);
+  anno(`<div class="lab">membership<br>fee revenue</div>`, 300, BASE + 30, 257.9, { center: true });
+  anno(`<div class="lab">companywide<br>net income</div>`, 780, BASE + 30, 262.0, { center: true });
+  anno(`<div class="src">Costco FY2026</div>`, 540, BASE + 170, 258.4, { center: true, kind: "fade" });
+  sfx(254.6, "whoosh", -17); sfx(256.15, "swell", -21); sfx(257.75, "ding", -15); sfx(260.25, "swell", -21); sfx(261.85, "ding", -14);
+
+  // ---- beat 3: brought in vs. what remained ----
+  loop(140, BASE - 5.9 * PER - 175, 320, 160, "#45C486", 263.84);
+  anno(`<div class="hand green">brought in</div>`, 300, BASE - 5.9 * PER - 290, 264.0, { center: true });
+  const g0 = BASE - 9.2 * PER - 170;                  // ghost of everything before costs and taxes, drains away
+  anno(`<div style="width:240px;height:560px;border:6px dashed rgba(247,232,198,.55);border-radius:10px;box-sizing:border-box"></div>`,
+    660, g0 - 560, 266.3, { kind: "fade", dur: .3, until: 263.05 });
+  anno(`<div class="hand red">− costs</div>`, 780, g0 - 440, 267.3, { center: true, until: 263.05 });
+  anno(`<div class="hand red">− taxes</div>`, 780, g0 - 300, 268.0, { center: true, until: 263.05 });
+  anno(`<div class="hand amber">what remained</div>`, 780, g0 - 100, 268.9, { center: true });
+  sfx(263.84, "pop", -18); sfx(266.2, "swell", -20); sfx(267.3, "pop", -16); sfx(268.0, "pop", -16);
+
+  // ---- beat 4: subtracting doesn't answer it ----
+  anno(`<div class="huge" style="font-size:170px">9.2 − 5.9 = ?</div>`, 540, 1140, 269.4, { center: true, kind: "pop" });
+  const qs = el(`<svg width="980" height="120" style="overflow:visible"><path d="M10 80 C 300 30, 640 110, 970 30" fill="none" stroke="#E0473F" stroke-width="16" stroke-linecap="round"/></svg>`, 50, 1160);
+  draw(qs.querySelector("path"), 270.3, .3);
+  anno(`<div class="hand" style="font-size:68px">≠ what Costco would earn without fees</div>`, 540, 1380, 271.4, { center: true });
+  sfx(268.85, "whoosh", -18); sfx(269.4, "pop", -12); sfx(270.3, "buzz", -13); hit(270.32, 10);
+
+  // ---- beat 5: three things removing the fee could change ----
+  const rows = [["who shops there", 276.05], ["what they buy", 277.0], ["how prices are set", 278.15]];
+  rows.forEach(([tx, at], k) => {
+    anno(`<div class="paper row"><b>${k + 1}</b>${tx}</div>`, 90, 3060 + k * 240, at, { kind: "drop", rot: k % 2 ? 2 : -2 });
+    sfx(at + .12, "stamp", -16); hit(at + .2, 6);
+  });
+  anno(`<div class="hand" style="font-size:74px">remove the fee and these can change</div>`, 540, 2900, 274.6, { center: true });
+  sfx(273.6, "whoosh", -17);
+
+  cam([[243.59, 540, 800, 1.12], [246.9, 540, 780, 1.06], [250.3, 540, 820, 1.08], [252.9, 540, 830, 1.14], [253.5, 540, 860, 1.05], [254.4, 540, 880, 1.03],
+       [255.3, 540, 2200, 1.0], [257.9, 520, 2260, 1.04], [259.9, 640, 2220, 1.04], [262.9, 560, 2240, .98],
+       [263.6, 380, 2200, 1.1], [265.4, 400, 2200, 1.08], [266.1, 740, 2060, 1.02], [268.7, 760, 2040, 1.06],
+       [269.4, 540, 1560, 1.0], [273.4, 540, 1540, 1.03], [274.4, 540, 3250, 1.0], [279.8, 540, 3270, 1.04]]);
+  beats([243.5, 252.86, 254.85, 263.42, 268.85, 273.82]);
+})();
+</script>
+</body>
+</html>

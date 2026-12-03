@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Short 04 — sell before you pay</title>
+<!-- Short 04 "How Costco sells inventory before paying". 165.89–184.14 of the long-form draft, 1x, original VO.
+     Receipt world (same grid mat as Short 01): price tag with a hidden piece -> two pallets (illustration) ->
+     cash-back lanes -> sold-before-paid timeline. Cues come from the real pauses in the voiceover. -->
+<link rel="stylesheet" href="kit.css">
+<style>
+  .ptag { position: relative; width: 560px; height: 330px; box-sizing: border-box; padding: 52px 56px 0 110px; background: var(--amber);
+    border-radius: 24px 60px 60px 24px; box-shadow: 0 18px 30px rgba(0,0,0,.35); color: #1F2B40; }
+  .ptag::before { content: ""; position: absolute; left: 34px; top: 50%; width: 36px; height: 36px; margin-top: -18px; border-radius: 50%; background: var(--mat); }
+  .ptag b { display: block; font: 900 110px/1 "Fraunces", serif; letter-spacing: -2px; }
+  .bars { display: flex; gap: 7px; margin-top: 30px; height: 70px; align-items: stretch; }
+  .bars i { background: #1F2B40; }
+  .mystery { width: 330px; height: 330px; border: 8px dashed rgba(247,232,198,.6); border-radius: 30px; box-sizing: border-box;
+    display: flex; align-items: center; justify-content: center; font: 900 200px/1 "Fraunces", serif; color: rgba(247,232,198,.7); }
+  .pallet { position: absolute; width: 380px; }
+  .boxes { position: relative; height: 360px; }
+  .box { position: absolute; width: 116px; height: 110px; background: #C99A5B; border-radius: 6px; box-shadow: inset 0 0 0 4px rgba(0,0,0,.12); }
+  .box::after { content: ""; position: absolute; left: 48px; top: 0; width: 20px; height: 100%; background: rgba(255,255,255,.25); }
+  .base { height: 46px; background: repeating-linear-gradient(90deg, #8A6440 0 70px, #6B4A2E 70px 82px); border-radius: 4px; box-shadow: 0 14px 20px rgba(0,0,0,.35); }
+  .cal { width: 230px; box-sizing: border-box; text-align: center; padding: 18px 0 24px; }
+  .cal .top { height: 30px; margin: -18px 0 14px; background: var(--red); border-radius: 10px 10px 0 0; }
+  .cal b { display: block; font: 900 90px/1 "Fraunces", serif; color: var(--ink); }
+  .lane { position: absolute; height: 26px; border-radius: 13px; }
+  .coin { width: 110px; height: 110px; }
+  .invoice { width: 330px; box-sizing: border-box; padding: 30px 34px; }
+  .invoice b { display: block; font: 900 54px/1 "Fraunces", serif; color: var(--ink); margin-bottom: 18px; }
+  .invoice i { display: block; height: 14px; border-radius: 7px; background: #DCD3C2; margin-bottom: 14px; }
+</style>
+</head>
+<body>
+<div id="frame"></div>
+<script src="kit.js"></script>
+<script>
+(function () {
+  const K = Kit({ A: 165.89 });
+  const { el, anno, draw, count, loop, sfx, cam, hit, beats, tick, clamp, out, io } = K;
+  const coin = `<svg class="coin" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#E7C46A" stroke="#A98326" stroke-width="7"/>
+    <text x="50" y="66" text-anchor="middle" font-family="Fraunces" font-weight="900" font-size="48" fill="#7A5B14">$</text></svg>`;
+
+  // ---- 1. the piece you can't see in the price tag (166.05–170.79) ----
+  anno(`<div class="ptag"><b>PRICE</b><div class="bars">${[6, 12, 4, 10, 6, 14, 4, 8, 12, 4, 6, 10, 4].map((w) => `<i style="width:${w}px"></i>`).join("")}</div></div>`,
+    80, 640, 165.89, { kind: "pop", rot: -3 });
+  sfx(165.95, "pop", -13);
+  const myst = anno(`<div class="mystery">?</div>`, 680, 640, 167.4, { kind: "pop", until: 169.75 });
+  sfx(167.4, "swell", -22);
+  // stopwatch revealed in the hidden slot when the VO says "how fast"
+  const sw = anno(`<svg width="330" height="330" viewBox="0 0 100 100"><circle cx="50" cy="56" r="38" fill="#F7E8C6" stroke="#23262D" stroke-width="5"/>
+      <rect x="44" y="8" width="12" height="10" rx="2" fill="#23262D"/><line class="hand" x1="50" y1="56" x2="50" y2="26" stroke="#E0473F" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="50" cy="56" r="4" fill="#23262D"/></svg>`, 680, 640, 169.75, { kind: "pop" });
+  const swHand = sw.querySelector(".hand");
+  tick((t) => swHand.setAttribute("transform", `rotate(${Math.max(0, t - 169.75) * 240} 50 56)`));
+  anno(`<div class="hand" style="font-size:90px">how fast it sells</div>`, 540, 1040, 170.1, { center: true });
+  sfx(169.75, "stamp", -17); for (let k = 0; k < 3; k++) sfx(170.0 + k * .33, "tick", -19);
+
+  // ---- 2. two pallets (171.18–175.84) ----
+  const PY = 1900;                                             // pallet base y
+  function pallet(cx, at, label) {
+    const boxes = [];
+    for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) boxes.push([10 + c * 122, 360 - 110 - r * 120]);
+    const d = anno(`<div class="pallet"><div class="boxes">${boxes.map(([x, y]) => `<div class="box" style="left:${x}px;top:${y}px"></div>`).join("")}</div><div class="base"></div></div>`,
+      cx - 190, PY - 360, at, { kind: "drop" });
+    anno(`<div class="label" style="color:rgba(247,232,198,.8)">${label}</div>`, cx, PY + 70, at + .2, { center: true, kind: "fade" });
+    sfx(at + .25, "stamp", -18);
+    return [...d.querySelectorAll(".box")];
+  }
+  anno(`<div class="chip">ILLUSTRATION</div>`, 90, PY - 760, 171.2, { kind: "fade" });
+  pallet(300, 171.25, "PALLET A");
+  const bBoxes = pallet(780, 171.45, "PALLET B");
+  const cal = anno(`<div class="paper cal"><div class="top"></div><div class="label">MONTH</div><b>1</b></div>`, 185, PY - 640, 172.2, { kind: "pop" });
+  tick((t) => { cal.querySelector("b").textContent = t > 173.55 ? "2" : "1"; });
+  sfx(172.2, "pop", -18); sfx(173.55, "print", -16);
+  anno(`<div class="hand amber">sitting 2 months</div>`, 300, PY + 130, 173.8, { center: true });
+  // pallet B sells through quickly: boxes lift away one by one
+  bBoxes.slice().reverse().forEach((b, k) => { const at = 174.9 + k * .09;
+    tick((t) => { const p = clamp((t - at) / .3); b.style.opacity = 1 - p; b.style.transform = `translateY(${-140 * out(p)}px)`; b.style.filter = p > 0 && p < 1 ? `blur(${p * 6}px)` : "none"; });
+    if (k % 3 === 0) sfx(at, "pop", -22); });
+  loop(570, PY - 420, 420, 520, "#45C486", 174.3);
+  anno(`<div class="hand green">sells through fast</div>`, 780, PY + 130, 175.3, { center: true });
+  sfx(174.2, "whoosh", -20); sfx(175.7, "ding", -16);
+
+  // ---- 3. the faster it moves, the sooner the cash comes back (176.40–179.67) ----
+  const LY = 2620;
+  anno(`<div class="label" style="color:rgba(247,232,198,.75)">TIME TO SELL →</div>`, 90, LY - 120, 176.45, { kind: "fade" });
+  [["A", "#FFC24B", 740, 178.9, 0], ["B", "#45C486", 300, 177.55, 1]].forEach(([nm, col, len, end, i]) => {
+    const y = LY + i * 220, lane = el(`<div class="lane" style="background:${col};width:0"></div>`, 150, y + 42);
+    const st = 176.55 + i * .1;
+    tick((t) => { lane.firstElementChild.style.width = len * io((t - st) / (end - st)) + "px"; });
+    anno(`<div class="label" style="color:rgba(247,232,198,.8)">${nm}</div>`, 90, y + 36, 176.5, { kind: "fade" });
+    anno(coin, 150 + len - 10, y, end, { kind: "pop" });
+    sfx(end, "coin", -16);
+  });
+  anno(`<div class="hand green" style="font-size:84px">cash back sooner</div>`, 150, LY + 370, 178.6, { kind: "left" });
+  sfx(176.3, "whoosh", -19); sfx(176.5, "swell", -24);
+
+  // ---- 4. Costco says it often sells inventory before it has to pay for it (180.10–183.89) ----
+  const TY = 3560;
+  anno(`<div class="chip">COSTCO SAYS</div>`, 90, TY - 330, 180.15, { kind: "fade" });
+  el(`<div style="width:900px;height:6px;background:rgba(247,232,198,.45);border-radius:3px"></div>`, 90, TY);
+  anno(`<div style="width:50px;height:50px;border-radius:50%;background:#45C486;box-shadow:0 0 0 10px rgba(69,196,134,.25)"></div>`, 215, TY - 22, 180.9, { kind: "pop" });
+  anno(`<div class="big green" style="font-size:110px">Sold</div>`, 240, TY - 200, 180.95, { center: true });
+  anno(`<div class="hand">often</div>`, 240, TY + 60, 180.6, { kind: "fade" });
+  const arc = el(`<svg width="520" height="170" style="overflow:visible"><path d="M10 150 C 120 -30, 400 -30, 510 150" fill="none" stroke="#F7E8C6" stroke-width="7" stroke-dasharray="1" stroke-linecap="round"/>
+      <path d="M480 120 L512 154 L520 108" fill="none" stroke="#F7E8C6" stroke-width="7" stroke-linecap="round"/></svg>`, 260, TY - 330);
+  draw(arc.querySelector("path"), 181.9, .7); K.animate(arc.querySelectorAll("path")[1], 182.5, { kind: "fade", dur: .15 });
+  anno(`<div class="hand">before</div>`, 520, TY - 420, 182.0, { center: true });
+  anno(`<div class="paper invoice"><b>Pay supplier</b><i></i><i style="width:70%"></i><i style="width:85%"></i></div>`, 670, TY - 160, 183.05, { kind: "slam", rot: 4 });
+  sfx(180.1, "whoosh", -19); sfx(180.95, "ding", -15); sfx(181.9, "swell", -21); sfx(181.55, "riser", -20); sfx(183.05, "impact", -10); hit(183.1, 14);
+
+  cam([[165.89, 540, 860, 1.12], [168.9, 560, 860, 1.06], [170.6, 540, 880, 1.03],
+       [171.25, 540, 1560, .96], [172.0, 400, 1540, 1.08], [173.9, 330, 1560, 1.12], [174.4, 760, 1560, 1.12], [175.8, 560, 1560, .98],
+       [176.45, 540, 2800, 1.04], [179.6, 540, 2800, 1.0],
+       [180.15, 540, 3420, 1.04], [184.14, 540, 3400, 1.08]]);
+  beats([166.05, 171.18, 176.4, 180.1]);
+})();
+</script>
+</body>
+</html>
