@@ -79,10 +79,11 @@ receipt paper, Fraunces numbers, handwritten notes and one big moment each. See
 `video/short01_brief.md`. Pages: `video/short01.html` … `short05.html`. Short 01 is self-contained;
 Shorts 02–05 use `video/kit.js` and `video/kit.css`. Visual cues follow the real pauses in the VO.
 
-- Render one Short: `node tools/render_short.js shortNN.html <name> <start> <end>`. This renders the
-  frames, then mixes the VO and music with the page's sound-effect cues. The effects are side-chain
-  ducked under the voice.
-- Sound effects: `python3 tools/make_sfx.py`. These are synthesized cinematic stereo effects (impacts,
-  sub drops, risers, swells, reverb tails), with no samples. It needs numpy and scipy.
+- Render one Short: `node tools/render_short.js shortNN.html <name> <start> <end>`. Set `AUDIO_ONLY=1`
+  to remix the sound onto the existing MP4. The page's sound-effect cues are mixed straight in with
+  the VO and music.
+- Sound effects: `python3 tools/make_sfx.py`. This builds a simple, original synthesized set: pop,
+  tick, whoosh, ding, sparkle, buzz, stamp, coin and print. Cues named "impact" use the stamp, and
+  "riser" and "swell" cues are skipped.
 - Times: 01 = 295.33–322.73, 02 = 243.59–279.79, 03 = 107.24–136.74, 04 = 165.89–184.14,
   05 = 367.72–406.82.
