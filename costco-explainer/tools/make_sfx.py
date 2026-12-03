@@ -55,8 +55,21 @@ def reverb(st, secs=1.8, wet=.35, bright=5000, pre=.02):
         ir = filt(ir, "low", bright); ir[: int(pre * SR)] = 0; ir /= np.sqrt(np.sum(ir ** 2))
         c = fftconvolve(st[ch], ir); out.append(np.pad(c, (0, max(0, st.shape[1] + n - len(c))))[: st.shape[1] + n])
     dry = np.pad(st, ((0, 0), (0, n)))
+    wet *= .6                                   # keep hits tight and upfront
     return dry * (1 - wet) + np.array(out) * wet * 1.6
-def save(name, st, peak=.9):
+def punch(st):
+    """Make a sound cut through on small speakers: transient emphasis, upper-mid presence
+    (phones can't play sub-bass, so give the low end audible harmonics) and soft saturation."""
+    out = []
+    for x in st:
+        x = x / (np.max(np.abs(x)) + 1e-9)
+        envf = filt(np.abs(x), "low", 30); envs = filt(np.abs(x), "low", 4)
+        x = x * (1 + 2.5 * np.clip(envf - envs, 0, None) / (np.max(envf) + 1e-9))   # transient shaper
+        x = x + .55 * filt(x, "band", [1800, 5000]) + .35 * np.tanh(4 * filt(x, "low", 200))  # presence + low harmonics
+        out.append(np.tanh(2.2 * x / (np.max(np.abs(x)) + 1e-9)))                  # saturation
+    return np.array(out)
+def save(name, st, peak=.95):
+    st = punch(st)
     st = st / (np.max(np.abs(st)) + 1e-9) * peak
     tail = np.where(np.max(np.abs(st), axis=0) > 1e-3)[0]
     st = st[:, : (tail[-1] + 1 if len(tail) else st.shape[1])]
