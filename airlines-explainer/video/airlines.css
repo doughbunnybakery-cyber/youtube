@@ -1,0 +1,15 @@
+/* Airline explainer pieces on top of kit16.css. */
+.node { box-sizing: border-box; padding: 18px 22px; border: 4px solid var(--ink); border-radius: 18px; background: #fff;
+  font: 900 40px/1.05 "Fraunces", serif; color: var(--ink); text-align: center; white-space: nowrap; }
+.node small { display: block; font: 700 24px "JetBrains Mono", monospace; letter-spacing: 1px; color: var(--ink-soft); margin-bottom: 8px; }
+.rcpt { box-sizing: border-box; padding: 34px 40px; background: var(--paper); border-radius: 8px; box-shadow: 0 22px 36px rgba(0,0,0,.4);
+  -webkit-mask: radial-gradient(circle 13px at 50% 100%, transparent 12px, #000 13px) -14px 100% / 40px 100% repeat-x; }
+.rcpt .hd { font: 800 32px "JetBrains Mono", monospace; letter-spacing: 6px; color: var(--ink-soft); }
+.rcpt .ttl { font: 700 64px/1 "Caveat", cursive; color: var(--ink); margin-top: 6px; }
+.ink { color: var(--ink); } .inkg { color: #1F8A57; } .inka { color: #B7790B; } .inkr { color: #C8372C; }
+.mlab { font: 700 32px/1.15 "JetBrains Mono", monospace; color: var(--ink); white-space: nowrap; }
+.hyp { font: 800 34px "JetBrains Mono", monospace; letter-spacing: 3px; color: #fff; background: var(--stamp); padding: 10px 22px; border-radius: 10px; white-space: nowrap; }
+.row { display: flex; justify-content: space-between; align-items: baseline; padding: 14px 0; border-bottom: 3px dashed #D9D0BE; }
+.row .k { font: 700 32px "JetBrains Mono", monospace; color: var(--ink-soft); }
+.row .v { font: 900 64px/1 "Fraunces", serif; color: var(--ink); font-variant-numeric: tabular-nums; }
+.redact { position: absolute; inset: 0; border-radius: 8px; background: repeating-linear-gradient(135deg, rgba(31,43,64,.92) 0 26px, rgba(42,58,85,.92) 26px 52px); }

@@ -1,0 +1,69 @@
+# Why Airlines Care So Much About Credit Cards (draft for review)
+
+A faceless 16:9 explainer for The Business Receipt, in the same receipt-world look as the Costco Shorts:
+a dark grid mat the camera travels across, ivory receipt paper, Fraunces numbers, Caveat handwriting,
+JetBrains Mono receipts, and the original simple synthesized sound effects.
+**This is a draft for review. Nothing has been published.**
+
+| File | What it is |
+|---|---|
+| `output/airlines_draft.mp4` | 1920×1080, 30 fps, about 10:20, VO + music bed + SFX, −14 LUFS |
+| `output/thumbnail.png` | 1280×720, "MILES FOR SALE" |
+| `output/captions.srt` | captions from the VO word timings |
+| `output/chapters.txt` | YouTube chapters (paste into the description) |
+| `output/transcript.txt` | the narration exactly as spoken |
+| `script.md` | the supplied script, verbatim (headings and citation markers included) |
+| `narration/sceneN.txt` | the narration text sent to the voice: headings, `delta+1`-style markers and `[q4cdn](…)` links removed, words unchanged |
+
+## Voiceover
+ElevenLabs, voice "Steven – Warm Explainer & Narrator", model `eleven_v4`, one take per scene, conversational read
+(no added pauses). `tools/build_timeline.py` checks that the transcribed words match the script word-for-word
+before building the timeline (it fails if any word is missing or changed). Scenes are joined with 1.3 s gaps;
+the end card holds 4.5 s after the last line.
+
+## Scene map (what each requirement became)
+1. **Checkout** (0:00): eggs and coffee, card tap, "+ miles earned" notification. `$8.2B` counts up on
+   "eight point two billion", labelled **FY2025 compensation from American Express**, stamped **≠ PROFIT** and
+   **≠ TICKET SALES**, with the source label.
+2. **Two receipts** (1:03): Receipt 1 = shopper / store / card issuer (card payment, charge on your account,
+   "fee to accept the card" with no amount). The store never connects to Delta, and the receipt says "DELTA: NOT ON
+   THIS RECEIPT". Receipt 2 = American Express ⇄ Delta marketing agreement (miles one way, payment the other,
+   no amount), which also covers the brand and certain travel benefits. The miles reward is a separate box.
+3. **Why Amex buys miles** (2:16): two cards, co-branded = both names; merchant fees / annual fees *on cards that
+   charge them* / interest *from customers who carry a balance*, stamped **NOT EVERY CARDHOLDER PAYS ALL THREE**;
+   issuer costs; everyday spending; drawer vs. wallet.
+4. **Why Delta sells miles** (3:42): timing; two travelers comparing the same flight, labelled
+   **ILLUSTRATION · ONE EXAMPLE, NOT ALL CARDHOLDERS**; "NOT LOCKED IN"; what each partner brings.
+5. **Timing** (4:58): allocation across travel / brand / benefits (equal boxes, marked not to scale); deferred
+   revenue for the travel portion only; **Partner pays → Future travel obligation → Passenger flies**, with
+   "only the travel portion waits for the flight"; cash ≠ revenue ≠ profit; $8.2B = rewards, benefits, rights.
+6. **Redemption examples** (6:39): Example A / Example B side by side. Every card and the header say
+   **HYPOTHETICAL — NOT DELTA PRICING**: $300 cash fare, $20 award taxes & fees, $280 saved,
+   20,000 mi = 1.4¢/mile, 40,000 mi = 0.7¢/mile.
+7. **The headline number** (8:08): $8.2B, FY2025, up approximately 11%, the source label, three things it doesn't
+   tell us, **Partnership compensation ≠ profit**, and the store-receipt analogy. There's no pie chart and no
+   "slice of revenue".
+8. **Back at the checkout + end card** (9:21): the same counter; Store – You – American Express – Delta linked
+   in a row (Delta links only to American Express); a ticket vs. a card; seat 24A vs. American Express.
+   The **end card** (from the comment question to the end, ~20 s) has the comment question, three answer chips,
+   and a dashed "NEXT UP" McDonald's tile you can cover with a YouTube end-screen video element.
+
+## Review checklist
+- [ ] Narration: every word of the script, in order; no headings, citations or links read aloud
+- [ ] $8.2B is always "compensation from American Express", never profit or ticket sales, never a revenue slice
+- [ ] Scene 2: no store→Delta payment arrow, no swipe-fee or per-mile amount
+- [ ] Scene 6: both examples visibly HYPOTHETICAL — NOT DELTA PRICING; figures match the script
+- [ ] Labels on screen long enough to read; music sits under the voice
+- [ ] No real logos (cards are a generic "AIRLINE CARD"; company names appear as plain text only)
+- [ ] Thumbnail text: MILES FOR SALE
+
+## Rebuild
+```bash
+cd airlines-explainer
+python3 tools/make_sfx.py            # audio/sfx/*.wav
+python3 tools/build_timeline.py      # timeline, captions, chapters, audio/vo_full.wav
+node tools/render.js 3               # output/.video.mp4 + output/sfx.json (≈10 min on 3 workers)
+python3 tools/mix.py                 # output/airlines_draft.mp4
+node tools/snap.js out.png scenes=2,6 2:10 6:20   # contact sheets of any moments
+```
+Preview a scene live: open `video/airlines.html?scenes=6&t=420&play`.

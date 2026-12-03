@@ -4,3 +4,7 @@ costco-explainer/output/*.wav
 costco-explainer/audio/
 node_modules/
 __pycache__/
+# airlines-explainer: regenerated locally (tools/make_sfx.py, make_music.py, build_timeline.py, render.js)
+airlines-explainer/audio/sfx/
+airlines-explainer/audio/*.wav
+airlines-explainer/output/.*
