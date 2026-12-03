@@ -8,3 +8,4 @@ __pycache__/
 airlines-explainer/audio/sfx/
 airlines-explainer/audio/*.wav
 airlines-explainer/output/.*
+airlines-explainer/output/airlines_draft.mp4
