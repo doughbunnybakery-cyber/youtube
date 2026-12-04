@@ -10,12 +10,12 @@
   .t1 span { color: #FFC24B; text-shadow: 0 0 70px rgba(255,194,75,.35), 0 18px 36px rgba(0,0,0,.6); }
   .note { position: absolute; font: 700 104px/1 "Caveat", cursive; color: #F7E8C6; white-space: nowrap; text-shadow: 0 6px 16px rgba(0,0,0,.6); }
   .note b { color: #FF5A4E; }
-  .tag { position: absolute; width: 500px; height: 250px; background: #FFC24B; border-radius: 26px 70px 70px 26px;
-    box-shadow: 0 26px 44px rgba(0,0,0,.55); color: #1F2B40; box-sizing: border-box; padding: 34px 0 0 112px; display: block; }
+  .tag { position: absolute; width: 430px; height: 214px; background: #FFC24B; border-radius: 26px 70px 70px 26px;
+    box-shadow: 0 26px 44px rgba(0,0,0,.55); color: #1F2B40; box-sizing: border-box; padding: 28px 0 0 100px; display: block; }
   .tag::before { content: ""; position: absolute; left: 38px; top: 50%; width: 40px; height: 40px; margin-top: -20px; border-radius: 50%;
     background: #1B2436; box-shadow: inset 0 0 0 6px #C99A2E; }
-  .tag .k { display: block; font: 800 34px "JetBrains Mono", monospace; letter-spacing: 4px; }
-  .tag .v { display: block; font: 900 128px/1 "Fraunces", serif; letter-spacing: -4px; margin-top: 4px; }
+  .tag .k { display: block; font: 800 30px "JetBrains Mono", monospace; letter-spacing: 4px; }
+  .tag .v { display: block; font: 900 112px/1 "Fraunces", serif; letter-spacing: -4px; margin-top: 4px; }
 </style></head>
 <body><div id="frame"><div id="mat"></div>
   <!-- soft spotlight behind the jet -->
@@ -44,9 +44,13 @@
   <div class="t1">MILES<br><span>FOR SALE</span></div>
 
   <!-- card at bottom right: the real buyer sits behind it -->
-  <div class="abs" style="left:1310px;top:530px;width:540px;height:338px;border-radius:32px;background:linear-gradient(135deg,#F7E8C6,#E7C46A);box-shadow:0 28px 50px rgba(0,0,0,.6);transform:rotate(-8deg)">
-    <div style="position:absolute;left:50px;top:112px;width:100px;height:76px;border-radius:14px;background:#B78F2F"></div>
-    <div class="mono" style="position:absolute;left:50px;bottom:40px;font-size:44px;font-weight:800;letter-spacing:3px">CREDIT CARD</div></div>
+  <div class="abs" style="left:1310px;top:625px;width:500px;height:312px;border-radius:32px;background:linear-gradient(135deg,#F7E8C6,#E7C46A);box-shadow:0 28px 50px rgba(0,0,0,.6);transform:rotate(-6deg)">
+    <div style="position:absolute;left:46px;top:100px;width:92px;height:70px;border-radius:14px;background:#B78F2F"></div>
+    <div class="mono" style="position:absolute;left:50px;bottom:40px;font-size:40px;font-weight:800;letter-spacing:3px">CREDIT CARD</div></div>
 
+  <!-- string from the wing down to the tag, which overlaps the card -->
+  <svg class="abs" style="left:0;top:0;overflow:visible" width="1920" height="1080">
+    <path d="M1380 345 C 1374 388, 1372 422, 1376 455" fill="none" stroke="#F7E8C6" stroke-width="6" stroke-linecap="round"/></svg>
+  <div class="tag" style="left:1250px;top:435px;transform:rotate(8deg)"><div class="k">PRICE</div><div class="v">$???</div></div>
   <div id="vig" style="position:absolute;inset:0;background:radial-gradient(ellipse at 45% 46%, transparent 52%, rgba(5,8,14,.62) 100%)"></div>
 </div></body></html>
