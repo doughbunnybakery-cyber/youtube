@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Short 03 — which card would you pull out?</title>
+<!-- Short 03 "Which card would you pull out?" 137.07–170.95 of the long-form draft, 1x, original VO.
+     Two cards in a wallet (one barely-noticed reward, one trip getting closer) -> the checkout, card B comes out ->
+     a co-branded card carries both names -> what each side brings -> the real prize: keep using the card. No invented numbers. -->
+<link rel="stylesheet" href="kit9.css"><link rel="stylesheet" href="shorts9.css">
+<style>
+  .wallet { position: relative; width: 820px; height: 520px; border-radius: 40px; background: linear-gradient(160deg, #7A5232, #5B3B22);
+    box-shadow: 0 30px 50px rgba(0,0,0,.55), inset 0 0 0 8px rgba(0,0,0,.12); }
+  .wallet::after { content: ""; position: absolute; left: 0; right: 0; top: 150px; bottom: 0; border-radius: 0 0 40px 40px;
+    background: linear-gradient(160deg, #6A4529, #4E321C); box-shadow: 0 -10px 20px rgba(0,0,0,.35); }
+  .bar { width: 560px; height: 34px; border-radius: 17px; background: rgba(247,232,198,.2); overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 0; background: var(--green); border-radius: 17px; }
+  .term { width: 330px; height: 470px; border-radius: 36px; background: #2B2F38; box-shadow: 0 26px 44px rgba(0,0,0,.55); box-sizing: border-box; padding: 34px; }
+  .term .scr { height: 170px; border-radius: 16px; background: #9FD7B9; font: 800 40px "JetBrains Mono", monospace; color: #133524;
+    display: flex; align-items: center; justify-content: center; }
+  .term .keys { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 30px; }
+  .term .keys i { height: 50px; border-radius: 12px; background: #454B57; }
+  .slot { font: 800 34px "JetBrains Mono", monospace; letter-spacing: 3px; padding: 10px 18px; border-radius: 10px; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="frame"></div>
+<script src="words.js"></script><script src="clip9.js"></script><script src="kit9.js"></script>
+<script>
+(function () {
+  const C = Clip(137.069, 170.949), { T, Te } = C;
+  const K = Kit({ A: 137.069 });
+  const { el, anno, draw, sfx, hit, beats, tick, clamp, out, io } = K;
+  const plane = (w) => `<svg width="${w}" height="${w * .45}" viewBox="0 0 880 400"><path d="M70 200 C70 160,110 140,170 140 L720 140 C800 140,860 170,860 200 C860 230,800 252,720 252 L170 252 C110 252,70 236,70 200Z" fill="#EEF2F8"/>
+    <path d="M130 142 L60 20 L140 20 L260 142Z" fill="#DCE3EE"/><path d="M380 220 L560 220 L360 360 L290 360Z" fill="#C9D2E0"/>
+    <path d="M760 152 C820 156,846 176,852 196 L790 196 C780 176,770 162,760 152Z" fill="#2A3A55"/></svg>`;
+
+  // ---- 1. two cards in a wallet ----
+  anno(`<div class="hook" style="font-size:92px">two cards.<br>one <em>checkout</em>.</div>`, 540, 170, T("imagine") - .1, { center: true });
+  sfx(T("imagine"), "pop", -15);
+  const WY = 760;
+  el(`<div class="wallet"></div>`, 130, WY + 120);
+  const cA = anno(`<div class="ccard blue" style="width:380px;height:238px"><div class="chipx" style="left:34px;top:70px;width:70px;height:52px"></div><div class="nm" style="font-size:30px;left:34px;bottom:26px">CARD A</div></div>`,
+    180, WY - 20, T("two cards"), { kind: "drop", rot: -6 });
+  const cB = anno(`<div class="ccard" style="width:380px;height:238px"><div class="chipx" style="left:34px;top:70px;width:70px;height:52px"></div><div class="nm" style="font-size:30px;left:34px;bottom:26px">CARD B ✈</div></div>`,
+    520, WY - 40, T("two cards") + .2, { kind: "drop", rot: 5 });
+  // the wallet front goes over the bottom of the cards
+  el(`<div style="width:820px;height:370px;border-radius:0 0 40px 40px;background:linear-gradient(160deg,#6A4529,#4E321C);box-shadow:0 -10px 20px rgba(0,0,0,.35)"></div>`, 130, WY + 270);
+  sfx(T("two cards"), "stamp", -18); sfx(T("two cards") + .2, "stamp", -18);
+  // card A: a reward you barely notice
+  anno(`<div class="hand" style="font-size:60px;color:rgba(247,232,198,.55)">A: a reward you barely notice</div>`, 540, WY + 700, T("one gives you"), { center: true });
+  // card B: a trip getting closer
+  const bar = anno(`<div style="display:flex;align-items:center;gap:26px"><div class="bar"><i></i></div>${plane(190)}</div>`, 540, WY + 830, T("the other shows"), { center: true, kind: "fade" });
+  tick((t) => { bar.querySelector("i").style.width = 82 * out((t - T("getting closer")) / 1.4) + "%"; });
+  anno(`<div class="hand green" style="font-size:64px">B: a trip you already want</div>`, 540, WY + 960, T("want to take") - .3, { center: true });
+  sfx(T("getting closer"), "whoosh", -20); sfx(T("want to take"), "sparkle", -18);
+
+  // ---- 2. the checkout: which card comes out? ----
+  const TY = 2700;
+  anno(`<div class="term"><div class="scr">TAP CARD</div><div class="keys">${"<i></i>".repeat(9)}</div></div>`, 375, TY, T("standing at"), { kind: "drop" });
+  anno(`<div class="hook" style="font-size:100px">which card<br>do you <em>pull out</em>?</div>`, 540, TY - 520, T("which card"), { center: true });
+  sfx(T("standing at"), "stamp", -17); sfx(T("which card"), "pop", -14);
+  // card B leaves the wallet and lands on the terminal
+  const tB = T("pull out");
+  tick((t) => { const p = io((t - tB) / .9); cB.style.translate = `${-210 * p}px ${(TY + 60 - (WY - 40)) * p}px`; cB.style.zIndex = p > 0 ? 5 : ""; });
+  tick((t) => { const g = clamp((t - tB) / .5); cA.firstElementChild.style.filter = g ? `grayscale(${g}) brightness(${1 - .3 * g})` : "none"; });
+  anno(`<div class="hand green">probably this one</div>`, 540, TY + 560, tB + .9, { center: true });
+  sfx(tB, "whoosh", -16); sfx(tB + .9, "ding", -13); hit(tB + .95, 8);
+
+  // ---- 3. co-branded: both names on one card ----
+  const BY = 4250;
+  anno(`<div class="hook" style="font-size:78px">the <em>co-branded</em> card bet</div>`, 540, BY - 520, T("cobranded card"), { center: true });
+  anno(`<div class="ccard" style="width:700px;height:440px;border-radius:40px"><div class="chipx" style="left:60px;top:150px;width:120px;height:90px"></div></div>`,
+    190, BY - 300, T("cobranded card"), { kind: "drop", rot: -3 });
+  anno(`<div class="slot" style="background:#4F8FE8;color:#0B1F3D">CARD COMPANY</div>`, 250, BY + 20, T("card companys"), { kind: "pop" });
+  anno(`<div class="slot" style="background:#1F2B40;color:#F7E8C6">AIRLINE ✈</div>`, 600, BY + 20, T("and the airlines"), { kind: "pop" });
+  anno(`<div class="hand amber">both names</div>`, 540, BY + 200, T("both names"), { center: true });
+  sfx(T("cobranded card"), "stamp", -15); sfx(T("card companys"), "pop", -16); sfx(T("and the airlines"), "pop", -16);
+  // what each side brings
+  const GY = BY + 450;
+  anno(`<div class="chip" style="font-size:40px">AIRLINE BRINGS</div>`, 540, GY, T("the airline brings"), { center: true, kind: "fade" });
+  anno(`<div class="co air" style="font-size:62px">BRAND</div>`, 210, GY + 110, T("a brand"), { kind: "drop", rot: -3 });
+  anno(`<div class="co air" style="font-size:62px">REWARDS</div>`, 540, GY + 110, T("and rewards"), { kind: "drop", rot: 3 });
+  anno(`<div class="hand" style="font-size:58px">that some customers already care about</div>`, 540, GY + 290, T("already care"), { center: true });
+  sfx(T("a brand"), "stamp", -17); sfx(T("and rewards"), "stamp", -17);
+  // card company gets: a reason to apply, and to keep using it
+  const KY = GY + 600;
+  anno(`<div class="chip" style="font-size:40px;background:#4F8FE8">CARD COMPANY GETS</div>`, 540, KY, T("the card company gets"), { center: true, kind: "fade" });
+  anno(`<div class="row" style="width:900px;font-size:56px"><b style="background:#4F8FE8">1</b>a reason to apply</div>`, 90, KY + 110, T("to apply"), { kind: "drop", rot: -1 });
+  anno(`<div class="row" style="width:900px;font-size:56px;background:#45C486;color:#0F2E1F"><b style="background:#0F2E1F">2</b>a reason to keep using it</div>`, 90, KY + 320, T("keep using"), { kind: "slam", rot: 1 });
+  anno(`<div class="hand amber">↑ the bigger prize</div>`, 540, KY + 520, T("more importantly"), { center: true });
+  sfx(T("to apply"), "stamp", -16); sfx(T("keep using"), "impact", -11); hit(T("keep using") + .05, 12); sfx(T("signed up"), "sparkle", -18);
+
+  C.shots(K, [[C.P0, 540, 520, 1.02], [T("two cards") - .2, 540, 960, .98], [T("one gives you") - .2, 540, 1120, .98],
+       [T("standing at") - .3, 540, 2300, .8], [tB + .2, 540, 2500, .76],
+       [T("cobranded card") - .3, 540, 4100, .98], [T("the airline brings") - .2, 540, 4750, .98],
+       [T("the card company gets") - .2, 540, 5600, .98], [C.P1, 540, 5620, 1.02]]);
+  beats([T("two cards"), T("which card"), T("cobranded card"), T("more importantly")]);
+})();
+</script>
+</body>
+</html>

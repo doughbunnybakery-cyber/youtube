@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Short 02 — two transactions</title>
+<!-- Short 02 "Your card purchase is secretly two transactions". 59.68–133.46 of the long-form draft, 1x, original VO.
+     Receipt 1 (you ⇄ store) -> no supermarket→Delta payment -> Receipt 2 (Delta ⇄ American Express) ->
+     both receipts side by side, the second one hidden -> fee ≠ agreement -> Delta needs a partner. No invented fees or prices. -->
+<link rel="stylesheet" href="kit9.css"><link rel="stylesheet" href="shorts9.css">
+</head>
+<body>
+<div id="frame"></div>
+<script src="words.js"></script><script src="clip9.js"></script><script src="kit9.js"></script>
+<script>
+(function () {
+  const C = Clip(59.68, 133.458), { T, Te } = C;
+  const K = Kit({ A: 59.68 });
+  const { el, anno, draw, count, loop, sfx, hit, beats, tick, clamp, out } = K;
+  const xmark = (w) => `<svg width="${w}" height="${w}" viewBox="0 0 100 100" style="overflow:visible"><path d="M10 10 L90 90 M90 10 L10 90" stroke="#E0473F" stroke-width="12" stroke-linecap="round"/></svg>`;
+  const darrow = (w, col = "#F7E8C6", dash = "") => `<svg width="${w}" height="60" style="overflow:visible"><path d="M0 30 L${w - 10} 30" stroke="${col}" stroke-width="9" stroke-linecap="round" ${dash}/>
+    <path d="M${w - 44} 4 L${w - 6} 30 L${w - 44} 56" fill="none" stroke="${col}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+  // ---- hook + receipt 1 ----
+  anno(`<div class="hook" style="font-size:88px">your card purchase is<br><em>two</em> transactions</div>`, 540, 140, T("two transactions") - .2, { center: true });
+  sfx(T("two transactions"), "pop", -14);
+  const r1 = anno(`<div class="rc" style="width:700px"><div class="hd" style="font-size:28px;letter-spacing:4px">RECEIPT 1 · YOU ⇄ STORE</div><hr>
+      <div class="ln"><span>EGGS</span></div><div class="ln"><span>COFFEE</span></div><hr>
+      <div class="ln a" style="color:#1F8A57"><span>STORE PAID</span><span>✓</span></div>
+      <div class="ln b" style="color:#7B7F88"><span>ON YOUR CARD BILL</span><span>✓</span></div></div>`, 190, 500, T("first transaction"), { kind: "drop", rot: -2 });
+  const [ra, rb] = [r1.querySelector(".a"), r1.querySelector(".b")];
+  tick((t) => { ra.style.opacity = clamp((t - T("store gets paid")) / .2); rb.style.opacity = clamp((t - T("charge appears")) / .2); });
+  sfx(T("first transaction") + .1, "print", -15); sfx(T("store gets paid"), "tick", -16); sfx(T("charge appears"), "tick", -16);
+  anno(`<div class="hand amber">the one you see</div>`, 540, 1320, T("the one you see"), { center: true });
+  anno(`<div class="chip">MERCHANT FEE</div>`, 540, 1440, T("merchant pays"), { center: true, kind: "pop" });
+  anno(`<div class="hand" style="font-size:62px">the store pays to accept cards</div>`, 540, 1530, T("merchant pays") + .3, { center: true });
+  sfx(T("merchant pays"), "pop", -15);
+  // not a direct payment supermarket -> Delta
+  const NY = 1900;
+  anno(`<div class="co store">STORE</div>`, 90, NY, T("part of the economics"), { kind: "drop" });
+  anno(`<div class="co air">DELTA</div>`, 680, NY, T("part of the economics") + .15, { kind: "drop" });
+  anno(darrow(220, "#F7E8C6", 'stroke-dasharray="18 16"'), 420, NY + 34, T("direct payment"), { kind: "left" });
+  anno(xmark(120), 465, NY + 6, T("supermarket to delta"), { kind: "pop" });
+  anno(`<div class="hand red">not a direct payment</div>`, 540, NY + 190, T("supermarket to delta") + .2, { center: true });
+  sfx(T("part of the economics"), "stamp", -18); sfx(T("supermarket to delta"), "buzz", -15); hit(T("supermarket to delta") + .05, 8);
+
+  // ---- receipt 2, behind the scenes ----
+  const SY = 2700;
+  anno(`<div class="chip">BEHIND THE SCENES</div>`, 540, SY - 120, T("behind the scenes"), { center: true, kind: "fade" });
+  const r2 = anno(`<div class="rc" style="width:760px"><div class="hd" style="font-size:28px;letter-spacing:4px">RECEIPT 2 · DELTA ⇄ AMEX</div><hr>
+      <div class="ln" style="font-size:44px"><span>MARKETING AGREEMENT</span></div><hr>
+      <div class="ln a" style="font-size:44px"><span>MILES → AMEX</span></div>
+      <div class="ln b" style="font-size:44px"><span>USE OF DELTA BRAND</span></div>
+      <div class="ln c" style="font-size:44px"><span>TRAVEL BENEFITS</span></div></div>`, 160, SY, T("second transaction"), { kind: "drop", rot: 2 });
+  const [qa, qb, qc] = ["a", "b", "c"].map((c) => r2.querySelector("." + c));
+  tick((t) => { qa.style.opacity = clamp((t - T("sells miles")) / .2); qb.style.opacity = clamp((t - T("delta brand")) / .2); qc.style.opacity = clamp((t - T("travel benefits")) / .2); });
+  sfx(T("second transaction"), "whoosh", -18); sfx(T("second transaction") + .2, "print", -15); sfx(T("marketing agreement"), "stamp", -16);
+  sfx(T("sells miles"), "print", -16); sfx(T("delta brand"), "print", -17); sfx(T("travel benefits"), "print", -17);
+  anno(`<div class="pill" style="font-size:60px">+ MILES ✈</div>`, 540, SY + 830, T("reward eligible"), { center: true, kind: "pop" });
+  anno(`<div class="hand amber" style="font-size:62px">rewards for eligible card spending</div>`, 540, SY + 970, T("reward eligible") + .3, { center: true });
+  sfx(T("reward eligible"), "coin", -14);
+
+  // ---- two receipts side by side ----
+  const BY = 4400;
+  anno(`<div class="hook" style="font-size:100px">two receipts</div>`, 540, BY - 300, T("two receipts"), { center: true });
+  const mini1 = anno(`<div class="rc" style="width:440px;padding:30px 34px 46px"><div class="hd" style="font-size:24px">RECEIPT 1</div><hr>
+      <div class="ln" style="font-size:36px">EGGS</div><div class="ln" style="font-size:36px">COFFEE</div><hr>
+      <div class="ln" style="font-size:30px;color:#1F8A57">YOU ⇄ STORE</div></div>`, 70, BY, T("two receipts") + .1, { kind: "drop", rot: -3 });
+  const mini2 = anno(`<div class="rc" style="width:440px;padding:30px 34px 46px"><div class="hd" style="font-size:24px">RECEIPT 2</div><hr>
+      <i class="redact"></i><i class="redact" style="width:70%"></i><i class="redact" style="width:85%"></i><hr>
+      <div class="ln" style="font-size:30px;color:#1F5FB8">DELTA ⇄ AMEX</div></div>`, 570, BY, T("two receipts") + .3, { kind: "drop", rot: 3 });
+  sfx(T("two receipts") + .1, "stamp", -17); sfx(T("two receipts") + .3, "stamp", -17);
+  loop(40, BY - 40, 500, 560, "#45C486", T("receipt one"));
+  anno(`<div class="hand green" style="font-size:58px">your grocery purchase</div>`, 290, BY + 560, T("receipt one") + .2, { center: true });
+  loop(540, BY - 40, 500, 560, "#4F8FE8", T("receipt two"));
+  anno(`<div class="hand" style="font-size:58px;color:#8FB8F2">two companies</div>`, 790, BY + 560, T("receipt two") + .2, { center: true });
+  sfx(T("receipt one"), "pop", -17); sfx(T("receipt two"), "pop", -17);
+  // what you see / what you don't
+  anno(`<div class="big" style="font-size:96px">👁 ✓</div>`, 290, BY + 700, T("you see the first"), { center: true, kind: "pop" });
+  anno(`<div class="pill" style="font-size:44px;padding:14px 26px">+ MILES</div>`, 290, BY + 840, T("the miles in"), { center: true, kind: "pop" });
+  tick((t) => { const g = clamp((t - T("dont see")) / .4); mini2.firstElementChild.style.filter = g ? `blur(${g * 5}px) brightness(${1 - .35 * g})` : "none"; });
+  anno(`<div class="huge" style="font-size:240px">?</div>`, 790, BY + 120, T("dont see") + .2, { center: true, kind: "pop" });
+  anno(`<div class="hand red" style="font-size:56px">hidden from you</div>`, 790, BY + 700, T("dont see") + .3, { center: true });
+  anno(`<div class="hand amber" style="font-size:60px">your total can't tell you what Amex paid</div>`, 540, BY + 1000, T("grocery total"), { center: true });
+  sfx(T("you see the first"), "ding", -16); sfx(T("dont see"), "buzz", -16); sfx(T("grocery total"), "pop", -17);
+
+  // ---- two different things; Delta needs a partner ----
+  const DY = 6100;
+  anno(`<div class="co store" style="font-size:66px">MERCHANT FEE</div>`, 540, DY, T("merchant fee"), { center: true, kind: "drop" });
+  anno(`<div class="huge red" style="font-size:180px">≠</div>`, 540, DY + 140, T("two different things"), { center: true, kind: "pop" });
+  anno(`<div class="co air" style="font-size:66px">AIRLINE AGREEMENT</div>`, 540, DY + 370, T("airline agreement"), { center: true, kind: "drop" });
+  sfx(T("merchant fee"), "stamp", -17); sfx(T("airline agreement"), "stamp", -17); sfx(T("two different things"), "impact", -11); hit(T("two different things") + .05, 10);
+  const EY = 7650;
+  anno(`<div class="hand" style="font-size:70px">Delta doesn't need the store</div>`, 540, EY - 200, T("doesnt need"), { center: true });
+  anno(`<div class="co store" style="font-size:72px">STORE → ✈ TICKET</div>`, 540, EY - 20, T("sell a ticket"), { center: true, kind: "drop", rot: -3 });
+  anno(xmark(170), 455, EY - 40, T("sell a ticket") + .25, { kind: "pop" });
+  anno(`<div class="co amex" style="font-size:74px">A PARTNER</div>`, 540, EY + 300, T("it needs a partner"), { center: true, kind: "slam", rot: -3 });
+  anno(`<div class="hand green" style="font-size:64px">with a reason to reward you</div>`, 540, EY + 470, T("reason to reward"), { center: true });
+  anno(`<div class="hand amber" style="font-size:64px">for buying groceries</div>`, 540, EY + 570, T("buying groceries"), { center: true });
+  sfx(T("sell a ticket") + .25, "buzz", -16); sfx(T("it needs a partner"), "impact", -11); hit(T("it needs a partner") + .05, 12); sfx(T("buying groceries"), "coin", -15);
+
+  C.shots(K, [[C.P0, 540, 700, 1.0], [T("first transaction") - .2, 540, 900, .98], [T("merchant pays") - .2, 540, 1150, .98],
+       [T("part of the economics") - .2, 540, 1950, .96],
+       [T("second transaction") - .2, 540, 3020, 1.0], [T("reward eligible") - .2, 540, 3250, .96],
+       [T("two receipts") - .2, 540, 4620, 1.0], [T("you see the first") - .2, 540, 4800, .96],
+       [T("merchant fee") - .2, 540, 6280, 1.04], [T("doesnt need") - .2, 540, 7840, 1.0], [C.P1, 540, 7860, 1.03]]);
+  beats([T("two transactions"), T("second transaction"), T("two receipts"), T("merchant fee")]);
+})();
+</script>
+</body>
+</html>

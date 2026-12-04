@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Short 05 — $8.2 billion ≠ profit</title>
+<!-- Short 05 "$8.2 billion ≠ profit". 491.37–546.57 of the long-form draft, 1x, original VO.
+     $8.2B (FY2025 compensation from American Express, up approximately 11%, source label) -> useful clues: size, direction ->
+     three things it doesn't tell us -> it measures scale -> the misleading comparison -> store receipt total vs take-home ->
+     different questions. No revenue slice, no invented numbers. -->
+<link rel="stylesheet" href="kit9.css"><link rel="stylesheet" href="shorts9.css">
+<style>
+  .env { width: 380px; height: 260px; border-radius: 16px; background: #E7DCC6; position: relative; box-shadow: 0 20px 34px rgba(0,0,0,.45); overflow: hidden; }
+  .env::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 150px; background: #D8CAAE; clip-path: polygon(0 0, 100% 0, 50% 100%); }
+  .env b { position: absolute; left: 0; right: 0; bottom: 26px; text-align: center; font: 800 30px "JetBrains Mono", monospace; letter-spacing: 3px; color: #5B5446; }
+</style>
+</head>
+<body>
+<div id="frame"></div>
+<script src="words.js"></script><script src="clip9.js"></script><script src="kit9.js"></script>
+<script>
+(function () {
+  const C = Clip(491.369, 546.569), { T, Te } = C;
+  const K = Kit({ A: 491.369 });
+  const { el, anno, draw, count, sfx, hit, beats, tick, clamp, out } = K;
+  const xmark = (w) => `<svg width="${w}" height="${w}" viewBox="0 0 100 100" style="overflow:visible"><path d="M10 10 L90 90 M90 10 L10 90" stroke="#E0473F" stroke-width="12" stroke-linecap="round"/></svg>`;
+
+  // ---- 1. the headline number ----
+  anno(`<div class="hook" style="font-size:84px">what <em>$8.2 billion</em><br>doesn't tell you</div>`, 540, 170, C.P0 + .1, { center: true });
+  const big = anno(`<div class="huge" style="font-size:300px">$0.0B</div>`, 540, 520, T("eight point two"), { center: true, kind: "fade", dur: .15 });
+  count(big.firstElementChild, T("eight point two"), 1.4, 0, 8.2, (v) => `$${v.toFixed(1)}B`);
+  anno(`<div style="font:700 44px/1.3 'JetBrains Mono',monospace;color:rgba(247,232,198,.88);text-align:center">FY2025 compensation<br>from American Express</div>`,
+    540, 870, T("the compensation"), { center: true });
+  anno(`<div class="big green" style="font-size:86px">↑ up approximately 11%</div>`, 540, 1050, T("rose about"), { center: true, kind: "pop" });
+  anno(`<div class="hand amber" style="font-size:60px">growth in spending on co-branded cards</div>`, 540, 1190, T("growth in spending"), { center: true });
+  anno(`<div class="src" style="font-size:26px;text-align:center">Source: Delta Air Lines FY2025 Form 10-K<br>and full-year results</div>`, 540, 1300, T("the compensation") + .5, { center: true, kind: "fade" });
+  sfx(T("eight point two"), "riser", -20); sfx(Te("billion dollars"), "ding", -12); sfx(T("rose about"), "coin", -15);
+  // useful clues
+  anno(`<div style="display:flex;gap:30px"><div class="tag yes" style="font-size:66px">SIZE ✓</div><div class="tag yes" style="font-size:66px">DIRECTION ✓</div></div>`,
+    540, 1450, T("size and direction"), { center: true, kind: "pop" });
+  sfx(T("size and direction"), "stamp", -15);
+
+  // ---- 2. what it doesn't tell us ----
+  const NY = 2500;
+  anno(`<div class="hook" style="font-size:92px">what it <em>doesn't</em> tell us</div>`, 540, NY, T("doesnt tell us"), { center: true });
+  [["Delta's profit on the deal", T("how much profit")], ["the price of one mile", T("single mile")], ["what one customer saved", T("customer saved")]].forEach(([tx, at], k) => {
+    anno(`<div class="row" style="width:900px;font-size:58px"><b>✗</b>${tx}</div>`, 90, NY + 180 + k * 220, at, { kind: "drop", rot: k % 2 ? 1.5 : -1.5 });
+    sfx(at + .05, "stamp", -15); hit(at + .1, 5);
+  });
+  sfx(T("doesnt tell us"), "whoosh", -18);
+
+  // ---- 3. it measures scale ----
+  const SY = 3700;
+  anno(`<div class="chip" style="font-size:44px">IT MEASURES</div>`, 540, SY, T("measures the scale"), { center: true, kind: "fade" });
+  const ruler = el(`<div style="width:900px;height:110px;border-radius:14px;background:var(--amber);position:relative;box-shadow:0 16px 28px rgba(0,0,0,.4)">
+      ${Array.from({ length: 19 }, (_, k) => `<i style="position:absolute;left:${30 + k * 46}px;top:0;width:6px;height:${k % 3 ? 34 : 62}px;background:#1F2B40"></i>`).join("")}</div>`, 90, SY + 110);
+  K.animate(ruler, T("measures the scale"), { kind: "left" });
+  anno(`<div class="big" style="font-size:110px">the scale</div>`, 540, SY + 260, T("the scale"), { center: true, kind: "pop" });
+  anno(`<div class="hand red" style="font-size:64px">not what each side got to keep</div>`, 540, SY + 410, T("not what each"), { center: true });
+  sfx(T("measures the scale"), "whoosh", -18); sfx(T("the scale"), "pop", -15); sfx(T("got to keep"), "buzz", -17);
+
+  // ---- 4. the misleading comparison ----
+  const MY = 4800;
+  anno(`<div class="hand amber" style="font-size:70px">the misleading comparison</div>`, 540, MY, T("misleading"), { center: true });
+  anno(`<div class="co amex" style="font-size:80px">$8.2B payment</div>`, 540, MY + 120, T("the whole payment"), { center: true, kind: "drop" });
+  anno(`<div class="huge red" style="font-size:150px">vs</div>`, 540, MY + 290, T("with deltas profit") , { center: true, kind: "pop" });
+  anno(`<div class="co air" style="font-size:80px">Delta's profit</div>`, 540, MY + 470, T("deltas profit"), { center: true, kind: "drop" });
+  const claim = anno(`<div class="paper" style="padding:26px 40px;font:900 50px/1 Fraunces,serif;white-space:nowrap">“the card makes more than flying”</div>`,
+    540, MY + 700, T("and declare"), { center: true, kind: "fade" });
+  const strike = el(`<svg width="980" height="100" style="overflow:visible"><path d="M20 70 C 300 20, 640 80, 960 20" fill="none" stroke="#E0473F" stroke-width="16" stroke-linecap="round"/></svg>`, 50, MY + 690);
+  draw(strike.querySelector("path"), T("than flying"), .3);
+  sfx(T("misleading"), "pop", -16); sfx(T("the whole payment"), "stamp", -16); sfx(T("deltas profit"), "stamp", -16); sfx(T("than flying"), "buzz", -13); hit(T("than flying") + .05, 10);
+  anno(`<div class="hand" style="font-size:56px">one partner's payment vs what's left after expenses</div>`, 540, MY + 860, T("one partner"), { center: true });
+
+  // ---- 5. the store receipt ----
+  const RY = 6300;
+  anno(`<div class="rc" style="width:420px"><div class="hd" style="font-size:26px">STORE RECEIPT</div><hr>
+      <i class="redact" style="background:#D9D0BE"></i><i class="redact" style="background:#D9D0BE;width:70%"></i><hr>
+      <div class="ln" style="font-size:44px"><b>TOTAL</b><b>$$$</b></div></div>`, 80, RY, T("store receipt"), { kind: "drop", rot: -3 });
+  anno(`<div class="huge" style="font-size:150px">≠</div>`, 540, RY + 120, T("with what"), { center: true, kind: "pop" });
+  anno(`<div class="env"><b>TAKE-HOME</b></div>`, 620, RY + 60, T("took home"), { kind: "drop", rot: 3 });
+  anno(`<div class="hand amber" style="font-size:62px">total vs what the owner took home</div>`, 540, RY + 400, T("took home") + .2, { center: true });
+  sfx(T("store receipt"), "print", -15); sfx(T("took home"), "stamp", -16);
+  // different questions
+  const QY = RY + 640;
+  anno(`<div class="hand" style="font-size:70px">neither number is useless</div>`, 540, QY, T("neither number"), { center: true });
+  anno(`<div style="display:flex;gap:30px"><div class="tag yes" style="font-size:52px">HOW BIG?</div><div class="tag" style="font-size:52px;background:var(--amber);color:#1F2B40">HOW PROFITABLE?</div></div>`,
+    540, QY + 130, T("different questions"), { center: true, kind: "pop" });
+  anno(`<div class="hand green" style="font-size:66px">different questions</div>`, 540, QY + 320, T("different questions") + .3, { center: true });
+  sfx(T("neither number"), "pop", -16); sfx(T("different questions"), "ding", -13); sfx(T("different questions") + .2, "sparkle", -18);
+
+  C.shots(K, [[C.P0, 540, 640, 1.0], [T("the compensation") - .2, 540, 860, .96], [T("useful clues") - .2, 540, 1050, .9],
+       [T("doesnt tell us") - .05, 540, 2960, .96, .5],
+       [T("measures the scale") - .3, 540, 3980, 1.0],
+       [T("misleading") - .3, 540, 5250, .94], [T("one partner") - .2, 540, 5300, .92],
+       [T("store receipt") - .3, 540, 6650, 1.0], [T("neither number") - .3, 540, 6980, .94], [C.P1, 540, 7000, .97]]);
+  beats([T("eight point two"), T("doesnt tell us"), T("misleading"), T("store receipt")]);
+})();
+</script>
+</body>
+</html>

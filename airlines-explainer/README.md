@@ -81,3 +81,23 @@ sentence back over the English cue timings (Japanese breaks only at phrase bound
 in this session, not by a professional translator, so a native speaker's spot-check is worthwhile before upload.
 
 Upload: YouTube Studio → Subtitles → Add language → Upload file → With timing.
+
+## Shorts (vertical 1080×1920, 1×, original VO)
+
+Five Shorts cut from the long-form draft, each rebuilt as its own 9:16 page in the same receipt world (dark grid mat,
+ivory paper, Fraunces / Caveat / JetBrains Mono, the original simple SFX). No captions burned in.
+
+| File (`output/shorts/`) | VO (long-form s) | Page |
+|---|---|---|
+| `01_who_paid_delta_for_your_miles.mp4` | 0.80–56.45 | `video/short01.html` |
+| `02_your_card_purchase_is_two_transactions.mp4` | 59.68–133.46 | `video/short02.html` |
+| `03_which_card_would_you_pull_out.mp4` | 137.07–170.95 | `video/short03.html` |
+| `04_same_flight_half_the_value.mp4` | 409.14–479.06 | `video/short04.html` (pinned "HYPOTHETICAL — NOT DELTA PRICING" on every frame) |
+| `05_8.2_billion_isnt_profit.mp4` | 491.37–546.57 | `video/short05.html` |
+
+- The VO is cut exactly at word boundaries and never extended; picture and music run ~0.4 s before and ~1.3 s after
+  so the Shorts don't start or stop on a hard cut. Mixed like the long-form: music ducked under the voice, −14 LUFS.
+- Pages use `video/kit9.js` / `kit9.css` (the Costco Shorts kit), `video/shorts9.css`, and `video/clip9.js`
+  (`Clip(A, B)` sets the window; `T("phrase")` places cues on the real word timings).
+- Render: `node tools/render_short.js shortNN.html <name>` (`AUDIO_ONLY=1` remixes sound only).
+  Check frames first: `node tools/snap9.js shortNN.html out.png <t> [t ...]`.
