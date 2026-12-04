@@ -3,19 +3,37 @@
 <link rel="stylesheet" href="kit16.css"><link rel="stylesheet" href="airlines.css">
 <style>
   #mat { background-size: 400px 400px, 400px 400px, 80px 80px, 80px 80px, 100% 100%; }
-  .t1 { position: absolute; left: 80px; top: 250px; font: 900 222px/.92 "Fraunces", serif; color: #F7E8C6; letter-spacing: -8px; text-shadow: 0 14px 30px rgba(0,0,0,.45); }
-  .t1 span { color: #45C486; }
+  .t1 { position: absolute; left: 70px; top: 250px; font: 900 226px/.88 "Fraunces", serif; color: #F7E8C6; letter-spacing: -9px;
+    text-shadow: 0 16px 34px rgba(0,0,0,.55); }
+  .t1 span { color: #45C486; text-shadow: 0 0 60px rgba(69,196,134,.45), 0 16px 34px rgba(0,0,0,.55); }
+  .note { position: absolute; font: 700 92px/1 "Caveat", cursive; color: #FFC24B; white-space: nowrap; text-shadow: 0 6px 16px rgba(0,0,0,.5); }
+  .stamp { position: absolute; padding: 10px 34px; border: 12px solid #E0473F; border-radius: 18px; color: #E0473F;
+    font: 900 118px/1 "Fraunces", serif; letter-spacing: 4px; opacity: .93; mix-blend-mode: multiply; }
 </style></head>
 <body><div id="frame"><div id="mat"></div>
+  <div class="note" style="left:86px;top:110px;transform:rotate(-3deg)">who's really buying them?</div>
   <div class="t1">MILES<br><span>FOR SALE</span></div>
-  <div class="abs rcpt" style="left:1360px;top:80px;width:480px;height:640px;transform:rotate(5deg)">
-    <div class="hd" style="text-align:center">GROCERY STORE</div><div style="border-top:3px dashed #D9D0BE;margin:18px 0"></div>
-    <div class="mono" style="font-size:46px;padding:10px 0">EGGS</div><div class="mono" style="font-size:46px;padding:10px 0">COFFEE</div>
-    <div style="border-top:3px dashed #D9D0BE;margin:14px 0"></div>
-    <div style="font:900 74px/1 Fraunces,serif;color:#1F8A57;margin-top:26px">+ MILES ✈</div>
-    <div class="hand" style="font-size:64px;color:#7B7F88;margin-top:30px">who paid for these?</div></div>
-  <div class="abs" style="left:1230px;top:730px;width:420px;height:264px;border-radius:24px;background:linear-gradient(135deg,#F7E8C6,#E7C46A);box-shadow:0 22px 40px rgba(0,0,0,.5);transform:rotate(-9deg)">
+  <!-- red marker underline under FOR SALE -->
+  <svg class="abs" style="left:70px;top:690px;overflow:visible" width="1000" height="80">
+    <path d="M10 50 C 280 20, 640 66, 960 26" fill="none" stroke="#E0473F" stroke-width="22" stroke-linecap="round"/></svg>
+
+  <div class="abs" style="left:1210px;top:610px;width:430px;height:272px;border-radius:24px;background:linear-gradient(135deg,#F7E8C6,#E7C46A);box-shadow:0 22px 40px rgba(0,0,0,.5);transform:rotate(-12deg)">
     <div style="position:absolute;left:36px;top:86px;width:74px;height:56px;border-radius:10px;background:#B78F2F"></div>
     <div class="mono" style="position:absolute;left:36px;bottom:28px;font-size:32px;font-weight:800;letter-spacing:2px">AIRLINE CARD ✈</div></div>
-  <div id="vig" style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 46%, transparent 55%, rgba(5,8,14,.55) 100%)"></div>
+
+  <div class="abs rcpt" style="left:1360px;top:70px;width:500px;height:700px;transform:rotate(6deg)">
+    <div class="hd" style="text-align:center">GROCERY STORE</div><div style="border-top:3px dashed #D9D0BE;margin:18px 0"></div>
+    <div class="mono" style="font-size:50px;padding:10px 0">EGGS</div><div class="mono" style="font-size:50px;padding:10px 0">COFFEE</div>
+    <div style="border-top:3px dashed #D9D0BE;margin:14px 0"></div>
+    <div style="position:relative;font:900 86px/1 Fraunces,serif;color:#1F8A57;margin-top:40px">+ MILES
+      <svg style="position:absolute;left:-46px;top:-46px;overflow:visible" width="420" height="180">
+        <path d="M60 30 C 180 -10, 390 10, 400 90 C 410 170, 140 180, 40 140 C -30 110, 10 40, 120 20" fill="none" stroke="#E0473F" stroke-width="12" stroke-linecap="round"/></svg></div>
+    <div class="stamp" style="left:40px;top:440px;transform:rotate(-14deg)">SOLD</div></div>
+
+  <!-- red arrow from the title to the circled miles -->
+  <svg class="abs" style="left:1020px;top:340px;overflow:visible" width="300" height="200">
+    <path d="M10 170 C 90 60, 180 40, 270 60" fill="none" stroke="#E0473F" stroke-width="18" stroke-linecap="round"/>
+    <path d="M225 18 L282 62 L222 104" fill="none" stroke="#E0473F" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/></svg>
+
+  <div id="vig" style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 46%, transparent 52%, rgba(5,8,14,.62) 100%)"></div>
 </div></body></html>

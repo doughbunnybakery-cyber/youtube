@@ -8,7 +8,7 @@ JetBrains Mono receipts, and the original simple synthesized sound effects.
 | File | What it is |
 |---|---|
 | `output/airlines_draft_review.mp4` | **the draft to watch**: 1920×1080, 30 fps, 10:20, VO + music bed + SFX, about −14 LUFS. This is a smaller review encode (76 MB, film grain smoothed); the full-quality master `output/airlines_draft.mp4` (307 MB) is over GitHub's file limit, so it isn't in the repo. Rebuild it with the steps below. |
-| `output/thumbnail.png` | 1280×720, "MILES FOR SALE" |
+| `output/thumbnail.png` | 1280×720, "MILES FOR SALE" with circled miles, SOLD stamp and "who's really buying them?" (source: `video/thumbnail.html`) |
 | `output/captions.srt` | captions from the VO word timings |
 | `output/chapters.txt` | YouTube chapters (paste into the description) |
 | `output/transcript.txt` | the narration exactly as spoken |
