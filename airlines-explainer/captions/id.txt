@@ -1,0 +1,146 @@
+0	Kamu masuk ke supermarket, ambil telur dan kopi, lalu bayar pakai kartu kredit Delta.
+1	Saat transaksinya muncul di akunmu, kamu sudah dapat mil untuk penerbangan.
+2	Kamu tidak pergi ke bandara.
+3	Kamu tidak membeli tiket pesawat.
+4	Dan bagi supermarket, kamu cuma membeli telur dan kopi.
+5	Jadi, siapa yang membayar Delta untuk mil itu?
+6	Jawabannya American Express.
+7	Tapi yang menarik adalah kenapa perusahaan kartu kredit mau membeli mil maskapai, dan kenapa maskapai mau menjualnya sebelum ada yang memesan penerbangan.
+8	Pada 2025, Delta melaporkan kompensasi sebesar 8,2 miliar dolar dari American Express terkait kemitraan SkyMiles-nya.
+9	Itu naik sekitar 11% dari tahun sebelumnya.
+10	Itu bukan laba 8 miliar dolar, dan juga bukan tiket pesawat senilai 8 miliar dolar.
+11	Itu kompensasi dari sebuah kemitraan yang bisa menghasilkan uang bagi maskapai bahkan ketika perjalanan berikutnya pelanggan masih berbulan-bulan lagi.
+12	Untuk melihat cara kerjanya, mari ikuti belanjaan di supermarket tadi.
+13	Ada dua transaksi di sini, dan keduanya mudah tertukar.
+14	Transaksi pertama adalah yang kamu lihat.
+15	Kamu bayar pakai kartu, toko menerima pembayaran belanjaanmu, dan tagihannya muncul di akun kartu kreditmu.
+16	Pedagang membayar untuk bisa menerima kartu.
+17	Pembayaran itu bagian dari ekonomi bisnis kartu, tapi bukan pembayaran langsung dari supermarket ke Delta.
+18	Transaksi kedua terjadi di balik layar.
+19	Delta dan American Express punya perjanjian pemasaran tersendiri.
+20	Lewat perjanjian itu, Delta menjual mil ke American Express, yang bisa memakainya untuk memberi hadiah atas belanja kartu yang memenuhi syarat.
+21	Kesepakatan itu juga mencakup lebih dari sekadar mil, termasuk penggunaan merek Delta dan manfaat perjalanan tertentu.
+22	Bayangkan ini sebagai dua struk.
+23	Struk pertama adalah belanjaanmu di supermarket.
+24	Struk kedua milik dua perusahaan yang berbisnis satu sama lain.
+25	Kamu melihat struk pertama dan mil di akunmu.
+26	Kamu tidak melihat struk kedua, dan kamu tidak bisa memakai total belanjaanmu untuk menghitung berapa yang dibayar American Express ke Delta untuk hadiahmu.
+27	Biaya pedagang dan perjanjian maskapai adalah dua hal yang berbeda.
+28	Perbedaan itu penting karena menjawab separuh pertama misterinya: Delta tidak butuh supermarket untuk menjual tiket.
+29	Delta butuh mitra yang punya alasan untuk memberimu hadiah karena belanja kebutuhan sehari-hari.
+30	Lalu, apa untungnya bagi American Express?
+31	Bayangkan kamu punya dua kartu di dompet.
+32	Yang satu memberi hadiah yang hampir tidak kamu sadari.
+33	Yang lain menunjukkan kamu makin dekat ke perjalanan yang memang ingin kamu lakukan.
+34	Kamu sedang di kasir.
+35	Kartu mana yang lebih mungkin kamu keluarkan?
+36	Itulah taruhan di balik kartu co-branded.
+37	“Co-branded” artinya kartu itu membawa dua nama: nama perusahaan kartu dan nama maskapai.
+38	Maskapai membawa merek dan hadiah yang sudah dipedulikan sebagian pelanggan.
+39	Perusahaan kartu mendapat alasan agar orang-orang itu mendaftar, dan yang lebih penting, alasan untuk terus memakai kartunya setelah mendaftar.
+40	Perusahaan kartu bisa menghasilkan uang dari biaya pedagang, iuran tahunan pada kartu yang mengenakannya, dan bunga dari nasabah yang membawa saldo.
+41	Itu bukan tiga biaya yang dibayar setiap pemegang kartu.
+42	Orang yang tidak membayar bunga tetap bisa jadi nasabah berharga kalau rutin belanja pakai kartu itu.
+43	Dan penerbit kartu juga punya biaya, termasuk hadiah dan risiko sebagian saldo tidak dilunasi.
+44	Karena itulah contoh supermarket lebih penting daripada kelihatannya.
+45	Kebanyakan orang tidak membeli tiket pesawat setiap minggu.
+46	Tapi mereka membeli barang sehari-hari setiap saat.
+47	American Express tidak hanya bersaing untuk pembelian tiket pesawat berikutnya.
+48	Ia bersaing untuk jadi kartu yang kamu ambil saat tidak ada perjalanan yang direncanakan.
+49	Bonus sambutan bisa membuat orang mencoba kartunya.
+50	Pertanyaan sebenarnya bagi penerbit adalah apa yang terjadi setelah itu.
+51	Apakah kartunya berakhir di laci?
+52	Atau janji perjalanan berikutnya membuatnya jadi kartu yang tetap ada di dompet?
+53	Bagi Delta, daya tariknya dimulai dari soal waktu.
+54	Penjualan tiket biasanya dimulai saat seseorang ingin pergi ke suatu tempat.
+55	Kemitraan kartu tidak perlu menunggu momen itu.
+56	Kemitraan ini memberi maskapai hubungan bisnis dengan perusahaan yang nasabahnya berbelanja setiap hari.
+57	Sekarang bayangkan dua penumpang melihat penerbangan yang sama.
+58	Yang satu tidak punya saldo loyalitas dan senang membandingkan maskapai apa pun yang muncul di pencarian.
+59	Yang lain sudah mengumpulkan mil Delta berbulan-bulan, mungkin punya manfaat kartu yang bisa dipakai, dan mengecek Delta lebih dulu.
+60	Penumpang kedua itu tidak terkunci.
+61	Kalau jam atau harganya tidak cocok, ia bisa memesan di tempat lain.
+62	Tapi Delta punya alasan untuk ingin jadi maskapai yang ia cek sebelum mulai membandingkan.
+63	Mil tidak hanya menghargai pembelian sebelumnya.
+64	Mil bisa memengaruhi di mana pelanggan mencari pembelian berikutnya.
+65	Ini juga berlaku sebaliknya.
+66	Kalau seseorang sudah rutin terbang dengan Delta, American Express tidak perlu menjelaskan kenapa mil itu penting.
+67	Maskapai sudah melakukan sebagian pekerjaan itu.
+68	Itulah yang dibawa kedua mitra: Delta memberi American Express hadiah yang dikenal nasabahnya, dan American Express memberi Delta cara untuk ikut dalam pembelian yang tidak ada hubungannya dengan terbang.
+69	Tapi apakah Delta pada dasarnya dibayar untuk memunculkan angka di sebuah aplikasi?
+70	Tidak juga.
+71	Angka-angka itu mewakili hadiah yang benar-benar bisa coba dipakai orang.
+72	Misalnya kamu dapat mil hari ini dan memakainya untuk perjalanan enam bulan lagi.
+73	Dua hal terjadi di dua waktu yang berbeda.
+74	Mitra membeli mil sebagai bagian dari kesepakatannya dengan Delta.
+75	Kemudian, Delta harus menyediakan perjalanan yang ditukar dengan mil tersebut.
+76	Waktu ini penting dalam pembukuan Delta.
+77	Delta mengatakan mereka membagi kompensasi dari perjanjian pemasarannya ke berbagai hal yang dijanjikan untuk diberikan.
+78	Ada bagian perjalanan, tapi bisa juga ada hal seperti penggunaan merek Delta dan manfaat pemegang kartu, seperti pembebasan biaya bagasi atau akses lounge.
+79	Perusahaan tidak memperlakukan semua hal itu dengan cara yang sama.
+80	Untuk bagian yang dialokasikan ke perjalanan hadiah di masa depan, Delta mencatat pendapatan tangguhan.
+81	Sederhananya, itu uang yang terkait dengan sesuatu yang belum diberikan perusahaan.
+82	Untuk mil yang ditukar dengan penerbangan, Delta mengakui bagian itu sebagai pendapatan penumpang saat penerbangannya dilakukan.
+83	Bayangkan sebuah kalender sederhana.
+84	Di kiri: “Mitra membayar.” Di kanan: “Penumpang terbang.” Di antara tanggal itu, maskapai bisa memegang uangnya tanpa sudah memberikan penerbangannya.
+85	Karena itu kas yang diterima dan pendapatan yang diakui tidak selalu angka yang sama dalam periode yang sama.
+86	Dan tidak satu pun dari keduanya, sendirian, memberi tahu labanya.
+87	Bayangkan kursi hadiah yang kalau tidak dipakai akan kosong, dibanding kursi hadiah yang sebenarnya bisa dijual tunai.
+88	Bagi maskapai, itu pertimbangan yang berbeda.
+89	Fakta bahwa kedua penumpang memakai mil tidak membuat biaya melayani mereka jadi sama.
+90	Jadi saat kamu dengar Delta menerima 8,2 miliar dolar dari American Express, jangan bayangkan tumpukan uang tanpa syarat.
+91	Bayangkan kesepakatan yang mencakup campuran hadiah, manfaat, dan hak, sebagian harus diberikan Delta nanti.
+92	Ada alasan lain kenapa pembukuan maskapai dan pengalamanmu terlihat berbeda.
+93	Nilai yang kamu dapat dari satu mil tergantung pada apa yang benar-benar bisa kamu pesan dengannya.
+94	Ini contoh rekaan.
+95	Misalkan sebuah penerbangan harganya 300 dolar tunai.
+96	Penerbangan yang sama juga tersedia dengan 20.000 mil ditambah 20 dolar pajak dan biaya.
+97	Memakai mil menghemat 280 dolar dibanding bayar tunai.
+98	Bagi itu dengan 20.000 dan kamu mendapat 1,4 sen per mil.
+99	Sekarang ubah satu hal saja.
+100	Maskapai meminta 40.000 mil untuk penerbangan yang sama, sementara harga tunai dan biayanya tetap.
+101	Kamu tetap menghemat 280 dolar.
+102	Tapi kamu menghabiskan mil dua kali lebih banyak untuk itu.
+103	Nilaimu turun jadi 0,7 sen per mil.
+104	Penerbangan sama.
+105	Harga tunai sama.
+106	Nilai per mil tinggal setengah.
+107	Angka-angka itu hipotetis.
+108	Itu bukan harga tiket hadiah Delta, dan tidak memberi tahu berapa yang dibayar American Express ke Delta per mil.
+109	Justru itu intinya.
+110	Ada nilai yang kamu dapat saat menukar mil, dan ada yang dinegosiasikan perusahaan di antara mereka.
+111	Layar pemesananmu bisa menunjukkan salah satunya, bukan yang lain.
+112	Dan 1,4 sen itu pun hanya berarti kalau 300 dolar memang perbandingan yang adil buatmu.
+113	Kalau kamu sebenarnya akan pesan penerbangan lebih murah di maskapai lain, atau tidak jadi pergi sama sekali, angka itu bisa membuat hadiahnya terlihat lebih baik dari kenyataannya.
+114	Itulah sisi konsumen dari kesepakatan ini: kamu bisa dapat mil dari hal sebiasa belanja kebutuhan, tapi nilainya baru jelas saat kamu mencoba memakainya.
+115	Mari kembali ke angka utama Delta.
+116	8,2 miliar dolar adalah kompensasi yang dilaporkan Delta dari American Express untuk 2025.
+117	Delta mengatakan angka itu naik sekitar 11% dan menyebut pertumbuhan belanja dengan kartu co-branded sebagai penyebabnya.
+118	Itu petunjuk berguna tentang ukuran dan arah kemitraan ini.
+119	Ini yang tidak dikatakan angka itu.
+120	Angka itu tidak memberi tahu berapa laba Delta dari perjanjian itu.
+121	Tidak memberi harga satu mil.
+122	Dan tidak memberi tahu berapa yang dihemat satu pelanggan dalam satu perjalanan.
+123	Angka itu mengukur skala hubungannya, bukan apa yang bisa disimpan tiap pihak.
+124	Karena itu menyesatkan kalau membandingkan seluruh pembayaran dengan laba Delta lalu menyatakan kartu kredit menghasilkan lebih banyak uang daripada terbang.
+125	Kamu akan membandingkan jumlah yang diterima Delta dari satu mitra dengan apa yang disimpan perusahaan setelah biaya.
+126	Itu seperti membandingkan total di struk toko dengan yang dibawa pulang pemilik toko.
+127	Tidak ada angka yang tidak berguna.
+128	Keduanya hanya menjawab pertanyaan yang berbeda.
+129	Kesimpulan yang lebih menarik adalah penerbangan dan kemitraan kartu saling membuat satu sama lain lebih bernilai.
+130	Pesawat dan rutenya memberi orang alasan untuk menginginkan mil Delta.
+131	Kartunya memberi orang alasan untuk memikirkan Delta bahkan di hari-hari saat mereka tidak keluar kota.
+132	Jadi mari kembali ke telur dan kopi tadi.
+133	Supermarket mendapat penjualan.
+134	American Express mendapat transaksinya lewat kartunya.
+135	Kamu mendapat hadiah.
+136	Dan Delta punya hubungan bisnis di balik hadiah itu, meskipun tidak ada orang di kasir itu yang membeli penerbangan.
+137	Itulah kenapa maskapai sangat peduli pada kartu kredit.
+138	Tiket pesawat memberi maskapai pelanggan untuk satu perjalanan.
+139	Kartu hadiah memberinya alasan untuk tetap diingat pelanggan itu di antara perjalanan.
+140	Dan bagi Delta, yang membayar untuk jadi bagian dari hubungan itu bukan hanya orang yang duduk di kursi 24A.
+141	Tapi American Express.
+142	Ini pertanyaan saya: Pernahkah mil maskapai membuatmu memesan penerbangan yang sebenarnya tidak akan kamu pilih?
+143	Ceritakan apa yang menentukan keputusanmu: milnya, fasilitas kartu, atau cuma harga yang lebih murah di tempat lain.
+144	Ini The Business Receipt.
+145	Berikutnya: kenapa McDonald’s sangat peduli pada lahan di bawah restorannya.

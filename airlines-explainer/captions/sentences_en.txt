@@ -1,0 +1,146 @@
+0	You walk into a supermarket, grab some eggs and coffee, and pay with a Delta credit card.
+1	By the time the transaction shows up in your account, you’ve earned miles toward a flight.
+2	You didn’t go to the airport.
+3	You didn’t buy a plane ticket.
+4	And as far as the grocery store is concerned, you just bought eggs and coffee.
+5	So who paid Delta for the miles?
+6	The answer is American Express.
+7	But the interesting part is why a credit card company would want to buy airline miles in the first place—and why an airline would want to sell them before anyone books a flight.
+8	In twenty twenty-five, Delta reported eight point two billion dollars in compensation from American Express tied to its SkyMiles partnership.
+9	That was up about eleven percent from the year before.
+10	It wasn’t eight billion dollars in profit, and it wasn’t eight billion dollars’ worth of plane tickets.
+11	It was compensation from a partnership that can make money for the airline even when the customer’s next trip is months away.
+12	To see how that works, let’s follow the grocery purchase.
+13	There are two transactions here, and they’re easy to confuse.
+14	The first transaction is the one you see.
+15	You pay by card, the store gets paid for your groceries, and the charge appears on your credit card account.
+16	The merchant pays to accept the card.
+17	That payment is part of the economics of running a card business, but it’s not a direct payment from the supermarket to Delta.
+18	The second transaction happens behind the scenes.
+19	Delta and American Express have a separate marketing agreement.
+20	Under that agreement, Delta sells miles to American Express, which can use them to reward eligible card spending.
+21	The deal also covers more than miles, including use of the Delta brand and certain travel benefits.
+22	Think of it as two receipts.
+23	Receipt one is your grocery purchase.
+24	Receipt two belongs to two companies doing business with each other.
+25	You see the first receipt and the miles in your account.
+26	You don’t see the second receipt, and you can’t use your grocery total to work out what American Express paid Delta for your reward.
+27	The merchant fee and the airline agreement are two different things.
+28	That distinction matters because it answers the first half of the mystery: Delta doesn’t need the grocery store to sell a ticket.
+29	It needs a partner that has a reason to reward you for buying groceries.
+30	So what does American Express get out of it?
+31	Imagine you have two cards in your wallet.
+32	One gives you a reward you barely notice.
+33	The other shows you getting closer to a trip you already want to take.
+34	You’re standing at the checkout.
+35	Which card are you more likely to pull out?
+36	That’s the bet behind a co-branded card.
+37	“Co-branded” just means the card carries both names: the card company’s and the airline’s.
+38	The airline brings a brand and rewards that some customers already care about.
+39	The card company gets a reason for those people to apply—and, more importantly, a reason for them to keep using the card after they’ve signed up.
+40	Card companies can earn money through merchant fees, annual fees on cards that charge them, and interest from customers who carry balances.
+41	Those aren’t three charges every cardholder pays.
+42	A person who doesn’t pay interest can still be a valuable customer if they regularly spend on the card.
+43	And the issuer still has costs, including rewards and the risk that some balances won’t get repaid.
+44	That’s why the grocery example matters more than it first appears.
+45	Most people don’t buy a plane ticket every week.
+46	But they do buy normal things all the time.
+47	American Express isn’t just competing for the next airfare purchase.
+48	It’s competing to be the card you reach for when there’s no trip in sight.
+49	A welcome bonus can get someone to try the card.
+50	The real question for the issuer is what happens after that.
+51	Does the card go in a drawer?
+52	Or does the promise of another trip make it the card that stays in the wallet?
+53	For Delta, the appeal starts with timing.
+54	A ticket sale usually begins with somebody wanting to go somewhere.
+55	A card partnership doesn’t have to wait for that moment.
+56	It gives the airline a business relationship with a company whose customers make purchases every day.
+57	Now imagine two passengers looking at the same flight.
+58	One has no loyalty balance and is happy to compare whichever airlines come up in search.
+59	The other has been earning Delta miles for months, maybe has a card benefit they can use, and checks Delta first.
+60	That second passenger isn’t locked in.
+61	If the time or price is wrong, they can book with somebody else.
+62	But Delta has a reason to want to be the airline they check before they start comparing.
+63	The miles don’t just reward a past purchase.
+64	They can influence where the customer looks for the next one.
+65	It also works in the other direction.
+66	If someone already flies Delta regularly, American Express doesn’t have to teach them why the miles might matter.
+67	The airline has already done part of that work.
+68	That’s what both partners bring to the deal: Delta gives American Express a reward its customers recognize, and American Express gives Delta a way to be part of purchases that have nothing to do with flying.
+69	But is Delta basically getting paid to make numbers appear in an app?
+70	Not quite.
+71	Those numbers represent rewards people can actually try to use.
+72	Let’s say you earn miles today and use them for a trip six months from now.
+73	Two things have happened at two different times.
+74	The partner bought miles as part of its deal with Delta.
+75	Later, Delta has to provide the travel those miles were redeemed for.
+76	That timing matters in Delta’s accounts.
+77	Delta says it allocates the compensation from its marketing agreements across different things it promises to provide.
+78	There’s the travel portion, but there can also be things like use of the Delta brand and cardholder benefits such as baggage waivers or lounge access.
+79	The company doesn’t treat all of those things the same way.
+80	For the portion assigned to future award travel, Delta records deferred revenue.
+81	In plain English, it’s money tied to something the company hasn’t delivered yet.
+82	For miles redeemed for a flight, Delta recognizes that portion as passenger revenue when the transportation is provided.
+83	Picture a simple calendar.
+84	On the left: “Partner pays.” On the right: “Passenger flies.” Between those dates, the airline can have the cash without having delivered the flight yet.
+85	That’s why cash received and revenue recognized aren’t always the same number in the same period.
+86	And neither one tells you the profit on its own.
+87	Think about a reward seat that would otherwise have gone empty versus a reward seat that could have been sold for cash.
+88	Those are different trade-offs for the airline.
+89	The fact that both passengers use miles doesn’t make the cost of serving them identical.
+90	So when you hear that Delta received eight point two billion dollars from American Express, don’t picture a pile of cash with no strings attached.
+91	Picture a deal covering a mix of rewards, benefits, and rights, some of which Delta has to deliver later.
+92	There’s another reason the airline’s accounting and your experience don’t look alike.
+93	The value you get from a mile depends on what you can actually book with it.
+94	Here’s a made-up example.
+95	Say a flight costs three hundred dollars in cash.
+96	The same flight is also available for twenty thousand miles plus twenty dollars in taxes and fees.
+97	Using the miles saves you two hundred eighty dollars compared with paying cash.
+98	Divide that by twenty thousand and you’re getting one point four cents per mile.
+99	Now change one thing.
+100	The airline wants forty thousand miles for the same flight, and the cash price and fees are unchanged.
+101	You’re still saving two hundred eighty dollars.
+102	But you’re spending twice as many miles to save it.
+103	Your return drops to zero point seven cents per mile.
+104	Same flight.
+105	Same cash price.
+106	Half the value per mile.
+107	Those numbers are hypothetical.
+108	They aren’t Delta award prices, and they don’t tell us what American Express pays Delta for a mile.
+109	That’s the point.
+110	There’s the value you get when you redeem a mile, and there’s what the companies negotiate between themselves.
+111	Your booking screen can tell you one of those things, not the other.
+112	And even that one point four cents only means something if three hundred dollars is a fair comparison for you.
+113	If you would’ve booked a cheaper flight on another airline, or wouldn’t have taken the trip at all, the number can make the reward look better than it really is.
+114	That’s the consumer side of the deal: you can earn miles on something as ordinary as groceries, but their value doesn’t become clear until you try to use them.
+115	Let’s come back to Delta’s headline number.
+116	Eight point two billion dollars is the compensation Delta reported from American Express for twenty twenty-five.
+117	Delta said the figure rose about eleven percent and pointed to growth in spending on the co-branded cards.
+118	Those are useful clues about the size and direction of the partnership.
+119	Here’s what the number doesn’t tell us.
+120	It doesn’t tell us how much profit Delta made on the agreement.
+121	It doesn’t give us the price of a single mile.
+122	And it doesn’t tell us how much any one customer saved on a trip.
+123	It measures the scale of the relationship, not what each participant got to keep.
+124	That’s why it would be misleading to compare the whole payment with Delta’s profit and declare that the credit card makes more money than flying.
+125	You’d be comparing the amount Delta got from one partner with what the company kept after expenses.
+126	It’s like comparing the total on a store receipt with what the store owner took home.
+127	Neither number is useless.
+128	They just answer different questions.
+129	The more interesting conclusion is that flying and the card partnership make each other more valuable.
+130	The planes and routes give people a reason to want Delta miles.
+131	The card gives people a reason to think about Delta on days when they don’t even leave town.
+132	So let’s go back to those eggs and coffee.
+133	The grocery store made a grocery sale.
+134	American Express got the transaction onto its card.
+135	You earned a reward.
+136	And Delta had a business relationship behind that reward, even though no one at that checkout was buying a flight.
+137	That’s why airlines care so much about credit cards.
+138	A plane ticket gives an airline a customer for a trip.
+139	A rewards card gives it a reason to stay in that customer’s mind between trips.
+140	And for Delta, the company paying to be part of that relationship isn’t just the person sitting in seat twenty-four A.
+141	It’s American Express.
+142	Here’s the question I’d ask: Have airline miles ever made you book a flight you wouldn’t have picked otherwise?
+143	Tell me what tipped the decision—the miles, a card perk, or just a better price somewhere else.
+144	This is The Business Receipt.
+145	Next up: why McDonald’s cares so much about the property underneath its restaurants.

@@ -67,3 +67,17 @@ python3 tools/mix.py                 # output/airlines_draft.mp4
 node tools/snap.js out.png scenes=2,6 2:10 6:20   # contact sheets of any moments
 ```
 Preview a scene live: open `video/airlines.html?scenes=6&t=420&play`.
+
+## Captions in other languages
+
+`output/captions/<code>.srt`: Spanish (es), Portuguese/Brazil (pt), French (fr), German (de), Hindi (hi), Indonesian (id),
+Japanese (ja), Arabic (ar). Same 298 cue timings as the English `output/captions.srt`. Translated titles are in
+`output/captions/titles.txt`. Brand names (Delta, American Express, SkyMiles, The Business Receipt) stay in English and
+every figure keeps its value; the hypothetical example's numbers are unchanged.
+
+How they're made: `tools/caption_sentences.py` groups the English cues into 146 sentences (`captions/sentences.json`);
+each language is a sentence-per-line file `captions/<code>.txt`; `tools/build_captions.py` spreads each translated
+sentence back over the English cue timings (Japanese breaks only at phrase boundaries). The translations were written
+in this session, not by a professional translator, so a native speaker's spot-check is worthwhile before upload.
+
+Upload: YouTube Studio → Subtitles → Add language → Upload file → With timing.

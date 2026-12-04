@@ -1,0 +1,146 @@
+0	Vous entrez dans un supermarché, prenez des œufs et du café, et payez avec une carte de crédit Delta.
+1	Le temps que l’achat apparaisse sur votre compte, vous avez gagné des miles pour un vol.
+2	Vous n’êtes pas allé à l’aéroport.
+3	Vous n’avez pas acheté de billet d’avion.
+4	Et pour le supermarché, vous avez juste acheté des œufs et du café.
+5	Alors, qui a payé Delta pour ces miles ?
+6	La réponse : American Express.
+7	Mais le plus intéressant, c’est pourquoi une société de cartes voudrait acheter des miles aériens, et pourquoi une compagnie aérienne voudrait les vendre avant que quiconque réserve un vol.
+8	En 2025, Delta a déclaré 8,2 milliards de dollars de compensation d’American Express liée à son partenariat SkyMiles.
+9	C’est environ 11 % de plus que l’année précédente.
+10	Ce n’étaient pas 8 milliards de dollars de bénéfice, ni 8 milliards de dollars de billets d’avion.
+11	C’était la compensation d’un partenariat qui peut rapporter de l’argent à la compagnie même quand le prochain voyage du client est dans plusieurs mois.
+12	Pour comprendre comment ça marche, suivons l’achat au supermarché.
+13	Il y a deux transactions ici, et on les confond facilement.
+14	La première transaction, c’est celle que vous voyez.
+15	Vous payez par carte, le magasin est payé pour vos courses, et le débit apparaît sur le compte de votre carte de crédit.
+16	Le commerçant paie pour accepter la carte.
+17	Ce paiement fait partie de l’économie d’une activité de cartes, mais ce n’est pas un paiement direct du supermarché à Delta.
+18	La deuxième transaction se passe en coulisses.
+19	Delta et American Express ont un accord marketing distinct.
+20	Dans le cadre de cet accord, Delta vend des miles à American Express, qui peut s’en servir pour récompenser les dépenses éligibles par carte.
+21	L’accord couvre aussi plus que des miles, notamment l’utilisation de la marque Delta et certains avantages de voyage.
+22	Voyez ça comme deux reçus.
+23	Le reçu numéro un, c’est votre achat au supermarché.
+24	Le reçu numéro deux concerne deux entreprises qui font affaire ensemble.
+25	Vous voyez le premier reçu et les miles sur votre compte.
+26	Vous ne voyez pas le second reçu, et le total de vos courses ne permet pas de calculer ce qu’American Express a payé à Delta pour votre récompense.
+27	Les frais du commerçant et l’accord avec la compagnie aérienne sont deux choses différentes.
+28	Cette distinction compte, car elle résout la première moitié du mystère : Delta n’a pas besoin que le supermarché vende un billet.
+29	Il lui faut un partenaire qui a une raison de vous récompenser quand vous faites vos courses.
+30	Alors, qu’est-ce qu’American Express y gagne ?
+31	Imaginez que vous avez deux cartes dans votre portefeuille.
+32	L’une vous donne une récompense que vous remarquez à peine.
+33	L’autre vous montre que vous vous rapprochez d’un voyage que vous voulez déjà faire.
+34	Vous êtes à la caisse.
+35	Quelle carte êtes-vous le plus susceptible de sortir ?
+36	C’est le pari derrière une carte co-brandée.
+37	« Co-brandée » veut simplement dire que la carte porte les deux noms : celui de la société de cartes et celui de la compagnie aérienne.
+38	La compagnie aérienne apporte une marque et des récompenses auxquelles certains clients tiennent déjà.
+39	La société de cartes obtient une raison pour que ces personnes en fassent la demande et, surtout, une raison pour qu’elles continuent à l’utiliser après l’inscription.
+40	Les sociétés de cartes peuvent gagner de l’argent via les frais des commerçants, les cotisations annuelles des cartes qui en ont, et les intérêts des clients qui gardent un solde.
+41	Ce ne sont pas trois frais que paie chaque titulaire.
+42	Quelqu’un qui ne paie pas d’intérêts peut quand même être un client précieux s’il utilise régulièrement la carte.
+43	Et l’émetteur a aussi des coûts, dont les récompenses et le risque que certains soldes ne soient pas remboursés.
+44	C’est pour ça que l’exemple du supermarché compte plus qu’il n’y paraît.
+45	La plupart des gens n’achètent pas un billet d’avion chaque semaine.
+46	Mais ils achètent des choses ordinaires tout le temps.
+47	American Express ne se bat pas seulement pour le prochain achat de billet.
+48	Elle se bat pour être la carte que vous sortez quand aucun voyage n’est en vue.
+49	Un bonus de bienvenue peut pousser quelqu’un à essayer la carte.
+50	La vraie question pour l’émetteur, c’est ce qui se passe ensuite.
+51	La carte finit-elle dans un tiroir ?
+52	Ou la promesse d’un autre voyage en fait-elle la carte qui reste dans le portefeuille ?
+53	Pour Delta, l’intérêt commence par le timing.
+54	Une vente de billet commence généralement quand quelqu’un veut aller quelque part.
+55	Un partenariat de carte n’a pas à attendre ce moment.
+56	Il donne à la compagnie une relation commerciale avec une entreprise dont les clients font des achats tous les jours.
+57	Imaginez maintenant deux passagers qui regardent le même vol.
+58	L’un n’a aucun solde de fidélité et compare volontiers toutes les compagnies qui apparaissent dans la recherche.
+59	L’autre accumule des miles Delta depuis des mois, a peut-être un avantage de carte à utiliser, et regarde Delta en premier.
+60	Ce second passager n’est pas captif.
+61	Si l’horaire ou le prix ne conviennent pas, il peut réserver ailleurs.
+62	Mais Delta a une raison de vouloir être la compagnie qu’il consulte avant de commencer à comparer.
+63	Les miles ne récompensent pas seulement un achat passé.
+64	Ils peuvent influencer l’endroit où le client cherchera le prochain.
+65	Ça marche aussi dans l’autre sens.
+66	Si quelqu’un vole déjà régulièrement avec Delta, American Express n’a pas besoin de lui expliquer pourquoi les miles peuvent compter.
+67	La compagnie aérienne a déjà fait une partie de ce travail.
+68	Voilà ce que chaque partenaire apporte : Delta donne à American Express une récompense que ses clients reconnaissent, et American Express donne à Delta un moyen d’être présent dans des achats qui n’ont rien à voir avec l’avion.
+69	Mais au fond, Delta est-elle payée pour faire apparaître des chiffres dans une appli ?
+70	Pas tout à fait.
+71	Ces chiffres représentent des récompenses que les gens peuvent réellement essayer d’utiliser.
+72	Disons que vous gagnez des miles aujourd’hui et que vous les utilisez pour un voyage dans six mois.
+73	Deux choses se sont produites à deux moments différents.
+74	Le partenaire a acheté des miles dans le cadre de son accord avec Delta.
+75	Plus tard, Delta doit fournir le voyage contre lequel ces miles ont été échangés.
+76	Ce décalage compte dans les comptes de Delta.
+77	Delta indique qu’elle répartit la compensation de ses accords marketing entre les différentes choses qu’elle s’engage à fournir.
+78	Il y a la part voyage, mais il peut aussi y avoir l’utilisation de la marque Delta et des avantages pour les titulaires, comme les bagages gratuits ou l’accès aux salons.
+79	L’entreprise ne traite pas toutes ces choses de la même façon.
+80	Pour la part attribuée aux futurs voyages-primes, Delta enregistre des produits constatés d’avance.
+81	En clair, c’est de l’argent lié à quelque chose que l’entreprise n’a pas encore fourni.
+82	Pour les miles échangés contre un vol, Delta comptabilise cette part en recettes passagers au moment où le transport est effectué.
+83	Imaginez un calendrier simple.
+84	À gauche : « Le partenaire paie ». À droite : « Le passager vole ». Entre ces deux dates, la compagnie peut avoir l’argent sans avoir encore fourni le vol.
+85	C’est pourquoi la trésorerie encaissée et le chiffre d’affaires comptabilisé ne sont pas toujours le même montant sur la même période.
+86	Et aucun des deux ne vous donne le bénéfice à lui seul.
+87	Pensez à un siège-prime qui serait sinon resté vide, comparé à un siège-prime qui aurait pu être vendu contre de l’argent.
+88	Pour la compagnie, ce sont des arbitrages différents.
+89	Que les deux passagers utilisent des miles ne veut pas dire que les servir coûte la même chose.
+90	Alors quand vous entendez que Delta a reçu 8,2 milliards de dollars d’American Express, n’imaginez pas une pile d’argent sans contrepartie.
+91	Imaginez un accord qui couvre un mélange de récompenses, d’avantages et de droits, dont une partie que Delta doit fournir plus tard.
+92	Il y a une autre raison pour laquelle la comptabilité de la compagnie et votre expérience ne se ressemblent pas.
+93	La valeur que vous tirez d’un mile dépend de ce que vous pouvez réellement réserver avec.
+94	Voici un exemple inventé.
+95	Disons qu’un vol coûte 300 dollars en espèces.
+96	Le même vol est aussi disponible pour 20 000 miles plus 20 dollars de taxes et frais.
+97	Utiliser les miles vous fait économiser 280 dollars par rapport au paiement en espèces.
+98	Divisez ça par 20 000 et vous obtenez 1,4 cent par mile.
+99	Maintenant, changez une seule chose.
+100	La compagnie demande 40 000 miles pour le même vol, et le prix en espèces et les frais ne changent pas.
+101	Vous économisez toujours 280 dollars.
+102	Mais vous dépensez deux fois plus de miles pour ça.
+103	Votre rendement tombe à 0,7 cent par mile.
+104	Même vol.
+105	Même prix en espèces.
+106	Moitié moins de valeur par mile.
+107	Ces chiffres sont hypothétiques.
+108	Ce ne sont pas des tarifs-primes de Delta, et ils ne disent pas combien American Express paie Delta pour un mile.
+109	C’est justement le propos.
+110	Il y a la valeur que vous obtenez en échangeant un mile, et il y a ce que les entreprises négocient entre elles.
+111	Votre écran de réservation peut vous montrer l’une de ces choses, pas l’autre.
+112	Et même ce 1,4 cent n’a de sens que si 300 dollars est une comparaison juste pour vous.
+113	Si vous auriez réservé un vol moins cher sur une autre compagnie, ou si vous n’auriez pas fait le voyage du tout, le chiffre peut faire paraître la récompense meilleure qu’elle ne l’est.
+114	C’est le côté consommateur : vous pouvez gagner des miles avec quelque chose d’aussi banal que les courses, mais leur valeur ne devient claire que quand vous essayez de les utiliser.
+115	Revenons au chiffre phare de Delta.
+116	8,2 milliards de dollars, c’est la compensation que Delta a déclarée d’American Express pour 2025.
+117	Delta a indiqué que le montant avait augmenté d’environ 11 % et l’a attribué à la hausse des dépenses sur les cartes co-brandées.
+118	Ce sont des indices utiles sur la taille et la direction du partenariat.
+119	Voici ce que ce chiffre ne nous dit pas.
+120	Il ne nous dit pas combien de bénéfice Delta a tiré de l’accord.
+121	Il ne nous donne pas le prix d’un seul mile.
+122	Et il ne nous dit pas combien un client a économisé sur un voyage.
+123	Il mesure l’ampleur de la relation, pas ce que chaque participant a pu garder.
+124	C’est pourquoi il serait trompeur de comparer le paiement total au bénéfice de Delta et d’affirmer que la carte de crédit rapporte plus que l’avion.
+125	Vous compareriez ce que Delta a reçu d’un partenaire avec ce que l’entreprise a gardé après ses dépenses.
+126	C’est comme comparer le total d’un ticket de caisse avec ce que le propriétaire du magasin a ramené chez lui.
+127	Aucun des deux chiffres n’est inutile.
+128	Ils répondent simplement à des questions différentes.
+129	La conclusion la plus intéressante, c’est que l’activité aérienne et le partenariat de cartes se rendent mutuellement plus précieux.
+130	Les avions et les lignes donnent aux gens une raison de vouloir des miles Delta.
+131	La carte donne aux gens une raison de penser à Delta les jours où ils ne quittent même pas leur ville.
+132	Revenons donc à ces œufs et à ce café.
+133	Le supermarché a fait une vente.
+134	American Express a obtenu la transaction sur sa carte.
+135	Vous avez gagné une récompense.
+136	Et Delta avait une relation commerciale derrière cette récompense, même si personne à cette caisse n’achetait un vol.
+137	Voilà pourquoi les compagnies aériennes tiennent tant aux cartes de crédit.
+138	Un billet d’avion donne à une compagnie un client pour un voyage.
+139	Une carte de récompenses lui donne une raison de rester dans l’esprit de ce client entre deux voyages.
+140	Et pour Delta, celui qui paie pour faire partie de cette relation n’est pas seulement la personne assise au siège 24A.
+141	C’est American Express.
+142	Voici ma question : les miles vous ont-ils déjà fait réserver un vol que vous n’auriez pas choisi autrement ?
+143	Dites-moi ce qui a fait pencher la balance : les miles, un avantage de carte, ou simplement un meilleur prix ailleurs.
+144	Ici The Business Receipt.
+145	Prochainement : pourquoi McDonald’s tient tant au terrain sous ses restaurants.

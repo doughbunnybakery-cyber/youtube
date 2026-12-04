@@ -1,0 +1,12 @@
+Translated titles for YouTube Studio → Subtitles → (language) → Title & description.
+Paste each next to the matching caption file (output/captions/<code>.srt).
+
+en  Why Airlines Care So Much About Credit Cards
+es  Por qué a las aerolíneas les importan tanto las tarjetas de crédito
+pt  Por que as companhias aéreas se importam tanto com cartões de crédito
+fr  Pourquoi les compagnies aériennes tiennent tant aux cartes de crédit
+de  Warum Airlines Kreditkarten so wichtig sind
+hi  एयरलाइंस क्रेडिट कार्ड्स की इतनी परवाह क्यों करती हैं
+id  Kenapa Maskapai Sangat Peduli pada Kartu Kredit
+ja  なぜ航空会社はクレジットカードをこれほど重視するのか
+ar  لماذا تهتم شركات الطيران كثيرًا ببطاقات الائتمان

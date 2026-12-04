@@ -1,0 +1,1303 @@
+1
+00:00:00,800 --> 00:00:02,600
+Você entra num supermercado,
+
+2
+00:00:02,600 --> 00:00:04,120
+pega ovos e café e paga
+
+3
+00:00:04,120 --> 00:00:06,200
+com um cartão de crédito Delta.
+
+4
+00:00:06,200 --> 00:00:08,240
+Quando a compra aparece na sua conta,
+
+5
+00:00:08,240 --> 00:00:10,840
+você já ganhou milhas para um voo.
+
+6
+00:00:10,840 --> 00:00:12,280
+Você não foi ao aeroporto.
+
+7
+00:00:12,280 --> 00:00:13,720
+Você não comprou uma passagem aérea.
+
+8
+00:00:13,720 --> 00:00:15,880
+E, para o supermercado, você
+
+9
+00:00:15,880 --> 00:00:17,760
+só comprou ovos e café.
+
+10
+00:00:17,760 --> 00:00:20,480
+Então, quem pagou a Delta pelas milhas?
+
+11
+00:00:20,480 --> 00:00:22,840
+A resposta é a American Express.
+
+12
+00:00:22,840 --> 00:00:25,200
+Mas o interessante é
+por que uma empresa de
+
+13
+00:00:25,200 --> 00:00:27,440
+cartões ia querer comprar
+milhas de uma companhia aérea,
+
+14
+00:00:27,440 --> 00:00:30,200
+e por que a companhia aérea ia querer
+
+15
+00:00:30,200 --> 00:00:32,560
+vendê-las antes de alguém reservar um voo.
+
+16
+00:00:32,560 --> 00:00:35,040
+Em 2025, a Delta informou US$ 8,2
+
+17
+00:00:35,040 --> 00:00:37,880
+bilhões em compensação da American
+
+18
+00:00:37,880 --> 00:00:41,120
+Express ligada à parceria SkyMiles.
+
+19
+00:00:41,120 --> 00:00:43,200
+Isso foi cerca de 11% a mais que no ano
+
+20
+00:00:43,200 --> 00:00:44,120
+anterior.
+
+21
+00:00:44,120 --> 00:00:46,520
+Não foram US$ 8 bilhões de lucro,
+
+22
+00:00:46,520 --> 00:00:48,440
+nem US$ 8 bilhões em passagens
+
+23
+00:00:48,440 --> 00:00:49,440
+aéreas.
+
+24
+00:00:49,440 --> 00:00:51,760
+Foi a compensação de uma
+parceria que pode render
+
+25
+00:00:51,760 --> 00:00:53,960
+dinheiro para a companhia
+aérea mesmo quando a próxima
+
+26
+00:00:53,960 --> 00:00:56,507
+viagem do cliente está
+a meses de distância.
+
+27
+00:00:56,507 --> 00:00:58,800
+Para entender como isso funciona,
+vamos seguir a compra no
+
+28
+00:00:58,800 --> 00:00:59,680
+supermercado.
+
+29
+00:00:59,680 --> 00:01:01,440
+Há duas transações aqui,
+
+30
+00:01:01,440 --> 00:01:03,290
+e é fácil confundi-las.
+
+31
+00:01:04,298 --> 00:01:06,858
+A primeira transação é a que você vê.
+
+32
+00:01:06,858 --> 00:01:09,178
+Você paga com o cartão,
+a loja recebe pelas
+
+33
+00:01:09,178 --> 00:01:11,338
+compras e a cobrança aparece na fatura do
+
+34
+00:01:11,338 --> 00:01:12,258
+seu cartão.
+
+35
+00:01:12,258 --> 00:01:14,698
+O lojista paga para aceitar o cartão.
+
+36
+00:01:14,698 --> 00:01:16,738
+Esse pagamento faz parte
+da economia de um negócio
+
+37
+00:01:16,738 --> 00:01:19,458
+de cartões, mas não é um pagamento direto
+
+38
+00:01:19,458 --> 00:01:21,538
+do supermercado para a Delta.
+
+39
+00:01:21,538 --> 00:01:24,618
+A segunda transação
+acontece nos bastidores.
+
+40
+00:01:24,618 --> 00:01:27,258
+A Delta e a American Express
+têm um acordo de marketing
+
+41
+00:01:27,258 --> 00:01:28,218
+separado.
+
+42
+00:01:28,218 --> 00:01:31,028
+Por esse acordo, a Delta vende
+milhas para a American Express,
+
+43
+00:01:31,218 --> 00:01:33,698
+que pode usá-las para recompensar gastos
+
+44
+00:01:33,698 --> 00:01:34,805
+elegíveis no cartão.
+
+45
+00:01:34,805 --> 00:01:37,258
+O acordo também cobre mais do que milhas,
+
+46
+00:01:37,258 --> 00:01:39,338
+incluindo o uso da marca Delta e certos
+
+47
+00:01:39,338 --> 00:01:40,565
+benefícios de viagem.
+
+48
+00:01:40,565 --> 00:01:42,578
+Pense nisso como dois recibos.
+
+49
+00:01:42,578 --> 00:01:44,778
+O recibo um é a sua
+compra no supermercado.
+
+50
+00:01:44,778 --> 00:01:47,538
+O recibo dois é entre duas
+empresas fazendo negócio
+
+51
+00:01:47,538 --> 00:01:48,538
+uma com a outra.
+
+52
+00:01:48,538 --> 00:01:50,698
+Você vê o primeiro
+recibo e as milhas na sua
+
+53
+00:01:50,698 --> 00:01:51,658
+conta.
+
+54
+00:01:51,658 --> 00:01:53,391
+Você não vê o segundo recibo,
+
+55
+00:01:53,391 --> 00:01:55,498
+e não dá para usar o total
+da compra para calcular
+
+56
+00:01:55,498 --> 00:01:58,148
+quanto a American Express
+pagou à Delta pela sua
+
+57
+00:01:58,338 --> 00:01:58,858
+recompensa.
+
+58
+00:01:58,858 --> 00:02:01,018
+A taxa do lojista e o acordo
+com a companhia aérea são
+
+59
+00:02:01,018 --> 00:02:02,645
+duas coisas diferentes.
+
+60
+00:02:02,645 --> 00:02:04,618
+Essa diferença importa porque resolve a
+
+61
+00:02:04,618 --> 00:02:06,298
+primeira metade do mistério:
+
+62
+00:02:06,298 --> 00:02:08,618
+a Delta não precisa que
+o supermercado venda uma
+
+63
+00:02:08,618 --> 00:02:09,338
+passagem.
+
+64
+00:02:09,338 --> 00:02:11,818
+Ela precisa de um parceiro que
+tenha um motivo para recompensar
+
+65
+00:02:11,818 --> 00:02:13,498
+você por fazer compras no mercado.
+
+66
+00:02:13,498 --> 00:02:16,068
+Então, o que a American
+Express ganha com isso?
+
+67
+00:02:17,069 --> 00:02:19,669
+Imagine que você tem
+dois cartões na carteira.
+
+68
+00:02:19,669 --> 00:02:22,269
+Um dá uma recompensa que você mal percebe.
+
+69
+00:02:22,269 --> 00:02:24,509
+O outro mostra você
+chegando mais perto de uma
+
+70
+00:02:24,509 --> 00:02:26,469
+viagem que já quer fazer.
+
+71
+00:02:26,469 --> 00:02:28,069
+Você está no caixa.
+
+72
+00:02:28,069 --> 00:02:30,389
+Qual cartão você tem mais chance de usar?
+
+73
+00:02:30,389 --> 00:02:33,122
+Essa é a aposta por trás
+de um cartão co-branded.
+
+74
+00:02:33,122 --> 00:02:35,469
+“Co-branded” só quer dizer que
+o cartão leva os dois nomes:
+
+75
+00:02:35,469 --> 00:02:38,509
+o da empresa de cartões
+e o da companhia aérea.
+
+76
+00:02:38,509 --> 00:02:40,829
+A companhia aérea traz
+uma marca e recompensas
+
+77
+00:02:40,829 --> 00:02:42,856
+com que alguns clientes já se importam.
+
+78
+00:02:42,856 --> 00:02:44,949
+A empresa de cartões
+ganha um motivo para essas
+
+79
+00:02:44,949 --> 00:02:47,362
+pessoas pedirem o cartão e,
+
+80
+00:02:47,362 --> 00:02:49,829
+mais importante, um motivo
+para continuarem usando depois
+
+81
+00:02:49,829 --> 00:02:50,989
+de se cadastrar.
+
+82
+00:02:50,989 --> 00:02:52,989
+Empresas de cartões podem
+ganhar dinheiro com taxas
+
+83
+00:02:52,989 --> 00:02:55,709
+cobradas dos lojistas,
+anuidades nos cartões
+
+84
+00:02:55,709 --> 00:02:58,509
+que as cobram e juros de
+clientes que rolam a fatura.
+
+85
+00:02:58,509 --> 00:03:00,589
+Não são três cobranças que todo titular
+
+86
+00:03:00,589 --> 00:03:01,362
+paga.
+
+87
+00:03:01,362 --> 00:03:03,389
+Quem não paga juros ainda pode ser
+
+88
+00:03:03,389 --> 00:03:05,949
+um cliente valioso se usa o cartão com
+
+89
+00:03:05,949 --> 00:03:06,882
+frequência.
+
+90
+00:03:06,882 --> 00:03:08,829
+E o emissor também tem custos,
+
+91
+00:03:08,829 --> 00:03:11,589
+incluindo as recompensas
+e o risco de alguns saldos
+
+92
+00:03:11,589 --> 00:03:12,909
+não serem pagos.
+
+93
+00:03:12,909 --> 00:03:15,069
+Por isso o exemplo do supermercado importa
+
+94
+00:03:15,069 --> 00:03:16,669
+mais do que parece.
+
+95
+00:03:16,669 --> 00:03:19,336
+A maioria das pessoas não compra
+passagem aérea toda semana.
+
+96
+00:03:19,336 --> 00:03:22,109
+Mas compra coisas do
+dia a dia o tempo todo.
+
+97
+00:03:22,109 --> 00:03:24,509
+A American Express não
+está só disputando a
+
+98
+00:03:24,509 --> 00:03:25,922
+próxima compra de passagem.
+
+99
+00:03:25,922 --> 00:03:28,029
+Está disputando para ser
+o cartão que você usa
+
+100
+00:03:28,029 --> 00:03:29,842
+quando não há viagem nenhuma à vista.
+
+101
+00:03:29,842 --> 00:03:32,589
+Um bônus de boas-vindas pode fazer
+alguém experimentar o cartão.
+
+102
+00:03:32,589 --> 00:03:35,069
+A pergunta de verdade para
+o emissor é o que acontece
+
+103
+00:03:35,069 --> 00:03:36,002
+depois.
+
+104
+00:03:36,002 --> 00:03:37,549
+O cartão vai para a gaveta?
+
+105
+00:03:37,549 --> 00:03:39,709
+Ou a promessa de outra viagem faz dele
+
+106
+00:03:39,709 --> 00:03:41,719
+o cartão que fica na carteira?
+
+107
+00:03:42,718 --> 00:03:45,678
+Para a Delta, o atrativo
+começa pelo momento.
+
+108
+00:03:45,678 --> 00:03:48,318
+A venda de uma passagem normalmente
+começa com alguém querendo
+
+109
+00:03:48,318 --> 00:03:49,598
+ir a algum lugar.
+
+110
+00:03:49,598 --> 00:03:51,678
+Uma parceria de cartão não precisa esperar
+
+111
+00:03:51,678 --> 00:03:52,638
+esse momento.
+
+112
+00:03:52,638 --> 00:03:54,758
+Ela dá à companhia aérea
+uma relação comercial
+
+113
+00:03:54,758 --> 00:03:57,038
+com uma empresa cujos
+clientes fazem compras todos
+
+114
+00:03:57,038 --> 00:03:58,198
+os dias.
+
+115
+00:03:58,198 --> 00:04:00,478
+Agora imagine dois
+passageiros olhando o mesmo
+
+116
+00:04:00,478 --> 00:04:01,198
+voo.
+
+117
+00:04:01,198 --> 00:04:04,051
+Um não tem saldo de fidelidade
+e compara tranquilamente
+
+118
+00:04:04,051 --> 00:04:06,078
+qualquer companhia aérea
+que aparecer na busca.
+
+119
+00:04:06,078 --> 00:04:08,758
+O outro vem acumulando
+milhas Delta há meses,
+
+120
+00:04:08,758 --> 00:04:10,638
+talvez tenha um benefício
+do cartão para usar,
+
+121
+00:04:10,638 --> 00:04:12,358
+e olha a Delta primeiro.
+
+122
+00:04:12,358 --> 00:04:14,638
+Esse segundo passageiro não está preso.
+
+123
+00:04:14,638 --> 00:04:16,278
+Se o horário ou o preço não servirem,
+
+124
+00:04:16,278 --> 00:04:17,838
+ele pode reservar com outra companhia.
+
+125
+00:04:17,838 --> 00:04:20,358
+Mas a Delta tem um motivo
+para querer ser a companhia
+
+126
+00:04:20,358 --> 00:04:22,518
+que ele consulta antes
+de começar a comparar.
+
+127
+00:04:22,518 --> 00:04:25,078
+As milhas não só recompensam
+uma compra passada.
+
+128
+00:04:25,078 --> 00:04:26,998
+Elas podem influenciar onde o cliente
+
+129
+00:04:26,998 --> 00:04:28,038
+procura a próxima.
+
+130
+00:04:28,038 --> 00:04:29,958
+Também funciona no sentido contrário.
+
+131
+00:04:29,958 --> 00:04:32,518
+Se alguém já voa com a
+Delta com frequência,
+
+132
+00:04:32,518 --> 00:04:34,318
+a American Express não
+precisa explicar por que
+
+133
+00:04:34,318 --> 00:04:35,838
+as milhas podem valer a pena.
+
+134
+00:04:35,838 --> 00:04:38,558
+A companhia aérea já fez
+parte desse trabalho.
+
+135
+00:04:38,558 --> 00:04:41,038
+É isso que cada parceiro
+traz para o acordo:
+
+136
+00:04:41,038 --> 00:04:43,598
+a Delta dá à American
+Express uma recompensa que os
+
+137
+00:04:43,598 --> 00:04:46,318
+clientes reconhecem, e
+a American Express dá à
+
+138
+00:04:46,318 --> 00:04:48,478
+Delta um jeito de estar
+em compras que não têm
+
+139
+00:04:48,478 --> 00:04:49,838
+nada a ver com voar.
+
+140
+00:04:49,838 --> 00:04:51,998
+Mas, no fundo, a Delta
+está sendo paga para fazer
+
+141
+00:04:51,998 --> 00:04:53,718
+números aparecerem num aplicativo?
+
+142
+00:04:53,718 --> 00:04:54,638
+Não exatamente.
+
+143
+00:04:54,638 --> 00:04:57,278
+Esses números representam recompensas
+que as pessoas podem de fato
+
+144
+00:04:57,278 --> 00:04:58,568
+tentar usar.
+
+145
+00:04:59,564 --> 00:05:02,044
+Digamos que você ganhe
+milhas hoje e as use
+
+146
+00:05:02,044 --> 00:05:04,124
+numa viagem daqui a seis meses.
+
+147
+00:05:04,124 --> 00:05:06,854
+Duas coisas aconteceram em
+dois momentos diferentes.
+
+148
+00:05:07,004 --> 00:05:09,164
+O parceiro comprou milhas
+como parte do acordo
+
+149
+00:05:09,164 --> 00:05:09,974
+com a Delta.
+
+150
+00:05:10,124 --> 00:05:12,684
+Depois, a Delta precisa
+entregar a viagem pela qual
+
+151
+00:05:12,684 --> 00:05:14,284
+essas milhas foram resgatadas.
+
+152
+00:05:14,284 --> 00:05:17,054
+Esse momento importa nas contas da Delta.
+
+153
+00:05:17,084 --> 00:05:19,404
+A Delta diz que distribui
+a compensação dos
+
+154
+00:05:19,404 --> 00:05:21,804
+acordos de marketing entre
+as diferentes coisas que
+
+155
+00:05:21,804 --> 00:05:23,404
+se compromete a entregar.
+
+156
+00:05:23,404 --> 00:05:24,844
+Há a parte da viagem,
+
+157
+00:05:24,844 --> 00:05:26,764
+mas também pode haver coisas
+como o uso da marca Delta
+
+158
+00:05:26,764 --> 00:05:29,644
+e benefícios para o
+titular, como isenção de
+
+159
+00:05:29,644 --> 00:05:31,884
+taxa de bagagem ou acesso a salas VIP.
+
+160
+00:05:31,884 --> 00:05:34,044
+A empresa não trata todas essas coisas do
+
+161
+00:05:34,044 --> 00:05:35,014
+mesmo jeito.
+
+162
+00:05:35,164 --> 00:05:38,044
+Para a parte destinada a
+futuras viagens-prêmio,
+
+163
+00:05:38,044 --> 00:05:40,204
+a Delta registra receita diferida.
+
+164
+00:05:40,204 --> 00:05:42,604
+Em português claro, é
+dinheiro ligado a algo
+
+165
+00:05:42,604 --> 00:05:44,604
+que a empresa ainda não entregou.
+
+166
+00:05:44,604 --> 00:05:46,444
+Para milhas resgatadas por um voo,
+
+167
+00:05:46,444 --> 00:05:49,404
+a Delta reconhece essa parte
+como receita de passageiros
+
+168
+00:05:49,404 --> 00:05:51,564
+quando o transporte é realizado.
+
+169
+00:05:51,564 --> 00:05:53,191
+Imagine um calendário simples.
+
+170
+00:05:53,191 --> 00:05:56,204
+À esquerda: “O parceiro paga”. À direita:
+
+171
+00:05:56,204 --> 00:05:58,804
+“O passageiro voa”. Entre essas datas,
+
+172
+00:05:58,804 --> 00:06:01,084
+a companhia aérea pode ter o dinheiro sem
+
+173
+00:06:01,084 --> 00:06:02,524
+ter entregado o voo ainda.
+
+174
+00:06:02,524 --> 00:06:05,164
+Por isso o dinheiro recebido
+e a receita reconhecida
+
+175
+00:06:05,164 --> 00:06:08,044
+nem sempre são o mesmo
+número no mesmo período.
+
+176
+00:06:08,044 --> 00:06:10,244
+E nenhum dos dois, sozinho, mostra o
+
+177
+00:06:10,244 --> 00:06:10,924
+lucro.
+
+178
+00:06:10,924 --> 00:06:12,924
+Pense num assento-prêmio
+que de outra forma
+
+179
+00:06:12,924 --> 00:06:15,444
+ficaria vazio, comparado
+a um que poderia ter
+
+180
+00:06:15,444 --> 00:06:17,084
+sido vendido em dinheiro.
+
+181
+00:06:17,084 --> 00:06:19,444
+Para a companhia aérea,
+são escolhas diferentes.
+
+182
+00:06:19,444 --> 00:06:22,044
+O fato de os dois
+passageiros usarem milhas
+
+183
+00:06:22,044 --> 00:06:24,564
+não faz o custo de atendê-los ser igual.
+
+184
+00:06:24,564 --> 00:06:27,004
+Então, quando você ouvir
+que a Delta recebeu
+
+185
+00:06:27,004 --> 00:06:29,604
+US$ 8,2 bilhões da American Express,
+
+186
+00:06:29,604 --> 00:06:32,124
+não imagine uma pilha de dinheiro sem
+
+187
+00:06:32,124 --> 00:06:32,694
+condições.
+
+188
+00:06:32,764 --> 00:06:35,404
+Imagine um acordo que cobre
+uma mistura de recompensas,
+
+189
+00:06:35,404 --> 00:06:37,964
+benefícios e direitos, parte
+dos quais a Delta tem que
+
+190
+00:06:37,964 --> 00:06:39,334
+entregar mais tarde.
+
+191
+00:06:40,338 --> 00:06:42,418
+Há outro motivo para a
+contabilidade da companhia aérea
+
+192
+00:06:42,418 --> 00:06:44,588
+e a sua experiência não serem parecidas.
+
+193
+00:06:44,738 --> 00:06:47,218
+O valor que você tira de uma
+milha depende do que você
+
+194
+00:06:47,218 --> 00:06:48,988
+consegue de fato reservar com ela.
+
+195
+00:06:49,138 --> 00:06:50,578
+Aqui vai um exemplo inventado.
+
+196
+00:06:50,578 --> 00:06:52,738
+Digamos que um voo custe US$ 300 em
+
+197
+00:06:52,738 --> 00:06:53,538
+dinheiro.
+
+198
+00:06:53,538 --> 00:06:55,938
+O mesmo voo também está disponível por
+
+199
+00:06:55,938 --> 00:06:58,298
+20.000 milhas mais US$ 20 em impostos
+
+200
+00:06:58,298 --> 00:06:59,298
+e taxas.
+
+201
+00:06:59,298 --> 00:07:01,698
+Usar as milhas economiza US$ 280 em
+
+202
+00:07:01,698 --> 00:07:03,698
+relação a pagar em dinheiro.
+
+203
+00:07:03,698 --> 00:07:06,018
+Divida isso por 20.000 e você está tirando
+
+204
+00:07:06,018 --> 00:07:08,178
+1,4 centavo por milha.
+
+205
+00:07:08,178 --> 00:07:09,708
+Agora mude uma coisa só.
+
+206
+00:07:09,778 --> 00:07:12,018
+A companhia aérea pede 40.000 milhas pelo
+
+207
+00:07:12,018 --> 00:07:14,418
+mesmo voo, e o preço
+em dinheiro e as taxas
+
+208
+00:07:14,418 --> 00:07:15,351
+não mudam.
+
+209
+00:07:15,351 --> 00:07:17,738
+Você continua economizando US$ 280.
+
+210
+00:07:17,738 --> 00:07:20,258
+Mas está gastando o dobro de milhas para
+
+211
+00:07:20,258 --> 00:07:20,698
+isso.
+
+212
+00:07:20,698 --> 00:07:23,218
+Seu retorno cai para 0,7 centavo por
+
+213
+00:07:23,218 --> 00:07:24,298
+milha.
+
+214
+00:07:24,298 --> 00:07:25,218
+Mesmo voo.
+
+215
+00:07:25,218 --> 00:07:26,538
+Mesmo preço em dinheiro.
+
+216
+00:07:26,538 --> 00:07:28,028
+Metade do valor por milha.
+
+217
+00:07:28,338 --> 00:07:30,018
+Esses números são hipotéticos.
+
+218
+00:07:30,018 --> 00:07:31,578
+Não são preços de resgate da Delta,
+
+219
+00:07:31,578 --> 00:07:33,578
+e não dizem quanto a American Express paga
+
+220
+00:07:33,578 --> 00:07:35,298
+à Delta por uma milha.
+
+221
+00:07:35,298 --> 00:07:36,378
+É justamente esse o ponto.
+
+222
+00:07:36,378 --> 00:07:38,418
+Existe o valor que você tira ao resgatar
+
+223
+00:07:38,418 --> 00:07:40,578
+uma milha, e existe o que as empresas
+
+224
+00:07:40,578 --> 00:07:41,858
+negociam entre si.
+
+225
+00:07:41,858 --> 00:07:43,778
+Sua tela de reserva
+pode mostrar uma dessas
+
+226
+00:07:43,778 --> 00:07:45,498
+coisas, não a outra.
+
+227
+00:07:45,498 --> 00:07:48,138
+E mesmo aquele 1,4 centavo só faz
+
+228
+00:07:48,138 --> 00:07:50,098
+sentido se US$ 300 for uma comparação
+
+229
+00:07:50,098 --> 00:07:51,538
+justa para você.
+
+230
+00:07:51,538 --> 00:07:53,498
+Se você teria reservado um
+voo mais barato em outra
+
+231
+00:07:53,498 --> 00:07:55,298
+companhia, ou nem teria feito a viagem,
+
+232
+00:07:55,298 --> 00:07:57,738
+o número pode fazer a
+recompensa parecer melhor
+
+233
+00:07:57,738 --> 00:07:59,138
+do que realmente é.
+
+234
+00:07:59,138 --> 00:08:01,098
+Esse é o lado do consumidor:
+
+235
+00:08:01,098 --> 00:08:03,138
+você pode ganhar milhas
+com algo tão comum quanto
+
+236
+00:08:03,138 --> 00:08:05,618
+fazer mercado, mas o valor delas só fica
+
+237
+00:08:05,618 --> 00:08:07,788
+claro quando você tenta usá-las.
+
+238
+00:08:08,809 --> 00:08:11,139
+Vamos voltar ao número principal da Delta.
+
+239
+00:08:11,369 --> 00:08:14,409
+US$ 8,2 bilhões é a
+compensação que a Delta
+
+240
+00:08:14,409 --> 00:08:16,889
+informou ter recebido da American Express
+
+241
+00:08:16,889 --> 00:08:18,249
+em 2025.
+
+242
+00:08:18,249 --> 00:08:20,889
+A Delta disse que o valor
+subiu cerca de 11% e
+
+243
+00:08:20,889 --> 00:08:23,449
+apontou o crescimento
+dos gastos nos cartões
+
+244
+00:08:23,449 --> 00:08:24,409
+co-branded.
+
+245
+00:08:24,409 --> 00:08:27,089
+São pistas úteis sobre
+o tamanho e a direção
+
+246
+00:08:27,089 --> 00:08:28,179
+da parceria.
+
+247
+00:08:28,409 --> 00:08:30,569
+Eis o que o número não nos diz.
+
+248
+00:08:30,569 --> 00:08:33,009
+Ele não diz quanto lucro a Delta teve
+
+249
+00:08:33,009 --> 00:08:34,019
+com o acordo.
+
+250
+00:08:34,169 --> 00:08:36,929
+Não dá o preço de uma única milha.
+
+251
+00:08:36,929 --> 00:08:39,609
+E não diz quanto um cliente economizou
+
+252
+00:08:39,609 --> 00:08:41,049
+numa viagem.
+
+253
+00:08:41,049 --> 00:08:43,369
+Ele mede a escala da relação, não o
+
+254
+00:08:43,369 --> 00:08:45,809
+que cada participante ficou para si.
+
+255
+00:08:45,809 --> 00:08:47,689
+Por isso seria enganoso comparar o
+
+256
+00:08:47,689 --> 00:08:50,329
+pagamento inteiro com o
+lucro da Delta e dizer
+
+257
+00:08:50,329 --> 00:08:53,089
+que o cartão de crédito
+rende mais do que voar.
+
+258
+00:08:53,089 --> 00:08:55,209
+Você estaria comparando o
+valor que a Delta recebeu
+
+259
+00:08:55,209 --> 00:08:57,449
+de um parceiro com o que a
+empresa guardou depois das
+
+260
+00:08:57,449 --> 00:08:58,542
+despesas.
+
+261
+00:08:58,542 --> 00:09:00,849
+É como comparar o total
+de um recibo de loja com
+
+262
+00:09:00,849 --> 00:09:03,009
+o que o dono da loja levou para casa.
+
+263
+00:09:03,009 --> 00:09:04,449
+Nenhum dos números é inútil.
+
+264
+00:09:04,449 --> 00:09:06,609
+Eles só respondem a perguntas diferentes.
+
+265
+00:09:06,609 --> 00:09:08,929
+A conclusão mais
+interessante é que voar e a
+
+266
+00:09:08,929 --> 00:09:11,289
+parceria do cartão tornam um ao outro mais
+
+267
+00:09:11,289 --> 00:09:12,329
+valiosos.
+
+268
+00:09:12,329 --> 00:09:14,729
+Os aviões e as rotas dão
+às pessoas um motivo para
+
+269
+00:09:14,729 --> 00:09:16,249
+querer milhas Delta.
+
+270
+00:09:16,249 --> 00:09:18,409
+O cartão dá às pessoas
+um motivo para pensar
+
+271
+00:09:18,409 --> 00:09:21,059
+na Delta em dias em
+que nem saem da cidade.
+
+272
+00:09:22,076 --> 00:09:24,406
+Então vamos voltar àqueles ovos e ao café.
+
+273
+00:09:24,556 --> 00:09:26,876
+O supermercado fez uma venda.
+
+274
+00:09:26,876 --> 00:09:29,356
+A American Express levou
+a transação para o seu
+
+275
+00:09:29,356 --> 00:09:30,086
+cartão.
+
+276
+00:09:30,236 --> 00:09:31,766
+Você ganhou uma recompensa.
+
+277
+00:09:31,836 --> 00:09:34,236
+E a Delta tinha uma
+relação comercial por trás
+
+278
+00:09:34,236 --> 00:09:36,716
+dessa recompensa, mesmo
+que ninguém naquele caixa
+
+279
+00:09:36,716 --> 00:09:37,846
+estivesse comprando um voo.
+
+280
+00:09:37,996 --> 00:09:40,476
+É por isso que as companhias aéreas
+se importam tanto com cartões de
+
+281
+00:09:40,476 --> 00:09:41,126
+crédito.
+
+282
+00:09:41,196 --> 00:09:43,396
+Uma passagem aérea dá à
+companhia um cliente para uma
+
+283
+00:09:43,396 --> 00:09:44,166
+viagem.
+
+284
+00:09:44,236 --> 00:09:46,556
+Um cartão de recompensas dá a
+ela um motivo para continuar
+
+285
+00:09:46,556 --> 00:09:48,876
+na cabeça desse cliente
+entre uma viagem e outra.
+
+286
+00:09:48,876 --> 00:09:51,236
+E, para a Delta, quem paga para fazer
+
+287
+00:09:51,236 --> 00:09:53,636
+parte dessa relação não
+é só a pessoa sentada
+
+288
+00:09:53,636 --> 00:09:55,126
+na poltrona 24A.
+
+289
+00:09:55,276 --> 00:09:56,876
+É a American Express.
+
+290
+00:09:56,876 --> 00:09:58,556
+A minha pergunta é:
+
+291
+00:09:58,556 --> 00:10:00,876
+as milhas já fizeram você
+reservar um voo que você
+
+292
+00:10:00,876 --> 00:10:02,566
+não teria escolhido de outra forma?
+
+293
+00:10:02,716 --> 00:10:05,156
+Me conta o que pesou
+na decisão: as milhas,
+
+294
+00:10:05,156 --> 00:10:07,516
+um benefício do cartão ou
+só um preço melhor em outro
+
+295
+00:10:07,516 --> 00:10:08,366
+lugar.
+
+296
+00:10:08,396 --> 00:10:10,356
+Este é o The Business Receipt.
+
+297
+00:10:10,356 --> 00:10:12,996
+No próximo: por que o
+McDonald’s se importa tanto
+
+298
+00:10:12,996 --> 00:10:15,766
+com o terreno embaixo
+dos seus restaurantes.

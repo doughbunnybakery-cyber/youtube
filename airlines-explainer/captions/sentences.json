@@ -1,0 +1,2660 @@
+[
+ {
+  "id": 0,
+  "start": "00:00:00,800",
+  "end": "00:00:06,200",
+  "cues": [
+   [
+    "00:00:00,800",
+    "00:00:02,600",
+    "You walk into a supermarket,"
+   ],
+   [
+    "00:00:02,600",
+    "00:00:04,120",
+    "grab some eggs and coffee,"
+   ],
+   [
+    "00:00:04,120",
+    "00:00:06,200",
+    "and pay with a Delta credit card."
+   ]
+  ],
+  "text": "You walk into a supermarket, grab some eggs and coffee, and pay with a Delta credit card."
+ },
+ {
+  "id": 1,
+  "start": "00:00:06,200",
+  "end": "00:00:10,840",
+  "cues": [
+   [
+    "00:00:06,200",
+    "00:00:08,240",
+    "By the time the transaction shows up in your"
+   ],
+   [
+    "00:00:08,240",
+    "00:00:10,840",
+    "account, you’ve earned miles toward a flight."
+   ]
+  ],
+  "text": "By the time the transaction shows up in your account, you’ve earned miles toward a flight."
+ },
+ {
+  "id": 2,
+  "start": "00:00:10,840",
+  "end": "00:00:12,280",
+  "cues": [
+   [
+    "00:00:10,840",
+    "00:00:12,280",
+    "You didn’t go to the airport."
+   ]
+  ],
+  "text": "You didn’t go to the airport."
+ },
+ {
+  "id": 3,
+  "start": "00:00:12,280",
+  "end": "00:00:13,720",
+  "cues": [
+   [
+    "00:00:12,280",
+    "00:00:13,720",
+    "You didn’t buy a plane ticket."
+   ]
+  ],
+  "text": "You didn’t buy a plane ticket."
+ },
+ {
+  "id": 4,
+  "start": "00:00:13,720",
+  "end": "00:00:17,760",
+  "cues": [
+   [
+    "00:00:13,720",
+    "00:00:15,880",
+    "And as far as the grocery store is concerned,"
+   ],
+   [
+    "00:00:15,880",
+    "00:00:17,760",
+    "you just bought eggs and coffee."
+   ]
+  ],
+  "text": "And as far as the grocery store is concerned, you just bought eggs and coffee."
+ },
+ {
+  "id": 5,
+  "start": "00:00:17,760",
+  "end": "00:00:20,480",
+  "cues": [
+   [
+    "00:00:17,760",
+    "00:00:20,480",
+    "So who paid Delta for the miles?"
+   ]
+  ],
+  "text": "So who paid Delta for the miles?"
+ },
+ {
+  "id": 6,
+  "start": "00:00:20,480",
+  "end": "00:00:22,840",
+  "cues": [
+   [
+    "00:00:20,480",
+    "00:00:22,840",
+    "The answer is American Express."
+   ]
+  ],
+  "text": "The answer is American Express."
+ },
+ {
+  "id": 7,
+  "start": "00:00:22,840",
+  "end": "00:00:32,560",
+  "cues": [
+   [
+    "00:00:22,840",
+    "00:00:25,200",
+    "But the interesting part is why a credit card"
+   ],
+   [
+    "00:00:25,200",
+    "00:00:27,440",
+    "company would want to buy airline miles in the"
+   ],
+   [
+    "00:00:27,440",
+    "00:00:30,200",
+    "first place—and why an airline would want to"
+   ],
+   [
+    "00:00:30,200",
+    "00:00:32,560",
+    "sell them before anyone books a flight."
+   ]
+  ],
+  "text": "But the interesting part is why a credit card company would want to buy airline miles in the first place—and why an airline would want to sell them before anyone books a flight."
+ },
+ {
+  "id": 8,
+  "start": "00:00:32,560",
+  "end": "00:00:41,120",
+  "cues": [
+   [
+    "00:00:32,560",
+    "00:00:35,040",
+    "In twenty twenty-five, Delta reported eight"
+   ],
+   [
+    "00:00:35,040",
+    "00:00:37,880",
+    "point two billion dollars in compensation from"
+   ],
+   [
+    "00:00:37,880",
+    "00:00:41,120",
+    "American Express tied to its SkyMiles partnership."
+   ]
+  ],
+  "text": "In twenty twenty-five, Delta reported eight point two billion dollars in compensation from American Express tied to its SkyMiles partnership."
+ },
+ {
+  "id": 9,
+  "start": "00:00:41,120",
+  "end": "00:00:44,120",
+  "cues": [
+   [
+    "00:00:41,120",
+    "00:00:43,200",
+    "That was up about eleven percent from the year"
+   ],
+   [
+    "00:00:43,200",
+    "00:00:44,120",
+    "before."
+   ]
+  ],
+  "text": "That was up about eleven percent from the year before."
+ },
+ {
+  "id": 10,
+  "start": "00:00:44,120",
+  "end": "00:00:49,440",
+  "cues": [
+   [
+    "00:00:44,120",
+    "00:00:46,520",
+    "It wasn’t eight billion dollars in profit,"
+   ],
+   [
+    "00:00:46,520",
+    "00:00:48,440",
+    "and it wasn’t eight billion dollars’ worth of"
+   ],
+   [
+    "00:00:48,440",
+    "00:00:49,440",
+    "plane tickets."
+   ]
+  ],
+  "text": "It wasn’t eight billion dollars in profit, and it wasn’t eight billion dollars’ worth of plane tickets."
+ },
+ {
+  "id": 11,
+  "start": "00:00:49,440",
+  "end": "00:00:56,507",
+  "cues": [
+   [
+    "00:00:49,440",
+    "00:00:51,760",
+    "It was compensation from a partnership that"
+   ],
+   [
+    "00:00:51,760",
+    "00:00:53,960",
+    "can make money for the airline even when the"
+   ],
+   [
+    "00:00:53,960",
+    "00:00:56,507",
+    "customer’s next trip is months away."
+   ]
+  ],
+  "text": "It was compensation from a partnership that can make money for the airline even when the customer’s next trip is months away."
+ },
+ {
+  "id": 12,
+  "start": "00:00:56,507",
+  "end": "00:00:59,680",
+  "cues": [
+   [
+    "00:00:56,507",
+    "00:00:58,800",
+    "To see how that works, let’s follow the grocery"
+   ],
+   [
+    "00:00:58,800",
+    "00:00:59,680",
+    "purchase."
+   ]
+  ],
+  "text": "To see how that works, let’s follow the grocery purchase."
+ },
+ {
+  "id": 13,
+  "start": "00:00:59,680",
+  "end": "00:01:03,290",
+  "cues": [
+   [
+    "00:00:59,680",
+    "00:01:01,440",
+    "There are two transactions here,"
+   ],
+   [
+    "00:01:01,440",
+    "00:01:03,290",
+    "and they’re easy to confuse."
+   ]
+  ],
+  "text": "There are two transactions here, and they’re easy to confuse."
+ },
+ {
+  "id": 14,
+  "start": "00:01:04,298",
+  "end": "00:01:06,858",
+  "cues": [
+   [
+    "00:01:04,298",
+    "00:01:06,858",
+    "The first transaction is the one you see."
+   ]
+  ],
+  "text": "The first transaction is the one you see."
+ },
+ {
+  "id": 15,
+  "start": "00:01:06,858",
+  "end": "00:01:12,258",
+  "cues": [
+   [
+    "00:01:06,858",
+    "00:01:09,178",
+    "You pay by card, the store gets paid for your"
+   ],
+   [
+    "00:01:09,178",
+    "00:01:11,338",
+    "groceries, and the charge appears on your credit"
+   ],
+   [
+    "00:01:11,338",
+    "00:01:12,258",
+    "card account."
+   ]
+  ],
+  "text": "You pay by card, the store gets paid for your groceries, and the charge appears on your credit card account."
+ },
+ {
+  "id": 16,
+  "start": "00:01:12,258",
+  "end": "00:01:14,698",
+  "cues": [
+   [
+    "00:01:12,258",
+    "00:01:14,698",
+    "The merchant pays to accept the card."
+   ]
+  ],
+  "text": "The merchant pays to accept the card."
+ },
+ {
+  "id": 17,
+  "start": "00:01:14,698",
+  "end": "00:01:21,538",
+  "cues": [
+   [
+    "00:01:14,698",
+    "00:01:16,738",
+    "That payment is part of the economics of running"
+   ],
+   [
+    "00:01:16,738",
+    "00:01:19,458",
+    "a card business, but it’s not a direct payment"
+   ],
+   [
+    "00:01:19,458",
+    "00:01:21,538",
+    "from the supermarket to Delta."
+   ]
+  ],
+  "text": "That payment is part of the economics of running a card business, but it’s not a direct payment from the supermarket to Delta."
+ },
+ {
+  "id": 18,
+  "start": "00:01:21,538",
+  "end": "00:01:24,618",
+  "cues": [
+   [
+    "00:01:21,538",
+    "00:01:24,618",
+    "The second transaction happens behind the scenes."
+   ]
+  ],
+  "text": "The second transaction happens behind the scenes."
+ },
+ {
+  "id": 19,
+  "start": "00:01:24,618",
+  "end": "00:01:28,218",
+  "cues": [
+   [
+    "00:01:24,618",
+    "00:01:27,258",
+    "Delta and American Express have a separate marketing"
+   ],
+   [
+    "00:01:27,258",
+    "00:01:28,218",
+    "agreement."
+   ]
+  ],
+  "text": "Delta and American Express have a separate marketing agreement."
+ },
+ {
+  "id": 20,
+  "start": "00:01:28,218",
+  "end": "00:01:34,805",
+  "cues": [
+   [
+    "00:01:28,218",
+    "00:01:31,028",
+    "Under that agreement, Delta sells miles to American"
+   ],
+   [
+    "00:01:31,218",
+    "00:01:33,698",
+    "Express, which can use them to reward eligible"
+   ],
+   [
+    "00:01:33,698",
+    "00:01:34,805",
+    "card spending."
+   ]
+  ],
+  "text": "Under that agreement, Delta sells miles to American Express, which can use them to reward eligible card spending."
+ },
+ {
+  "id": 21,
+  "start": "00:01:34,805",
+  "end": "00:01:40,565",
+  "cues": [
+   [
+    "00:01:34,805",
+    "00:01:37,258",
+    "The deal also covers more than miles,"
+   ],
+   [
+    "00:01:37,258",
+    "00:01:39,338",
+    "including use of the Delta brand and certain"
+   ],
+   [
+    "00:01:39,338",
+    "00:01:40,565",
+    "travel benefits."
+   ]
+  ],
+  "text": "The deal also covers more than miles, including use of the Delta brand and certain travel benefits."
+ },
+ {
+  "id": 22,
+  "start": "00:01:40,565",
+  "end": "00:01:42,578",
+  "cues": [
+   [
+    "00:01:40,565",
+    "00:01:42,578",
+    "Think of it as two receipts."
+   ]
+  ],
+  "text": "Think of it as two receipts."
+ },
+ {
+  "id": 23,
+  "start": "00:01:42,578",
+  "end": "00:01:44,778",
+  "cues": [
+   [
+    "00:01:42,578",
+    "00:01:44,778",
+    "Receipt one is your grocery purchase."
+   ]
+  ],
+  "text": "Receipt one is your grocery purchase."
+ },
+ {
+  "id": 24,
+  "start": "00:01:44,778",
+  "end": "00:01:48,538",
+  "cues": [
+   [
+    "00:01:44,778",
+    "00:01:47,538",
+    "Receipt two belongs to two companies doing business"
+   ],
+   [
+    "00:01:47,538",
+    "00:01:48,538",
+    "with each other."
+   ]
+  ],
+  "text": "Receipt two belongs to two companies doing business with each other."
+ },
+ {
+  "id": 25,
+  "start": "00:01:48,538",
+  "end": "00:01:51,658",
+  "cues": [
+   [
+    "00:01:48,538",
+    "00:01:50,698",
+    "You see the first receipt and the miles in your"
+   ],
+   [
+    "00:01:50,698",
+    "00:01:51,658",
+    "account."
+   ]
+  ],
+  "text": "You see the first receipt and the miles in your account."
+ },
+ {
+  "id": 26,
+  "start": "00:01:51,658",
+  "end": "00:01:58,858",
+  "cues": [
+   [
+    "00:01:51,658",
+    "00:01:53,391",
+    "You don’t see the second receipt,"
+   ],
+   [
+    "00:01:53,391",
+    "00:01:55,498",
+    "and you can’t use your grocery total to work"
+   ],
+   [
+    "00:01:55,498",
+    "00:01:58,148",
+    "out what American Express paid Delta for your"
+   ],
+   [
+    "00:01:58,338",
+    "00:01:58,858",
+    "reward."
+   ]
+  ],
+  "text": "You don’t see the second receipt, and you can’t use your grocery total to work out what American Express paid Delta for your reward."
+ },
+ {
+  "id": 27,
+  "start": "00:01:58,858",
+  "end": "00:02:02,645",
+  "cues": [
+   [
+    "00:01:58,858",
+    "00:02:01,018",
+    "The merchant fee and the airline agreement are"
+   ],
+   [
+    "00:02:01,018",
+    "00:02:02,645",
+    "two different things."
+   ]
+  ],
+  "text": "The merchant fee and the airline agreement are two different things."
+ },
+ {
+  "id": 28,
+  "start": "00:02:02,645",
+  "end": "00:02:09,338",
+  "cues": [
+   [
+    "00:02:02,645",
+    "00:02:04,618",
+    "That distinction matters because it answers"
+   ],
+   [
+    "00:02:04,618",
+    "00:02:06,298",
+    "the first half of the mystery:"
+   ],
+   [
+    "00:02:06,298",
+    "00:02:08,618",
+    "Delta doesn’t need the grocery store to sell"
+   ],
+   [
+    "00:02:08,618",
+    "00:02:09,338",
+    "a ticket."
+   ]
+  ],
+  "text": "That distinction matters because it answers the first half of the mystery: Delta doesn’t need the grocery store to sell a ticket."
+ },
+ {
+  "id": 29,
+  "start": "00:02:09,338",
+  "end": "00:02:13,498",
+  "cues": [
+   [
+    "00:02:09,338",
+    "00:02:11,818",
+    "It needs a partner that has a reason to reward"
+   ],
+   [
+    "00:02:11,818",
+    "00:02:13,498",
+    "you for buying groceries."
+   ]
+  ],
+  "text": "It needs a partner that has a reason to reward you for buying groceries."
+ },
+ {
+  "id": 30,
+  "start": "00:02:13,498",
+  "end": "00:02:16,068",
+  "cues": [
+   [
+    "00:02:13,498",
+    "00:02:16,068",
+    "So what does American Express get out of it?"
+   ]
+  ],
+  "text": "So what does American Express get out of it?"
+ },
+ {
+  "id": 31,
+  "start": "00:02:17,069",
+  "end": "00:02:19,669",
+  "cues": [
+   [
+    "00:02:17,069",
+    "00:02:19,669",
+    "Imagine you have two cards in your wallet."
+   ]
+  ],
+  "text": "Imagine you have two cards in your wallet."
+ },
+ {
+  "id": 32,
+  "start": "00:02:19,669",
+  "end": "00:02:22,269",
+  "cues": [
+   [
+    "00:02:19,669",
+    "00:02:22,269",
+    "One gives you a reward you barely notice."
+   ]
+  ],
+  "text": "One gives you a reward you barely notice."
+ },
+ {
+  "id": 33,
+  "start": "00:02:22,269",
+  "end": "00:02:26,469",
+  "cues": [
+   [
+    "00:02:22,269",
+    "00:02:24,509",
+    "The other shows you getting closer to a trip"
+   ],
+   [
+    "00:02:24,509",
+    "00:02:26,469",
+    "you already want to take."
+   ]
+  ],
+  "text": "The other shows you getting closer to a trip you already want to take."
+ },
+ {
+  "id": 34,
+  "start": "00:02:26,469",
+  "end": "00:02:28,069",
+  "cues": [
+   [
+    "00:02:26,469",
+    "00:02:28,069",
+    "You’re standing at the checkout."
+   ]
+  ],
+  "text": "You’re standing at the checkout."
+ },
+ {
+  "id": 35,
+  "start": "00:02:28,069",
+  "end": "00:02:30,389",
+  "cues": [
+   [
+    "00:02:28,069",
+    "00:02:30,389",
+    "Which card are you more likely to pull out?"
+   ]
+  ],
+  "text": "Which card are you more likely to pull out?"
+ },
+ {
+  "id": 36,
+  "start": "00:02:30,389",
+  "end": "00:02:33,122",
+  "cues": [
+   [
+    "00:02:30,389",
+    "00:02:33,122",
+    "That’s the bet behind a co-branded card."
+   ]
+  ],
+  "text": "That’s the bet behind a co-branded card."
+ },
+ {
+  "id": 37,
+  "start": "00:02:33,122",
+  "end": "00:02:38,509",
+  "cues": [
+   [
+    "00:02:33,122",
+    "00:02:35,469",
+    "“Co-branded” just means the card carries both"
+   ],
+   [
+    "00:02:35,469",
+    "00:02:38,509",
+    "names: the card company’s and the airline’s."
+   ]
+  ],
+  "text": "“Co-branded” just means the card carries both names: the card company’s and the airline’s."
+ },
+ {
+  "id": 38,
+  "start": "00:02:38,509",
+  "end": "00:02:42,856",
+  "cues": [
+   [
+    "00:02:38,509",
+    "00:02:40,829",
+    "The airline brings a brand and rewards that"
+   ],
+   [
+    "00:02:40,829",
+    "00:02:42,856",
+    "some customers already care about."
+   ]
+  ],
+  "text": "The airline brings a brand and rewards that some customers already care about."
+ },
+ {
+  "id": 39,
+  "start": "00:02:42,856",
+  "end": "00:02:50,989",
+  "cues": [
+   [
+    "00:02:42,856",
+    "00:02:44,949",
+    "The card company gets a reason for those people"
+   ],
+   [
+    "00:02:44,949",
+    "00:02:47,362",
+    "to apply—and, more importantly,"
+   ],
+   [
+    "00:02:47,362",
+    "00:02:49,829",
+    "a reason for them to keep using the card after"
+   ],
+   [
+    "00:02:49,829",
+    "00:02:50,989",
+    "they’ve signed up."
+   ]
+  ],
+  "text": "The card company gets a reason for those people to apply—and, more importantly, a reason for them to keep using the card after they’ve signed up."
+ },
+ {
+  "id": 40,
+  "start": "00:02:50,989",
+  "end": "00:02:58,509",
+  "cues": [
+   [
+    "00:02:50,989",
+    "00:02:52,989",
+    "Card companies can earn money through merchant"
+   ],
+   [
+    "00:02:52,989",
+    "00:02:55,709",
+    "fees, annual fees on cards that charge them,"
+   ],
+   [
+    "00:02:55,709",
+    "00:02:58,509",
+    "and interest from customers who carry balances."
+   ]
+  ],
+  "text": "Card companies can earn money through merchant fees, annual fees on cards that charge them, and interest from customers who carry balances."
+ },
+ {
+  "id": 41,
+  "start": "00:02:58,509",
+  "end": "00:03:01,362",
+  "cues": [
+   [
+    "00:02:58,509",
+    "00:03:00,589",
+    "Those aren’t three charges every cardholder"
+   ],
+   [
+    "00:03:00,589",
+    "00:03:01,362",
+    "pays."
+   ]
+  ],
+  "text": "Those aren’t three charges every cardholder pays."
+ },
+ {
+  "id": 42,
+  "start": "00:03:01,362",
+  "end": "00:03:06,882",
+  "cues": [
+   [
+    "00:03:01,362",
+    "00:03:03,389",
+    "A person who doesn’t pay interest can still"
+   ],
+   [
+    "00:03:03,389",
+    "00:03:05,949",
+    "be a valuable customer if they regularly spend"
+   ],
+   [
+    "00:03:05,949",
+    "00:03:06,882",
+    "on the card."
+   ]
+  ],
+  "text": "A person who doesn’t pay interest can still be a valuable customer if they regularly spend on the card."
+ },
+ {
+  "id": 43,
+  "start": "00:03:06,882",
+  "end": "00:03:12,909",
+  "cues": [
+   [
+    "00:03:06,882",
+    "00:03:08,829",
+    "And the issuer still has costs,"
+   ],
+   [
+    "00:03:08,829",
+    "00:03:11,589",
+    "including rewards and the risk that some balances"
+   ],
+   [
+    "00:03:11,589",
+    "00:03:12,909",
+    "won’t get repaid."
+   ]
+  ],
+  "text": "And the issuer still has costs, including rewards and the risk that some balances won’t get repaid."
+ },
+ {
+  "id": 44,
+  "start": "00:03:12,909",
+  "end": "00:03:16,669",
+  "cues": [
+   [
+    "00:03:12,909",
+    "00:03:15,069",
+    "That’s why the grocery example matters more"
+   ],
+   [
+    "00:03:15,069",
+    "00:03:16,669",
+    "than it first appears."
+   ]
+  ],
+  "text": "That’s why the grocery example matters more than it first appears."
+ },
+ {
+  "id": 45,
+  "start": "00:03:16,669",
+  "end": "00:03:19,336",
+  "cues": [
+   [
+    "00:03:16,669",
+    "00:03:19,336",
+    "Most people don’t buy a plane ticket every week."
+   ]
+  ],
+  "text": "Most people don’t buy a plane ticket every week."
+ },
+ {
+  "id": 46,
+  "start": "00:03:19,336",
+  "end": "00:03:22,109",
+  "cues": [
+   [
+    "00:03:19,336",
+    "00:03:22,109",
+    "But they do buy normal things all the time."
+   ]
+  ],
+  "text": "But they do buy normal things all the time."
+ },
+ {
+  "id": 47,
+  "start": "00:03:22,109",
+  "end": "00:03:25,922",
+  "cues": [
+   [
+    "00:03:22,109",
+    "00:03:24,509",
+    "American Express isn’t just competing for the"
+   ],
+   [
+    "00:03:24,509",
+    "00:03:25,922",
+    "next airfare purchase."
+   ]
+  ],
+  "text": "American Express isn’t just competing for the next airfare purchase."
+ },
+ {
+  "id": 48,
+  "start": "00:03:25,922",
+  "end": "00:03:29,842",
+  "cues": [
+   [
+    "00:03:25,922",
+    "00:03:28,029",
+    "It’s competing to be the card you reach for"
+   ],
+   [
+    "00:03:28,029",
+    "00:03:29,842",
+    "when there’s no trip in sight."
+   ]
+  ],
+  "text": "It’s competing to be the card you reach for when there’s no trip in sight."
+ },
+ {
+  "id": 49,
+  "start": "00:03:29,842",
+  "end": "00:03:32,589",
+  "cues": [
+   [
+    "00:03:29,842",
+    "00:03:32,589",
+    "A welcome bonus can get someone to try the card."
+   ]
+  ],
+  "text": "A welcome bonus can get someone to try the card."
+ },
+ {
+  "id": 50,
+  "start": "00:03:32,589",
+  "end": "00:03:36,002",
+  "cues": [
+   [
+    "00:03:32,589",
+    "00:03:35,069",
+    "The real question for the issuer is what happens"
+   ],
+   [
+    "00:03:35,069",
+    "00:03:36,002",
+    "after that."
+   ]
+  ],
+  "text": "The real question for the issuer is what happens after that."
+ },
+ {
+  "id": 51,
+  "start": "00:03:36,002",
+  "end": "00:03:37,549",
+  "cues": [
+   [
+    "00:03:36,002",
+    "00:03:37,549",
+    "Does the card go in a drawer?"
+   ]
+  ],
+  "text": "Does the card go in a drawer?"
+ },
+ {
+  "id": 52,
+  "start": "00:03:37,549",
+  "end": "00:03:41,719",
+  "cues": [
+   [
+    "00:03:37,549",
+    "00:03:39,709",
+    "Or does the promise of another trip make it"
+   ],
+   [
+    "00:03:39,709",
+    "00:03:41,719",
+    "the card that stays in the wallet?"
+   ]
+  ],
+  "text": "Or does the promise of another trip make it the card that stays in the wallet?"
+ },
+ {
+  "id": 53,
+  "start": "00:03:42,718",
+  "end": "00:03:45,678",
+  "cues": [
+   [
+    "00:03:42,718",
+    "00:03:45,678",
+    "For Delta, the appeal starts with timing."
+   ]
+  ],
+  "text": "For Delta, the appeal starts with timing."
+ },
+ {
+  "id": 54,
+  "start": "00:03:45,678",
+  "end": "00:03:49,598",
+  "cues": [
+   [
+    "00:03:45,678",
+    "00:03:48,318",
+    "A ticket sale usually begins with somebody wanting"
+   ],
+   [
+    "00:03:48,318",
+    "00:03:49,598",
+    "to go somewhere."
+   ]
+  ],
+  "text": "A ticket sale usually begins with somebody wanting to go somewhere."
+ },
+ {
+  "id": 55,
+  "start": "00:03:49,598",
+  "end": "00:03:52,638",
+  "cues": [
+   [
+    "00:03:49,598",
+    "00:03:51,678",
+    "A card partnership doesn’t have to wait for"
+   ],
+   [
+    "00:03:51,678",
+    "00:03:52,638",
+    "that moment."
+   ]
+  ],
+  "text": "A card partnership doesn’t have to wait for that moment."
+ },
+ {
+  "id": 56,
+  "start": "00:03:52,638",
+  "end": "00:03:58,198",
+  "cues": [
+   [
+    "00:03:52,638",
+    "00:03:54,758",
+    "It gives the airline a business relationship"
+   ],
+   [
+    "00:03:54,758",
+    "00:03:57,038",
+    "with a company whose customers make purchases"
+   ],
+   [
+    "00:03:57,038",
+    "00:03:58,198",
+    "every day."
+   ]
+  ],
+  "text": "It gives the airline a business relationship with a company whose customers make purchases every day."
+ },
+ {
+  "id": 57,
+  "start": "00:03:58,198",
+  "end": "00:04:01,198",
+  "cues": [
+   [
+    "00:03:58,198",
+    "00:04:00,478",
+    "Now imagine two passengers looking at the same"
+   ],
+   [
+    "00:04:00,478",
+    "00:04:01,198",
+    "flight."
+   ]
+  ],
+  "text": "Now imagine two passengers looking at the same flight."
+ },
+ {
+  "id": 58,
+  "start": "00:04:01,198",
+  "end": "00:04:06,078",
+  "cues": [
+   [
+    "00:04:01,198",
+    "00:04:04,051",
+    "One has no loyalty balance and is happy to compare"
+   ],
+   [
+    "00:04:04,051",
+    "00:04:06,078",
+    "whichever airlines come up in search."
+   ]
+  ],
+  "text": "One has no loyalty balance and is happy to compare whichever airlines come up in search."
+ },
+ {
+  "id": 59,
+  "start": "00:04:06,078",
+  "end": "00:04:12,358",
+  "cues": [
+   [
+    "00:04:06,078",
+    "00:04:08,758",
+    "The other has been earning Delta miles for months,"
+   ],
+   [
+    "00:04:08,758",
+    "00:04:10,638",
+    "maybe has a card benefit they can use,"
+   ],
+   [
+    "00:04:10,638",
+    "00:04:12,358",
+    "and checks Delta first."
+   ]
+  ],
+  "text": "The other has been earning Delta miles for months, maybe has a card benefit they can use, and checks Delta first."
+ },
+ {
+  "id": 60,
+  "start": "00:04:12,358",
+  "end": "00:04:14,638",
+  "cues": [
+   [
+    "00:04:12,358",
+    "00:04:14,638",
+    "That second passenger isn’t locked in."
+   ]
+  ],
+  "text": "That second passenger isn’t locked in."
+ },
+ {
+  "id": 61,
+  "start": "00:04:14,638",
+  "end": "00:04:17,838",
+  "cues": [
+   [
+    "00:04:14,638",
+    "00:04:16,278",
+    "If the time or price is wrong,"
+   ],
+   [
+    "00:04:16,278",
+    "00:04:17,838",
+    "they can book with somebody else."
+   ]
+  ],
+  "text": "If the time or price is wrong, they can book with somebody else."
+ },
+ {
+  "id": 62,
+  "start": "00:04:17,838",
+  "end": "00:04:22,518",
+  "cues": [
+   [
+    "00:04:17,838",
+    "00:04:20,358",
+    "But Delta has a reason to want to be the airline"
+   ],
+   [
+    "00:04:20,358",
+    "00:04:22,518",
+    "they check before they start comparing."
+   ]
+  ],
+  "text": "But Delta has a reason to want to be the airline they check before they start comparing."
+ },
+ {
+  "id": 63,
+  "start": "00:04:22,518",
+  "end": "00:04:25,078",
+  "cues": [
+   [
+    "00:04:22,518",
+    "00:04:25,078",
+    "The miles don’t just reward a past purchase."
+   ]
+  ],
+  "text": "The miles don’t just reward a past purchase."
+ },
+ {
+  "id": 64,
+  "start": "00:04:25,078",
+  "end": "00:04:28,038",
+  "cues": [
+   [
+    "00:04:25,078",
+    "00:04:26,998",
+    "They can influence where the customer looks"
+   ],
+   [
+    "00:04:26,998",
+    "00:04:28,038",
+    "for the next one."
+   ]
+  ],
+  "text": "They can influence where the customer looks for the next one."
+ },
+ {
+  "id": 65,
+  "start": "00:04:28,038",
+  "end": "00:04:29,958",
+  "cues": [
+   [
+    "00:04:28,038",
+    "00:04:29,958",
+    "It also works in the other direction."
+   ]
+  ],
+  "text": "It also works in the other direction."
+ },
+ {
+  "id": 66,
+  "start": "00:04:29,958",
+  "end": "00:04:35,838",
+  "cues": [
+   [
+    "00:04:29,958",
+    "00:04:32,518",
+    "If someone already flies Delta regularly,"
+   ],
+   [
+    "00:04:32,518",
+    "00:04:34,318",
+    "American Express doesn’t have to teach them"
+   ],
+   [
+    "00:04:34,318",
+    "00:04:35,838",
+    "why the miles might matter."
+   ]
+  ],
+  "text": "If someone already flies Delta regularly, American Express doesn’t have to teach them why the miles might matter."
+ },
+ {
+  "id": 67,
+  "start": "00:04:35,838",
+  "end": "00:04:38,558",
+  "cues": [
+   [
+    "00:04:35,838",
+    "00:04:38,558",
+    "The airline has already done part of that work."
+   ]
+  ],
+  "text": "The airline has already done part of that work."
+ },
+ {
+  "id": 68,
+  "start": "00:04:38,558",
+  "end": "00:04:49,838",
+  "cues": [
+   [
+    "00:04:38,558",
+    "00:04:41,038",
+    "That’s what both partners bring to the deal:"
+   ],
+   [
+    "00:04:41,038",
+    "00:04:43,598",
+    "Delta gives American Express a reward its customers"
+   ],
+   [
+    "00:04:43,598",
+    "00:04:46,318",
+    "recognize, and American Express gives Delta"
+   ],
+   [
+    "00:04:46,318",
+    "00:04:48,478",
+    "a way to be part of purchases that have nothing"
+   ],
+   [
+    "00:04:48,478",
+    "00:04:49,838",
+    "to do with flying."
+   ]
+  ],
+  "text": "That’s what both partners bring to the deal: Delta gives American Express a reward its customers recognize, and American Express gives Delta a way to be part of purchases that have nothing to do with flying."
+ },
+ {
+  "id": 69,
+  "start": "00:04:49,838",
+  "end": "00:04:53,718",
+  "cues": [
+   [
+    "00:04:49,838",
+    "00:04:51,998",
+    "But is Delta basically getting paid to make"
+   ],
+   [
+    "00:04:51,998",
+    "00:04:53,718",
+    "numbers appear in an app?"
+   ]
+  ],
+  "text": "But is Delta basically getting paid to make numbers appear in an app?"
+ },
+ {
+  "id": 70,
+  "start": "00:04:53,718",
+  "end": "00:04:54,638",
+  "cues": [
+   [
+    "00:04:53,718",
+    "00:04:54,638",
+    "Not quite."
+   ]
+  ],
+  "text": "Not quite."
+ },
+ {
+  "id": 71,
+  "start": "00:04:54,638",
+  "end": "00:04:58,568",
+  "cues": [
+   [
+    "00:04:54,638",
+    "00:04:57,278",
+    "Those numbers represent rewards people can actually"
+   ],
+   [
+    "00:04:57,278",
+    "00:04:58,568",
+    "try to use."
+   ]
+  ],
+  "text": "Those numbers represent rewards people can actually try to use."
+ },
+ {
+  "id": 72,
+  "start": "00:04:59,564",
+  "end": "00:05:04,124",
+  "cues": [
+   [
+    "00:04:59,564",
+    "00:05:02,044",
+    "Let’s say you earn miles today and use them"
+   ],
+   [
+    "00:05:02,044",
+    "00:05:04,124",
+    "for a trip six months from now."
+   ]
+  ],
+  "text": "Let’s say you earn miles today and use them for a trip six months from now."
+ },
+ {
+  "id": 73,
+  "start": "00:05:04,124",
+  "end": "00:05:06,854",
+  "cues": [
+   [
+    "00:05:04,124",
+    "00:05:06,854",
+    "Two things have happened at two different times."
+   ]
+  ],
+  "text": "Two things have happened at two different times."
+ },
+ {
+  "id": 74,
+  "start": "00:05:07,004",
+  "end": "00:05:09,974",
+  "cues": [
+   [
+    "00:05:07,004",
+    "00:05:09,164",
+    "The partner bought miles as part of its deal"
+   ],
+   [
+    "00:05:09,164",
+    "00:05:09,974",
+    "with Delta."
+   ]
+  ],
+  "text": "The partner bought miles as part of its deal with Delta."
+ },
+ {
+  "id": 75,
+  "start": "00:05:10,124",
+  "end": "00:05:14,284",
+  "cues": [
+   [
+    "00:05:10,124",
+    "00:05:12,684",
+    "Later, Delta has to provide the travel those"
+   ],
+   [
+    "00:05:12,684",
+    "00:05:14,284",
+    "miles were redeemed for."
+   ]
+  ],
+  "text": "Later, Delta has to provide the travel those miles were redeemed for."
+ },
+ {
+  "id": 76,
+  "start": "00:05:14,284",
+  "end": "00:05:17,054",
+  "cues": [
+   [
+    "00:05:14,284",
+    "00:05:17,054",
+    "That timing matters in Delta’s accounts."
+   ]
+  ],
+  "text": "That timing matters in Delta’s accounts."
+ },
+ {
+  "id": 77,
+  "start": "00:05:17,084",
+  "end": "00:05:23,404",
+  "cues": [
+   [
+    "00:05:17,084",
+    "00:05:19,404",
+    "Delta says it allocates the compensation from"
+   ],
+   [
+    "00:05:19,404",
+    "00:05:21,804",
+    "its marketing agreements across different things"
+   ],
+   [
+    "00:05:21,804",
+    "00:05:23,404",
+    "it promises to provide."
+   ]
+  ],
+  "text": "Delta says it allocates the compensation from its marketing agreements across different things it promises to provide."
+ },
+ {
+  "id": 78,
+  "start": "00:05:23,404",
+  "end": "00:05:31,884",
+  "cues": [
+   [
+    "00:05:23,404",
+    "00:05:24,844",
+    "There’s the travel portion,"
+   ],
+   [
+    "00:05:24,844",
+    "00:05:26,764",
+    "but there can also be things like use of the"
+   ],
+   [
+    "00:05:26,764",
+    "00:05:29,644",
+    "Delta brand and cardholder benefits such as"
+   ],
+   [
+    "00:05:29,644",
+    "00:05:31,884",
+    "baggage waivers or lounge access."
+   ]
+  ],
+  "text": "There’s the travel portion, but there can also be things like use of the Delta brand and cardholder benefits such as baggage waivers or lounge access."
+ },
+ {
+  "id": 79,
+  "start": "00:05:31,884",
+  "end": "00:05:35,014",
+  "cues": [
+   [
+    "00:05:31,884",
+    "00:05:34,044",
+    "The company doesn’t treat all of those things"
+   ],
+   [
+    "00:05:34,044",
+    "00:05:35,014",
+    "the same way."
+   ]
+  ],
+  "text": "The company doesn’t treat all of those things the same way."
+ },
+ {
+  "id": 80,
+  "start": "00:05:35,164",
+  "end": "00:05:40,204",
+  "cues": [
+   [
+    "00:05:35,164",
+    "00:05:38,044",
+    "For the portion assigned to future award travel,"
+   ],
+   [
+    "00:05:38,044",
+    "00:05:40,204",
+    "Delta records deferred revenue."
+   ]
+  ],
+  "text": "For the portion assigned to future award travel, Delta records deferred revenue."
+ },
+ {
+  "id": 81,
+  "start": "00:05:40,204",
+  "end": "00:05:44,604",
+  "cues": [
+   [
+    "00:05:40,204",
+    "00:05:42,604",
+    "In plain English, it’s money tied to something"
+   ],
+   [
+    "00:05:42,604",
+    "00:05:44,604",
+    "the company hasn’t delivered yet."
+   ]
+  ],
+  "text": "In plain English, it’s money tied to something the company hasn’t delivered yet."
+ },
+ {
+  "id": 82,
+  "start": "00:05:44,604",
+  "end": "00:05:51,564",
+  "cues": [
+   [
+    "00:05:44,604",
+    "00:05:46,444",
+    "For miles redeemed for a flight,"
+   ],
+   [
+    "00:05:46,444",
+    "00:05:49,404",
+    "Delta recognizes that portion as passenger revenue"
+   ],
+   [
+    "00:05:49,404",
+    "00:05:51,564",
+    "when the transportation is provided."
+   ]
+  ],
+  "text": "For miles redeemed for a flight, Delta recognizes that portion as passenger revenue when the transportation is provided."
+ },
+ {
+  "id": 83,
+  "start": "00:05:51,564",
+  "end": "00:05:53,191",
+  "cues": [
+   [
+    "00:05:51,564",
+    "00:05:53,191",
+    "Picture a simple calendar."
+   ]
+  ],
+  "text": "Picture a simple calendar."
+ },
+ {
+  "id": 84,
+  "start": "00:05:53,191",
+  "end": "00:06:02,524",
+  "cues": [
+   [
+    "00:05:53,191",
+    "00:05:56,204",
+    "On the left: “Partner pays.” On the right:"
+   ],
+   [
+    "00:05:56,204",
+    "00:05:58,804",
+    "“Passenger flies.” Between those dates,"
+   ],
+   [
+    "00:05:58,804",
+    "00:06:01,084",
+    "the airline can have the cash without having"
+   ],
+   [
+    "00:06:01,084",
+    "00:06:02,524",
+    "delivered the flight yet."
+   ]
+  ],
+  "text": "On the left: “Partner pays.” On the right: “Passenger flies.” Between those dates, the airline can have the cash without having delivered the flight yet."
+ },
+ {
+  "id": 85,
+  "start": "00:06:02,524",
+  "end": "00:06:08,044",
+  "cues": [
+   [
+    "00:06:02,524",
+    "00:06:05,164",
+    "That’s why cash received and revenue recognized"
+   ],
+   [
+    "00:06:05,164",
+    "00:06:08,044",
+    "aren’t always the same number in the same period."
+   ]
+  ],
+  "text": "That’s why cash received and revenue recognized aren’t always the same number in the same period."
+ },
+ {
+  "id": 86,
+  "start": "00:06:08,044",
+  "end": "00:06:10,924",
+  "cues": [
+   [
+    "00:06:08,044",
+    "00:06:10,244",
+    "And neither one tells you the profit on its"
+   ],
+   [
+    "00:06:10,244",
+    "00:06:10,924",
+    "own."
+   ]
+  ],
+  "text": "And neither one tells you the profit on its own."
+ },
+ {
+  "id": 87,
+  "start": "00:06:10,924",
+  "end": "00:06:17,084",
+  "cues": [
+   [
+    "00:06:10,924",
+    "00:06:12,924",
+    "Think about a reward seat that would otherwise"
+   ],
+   [
+    "00:06:12,924",
+    "00:06:15,444",
+    "have gone empty versus a reward seat that could"
+   ],
+   [
+    "00:06:15,444",
+    "00:06:17,084",
+    "have been sold for cash."
+   ]
+  ],
+  "text": "Think about a reward seat that would otherwise have gone empty versus a reward seat that could have been sold for cash."
+ },
+ {
+  "id": 88,
+  "start": "00:06:17,084",
+  "end": "00:06:19,444",
+  "cues": [
+   [
+    "00:06:17,084",
+    "00:06:19,444",
+    "Those are different trade-offs for the airline."
+   ]
+  ],
+  "text": "Those are different trade-offs for the airline."
+ },
+ {
+  "id": 89,
+  "start": "00:06:19,444",
+  "end": "00:06:24,564",
+  "cues": [
+   [
+    "00:06:19,444",
+    "00:06:22,044",
+    "The fact that both passengers use miles doesn’t"
+   ],
+   [
+    "00:06:22,044",
+    "00:06:24,564",
+    "make the cost of serving them identical."
+   ]
+  ],
+  "text": "The fact that both passengers use miles doesn’t make the cost of serving them identical."
+ },
+ {
+  "id": 90,
+  "start": "00:06:24,564",
+  "end": "00:06:32,694",
+  "cues": [
+   [
+    "00:06:24,564",
+    "00:06:27,004",
+    "So when you hear that Delta received eight point"
+   ],
+   [
+    "00:06:27,004",
+    "00:06:29,604",
+    "two billion dollars from American Express,"
+   ],
+   [
+    "00:06:29,604",
+    "00:06:32,124",
+    "don’t picture a pile of cash with no strings"
+   ],
+   [
+    "00:06:32,124",
+    "00:06:32,694",
+    "attached."
+   ]
+  ],
+  "text": "So when you hear that Delta received eight point two billion dollars from American Express, don’t picture a pile of cash with no strings attached."
+ },
+ {
+  "id": 91,
+  "start": "00:06:32,764",
+  "end": "00:06:39,334",
+  "cues": [
+   [
+    "00:06:32,764",
+    "00:06:35,404",
+    "Picture a deal covering a mix of rewards,"
+   ],
+   [
+    "00:06:35,404",
+    "00:06:37,964",
+    "benefits, and rights, some of which Delta has"
+   ],
+   [
+    "00:06:37,964",
+    "00:06:39,334",
+    "to deliver later."
+   ]
+  ],
+  "text": "Picture a deal covering a mix of rewards, benefits, and rights, some of which Delta has to deliver later."
+ },
+ {
+  "id": 92,
+  "start": "00:06:40,338",
+  "end": "00:06:44,588",
+  "cues": [
+   [
+    "00:06:40,338",
+    "00:06:42,418",
+    "There’s another reason the airline’s accounting"
+   ],
+   [
+    "00:06:42,418",
+    "00:06:44,588",
+    "and your experience don’t look alike."
+   ]
+  ],
+  "text": "There’s another reason the airline’s accounting and your experience don’t look alike."
+ },
+ {
+  "id": 93,
+  "start": "00:06:44,738",
+  "end": "00:06:48,988",
+  "cues": [
+   [
+    "00:06:44,738",
+    "00:06:47,218",
+    "The value you get from a mile depends on what"
+   ],
+   [
+    "00:06:47,218",
+    "00:06:48,988",
+    "you can actually book with it."
+   ]
+  ],
+  "text": "The value you get from a mile depends on what you can actually book with it."
+ },
+ {
+  "id": 94,
+  "start": "00:06:49,138",
+  "end": "00:06:50,578",
+  "cues": [
+   [
+    "00:06:49,138",
+    "00:06:50,578",
+    "Here’s a made-up example."
+   ]
+  ],
+  "text": "Here’s a made-up example."
+ },
+ {
+  "id": 95,
+  "start": "00:06:50,578",
+  "end": "00:06:53,538",
+  "cues": [
+   [
+    "00:06:50,578",
+    "00:06:52,738",
+    "Say a flight costs three hundred dollars in"
+   ],
+   [
+    "00:06:52,738",
+    "00:06:53,538",
+    "cash."
+   ]
+  ],
+  "text": "Say a flight costs three hundred dollars in cash."
+ },
+ {
+  "id": 96,
+  "start": "00:06:53,538",
+  "end": "00:06:59,298",
+  "cues": [
+   [
+    "00:06:53,538",
+    "00:06:55,938",
+    "The same flight is also available for twenty"
+   ],
+   [
+    "00:06:55,938",
+    "00:06:58,298",
+    "thousand miles plus twenty dollars in taxes"
+   ],
+   [
+    "00:06:58,298",
+    "00:06:59,298",
+    "and fees."
+   ]
+  ],
+  "text": "The same flight is also available for twenty thousand miles plus twenty dollars in taxes and fees."
+ },
+ {
+  "id": 97,
+  "start": "00:06:59,298",
+  "end": "00:07:03,698",
+  "cues": [
+   [
+    "00:06:59,298",
+    "00:07:01,698",
+    "Using the miles saves you two hundred eighty"
+   ],
+   [
+    "00:07:01,698",
+    "00:07:03,698",
+    "dollars compared with paying cash."
+   ]
+  ],
+  "text": "Using the miles saves you two hundred eighty dollars compared with paying cash."
+ },
+ {
+  "id": 98,
+  "start": "00:07:03,698",
+  "end": "00:07:08,178",
+  "cues": [
+   [
+    "00:07:03,698",
+    "00:07:06,018",
+    "Divide that by twenty thousand and you’re getting"
+   ],
+   [
+    "00:07:06,018",
+    "00:07:08,178",
+    "one point four cents per mile."
+   ]
+  ],
+  "text": "Divide that by twenty thousand and you’re getting one point four cents per mile."
+ },
+ {
+  "id": 99,
+  "start": "00:07:08,178",
+  "end": "00:07:09,708",
+  "cues": [
+   [
+    "00:07:08,178",
+    "00:07:09,708",
+    "Now change one thing."
+   ]
+  ],
+  "text": "Now change one thing."
+ },
+ {
+  "id": 100,
+  "start": "00:07:09,778",
+  "end": "00:07:15,351",
+  "cues": [
+   [
+    "00:07:09,778",
+    "00:07:12,018",
+    "The airline wants forty thousand miles for the"
+   ],
+   [
+    "00:07:12,018",
+    "00:07:14,418",
+    "same flight, and the cash price and fees are"
+   ],
+   [
+    "00:07:14,418",
+    "00:07:15,351",
+    "unchanged."
+   ]
+  ],
+  "text": "The airline wants forty thousand miles for the same flight, and the cash price and fees are unchanged."
+ },
+ {
+  "id": 101,
+  "start": "00:07:15,351",
+  "end": "00:07:17,738",
+  "cues": [
+   [
+    "00:07:15,351",
+    "00:07:17,738",
+    "You’re still saving two hundred eighty dollars."
+   ]
+  ],
+  "text": "You’re still saving two hundred eighty dollars."
+ },
+ {
+  "id": 102,
+  "start": "00:07:17,738",
+  "end": "00:07:20,698",
+  "cues": [
+   [
+    "00:07:17,738",
+    "00:07:20,258",
+    "But you’re spending twice as many miles to save"
+   ],
+   [
+    "00:07:20,258",
+    "00:07:20,698",
+    "it."
+   ]
+  ],
+  "text": "But you’re spending twice as many miles to save it."
+ },
+ {
+  "id": 103,
+  "start": "00:07:20,698",
+  "end": "00:07:24,298",
+  "cues": [
+   [
+    "00:07:20,698",
+    "00:07:23,218",
+    "Your return drops to zero point seven cents"
+   ],
+   [
+    "00:07:23,218",
+    "00:07:24,298",
+    "per mile."
+   ]
+  ],
+  "text": "Your return drops to zero point seven cents per mile."
+ },
+ {
+  "id": 104,
+  "start": "00:07:24,298",
+  "end": "00:07:25,218",
+  "cues": [
+   [
+    "00:07:24,298",
+    "00:07:25,218",
+    "Same flight."
+   ]
+  ],
+  "text": "Same flight."
+ },
+ {
+  "id": 105,
+  "start": "00:07:25,218",
+  "end": "00:07:26,538",
+  "cues": [
+   [
+    "00:07:25,218",
+    "00:07:26,538",
+    "Same cash price."
+   ]
+  ],
+  "text": "Same cash price."
+ },
+ {
+  "id": 106,
+  "start": "00:07:26,538",
+  "end": "00:07:28,028",
+  "cues": [
+   [
+    "00:07:26,538",
+    "00:07:28,028",
+    "Half the value per mile."
+   ]
+  ],
+  "text": "Half the value per mile."
+ },
+ {
+  "id": 107,
+  "start": "00:07:28,338",
+  "end": "00:07:30,018",
+  "cues": [
+   [
+    "00:07:28,338",
+    "00:07:30,018",
+    "Those numbers are hypothetical."
+   ]
+  ],
+  "text": "Those numbers are hypothetical."
+ },
+ {
+  "id": 108,
+  "start": "00:07:30,018",
+  "end": "00:07:35,298",
+  "cues": [
+   [
+    "00:07:30,018",
+    "00:07:31,578",
+    "They aren’t Delta award prices,"
+   ],
+   [
+    "00:07:31,578",
+    "00:07:33,578",
+    "and they don’t tell us what American Express"
+   ],
+   [
+    "00:07:33,578",
+    "00:07:35,298",
+    "pays Delta for a mile."
+   ]
+  ],
+  "text": "They aren’t Delta award prices, and they don’t tell us what American Express pays Delta for a mile."
+ },
+ {
+  "id": 109,
+  "start": "00:07:35,298",
+  "end": "00:07:36,378",
+  "cues": [
+   [
+    "00:07:35,298",
+    "00:07:36,378",
+    "That’s the point."
+   ]
+  ],
+  "text": "That’s the point."
+ },
+ {
+  "id": 110,
+  "start": "00:07:36,378",
+  "end": "00:07:41,858",
+  "cues": [
+   [
+    "00:07:36,378",
+    "00:07:38,418",
+    "There’s the value you get when you redeem a"
+   ],
+   [
+    "00:07:38,418",
+    "00:07:40,578",
+    "mile, and there’s what the companies negotiate"
+   ],
+   [
+    "00:07:40,578",
+    "00:07:41,858",
+    "between themselves."
+   ]
+  ],
+  "text": "There’s the value you get when you redeem a mile, and there’s what the companies negotiate between themselves."
+ },
+ {
+  "id": 111,
+  "start": "00:07:41,858",
+  "end": "00:07:45,498",
+  "cues": [
+   [
+    "00:07:41,858",
+    "00:07:43,778",
+    "Your booking screen can tell you one of those"
+   ],
+   [
+    "00:07:43,778",
+    "00:07:45,498",
+    "things, not the other."
+   ]
+  ],
+  "text": "Your booking screen can tell you one of those things, not the other."
+ },
+ {
+  "id": 112,
+  "start": "00:07:45,498",
+  "end": "00:07:51,538",
+  "cues": [
+   [
+    "00:07:45,498",
+    "00:07:48,138",
+    "And even that one point four cents only means"
+   ],
+   [
+    "00:07:48,138",
+    "00:07:50,098",
+    "something if three hundred dollars is a fair"
+   ],
+   [
+    "00:07:50,098",
+    "00:07:51,538",
+    "comparison for you."
+   ]
+  ],
+  "text": "And even that one point four cents only means something if three hundred dollars is a fair comparison for you."
+ },
+ {
+  "id": 113,
+  "start": "00:07:51,538",
+  "end": "00:07:59,138",
+  "cues": [
+   [
+    "00:07:51,538",
+    "00:07:53,498",
+    "If you would’ve booked a cheaper flight on another"
+   ],
+   [
+    "00:07:53,498",
+    "00:07:55,298",
+    "airline, or wouldn’t have taken the trip at"
+   ],
+   [
+    "00:07:55,298",
+    "00:07:57,738",
+    "all, the number can make the reward look better"
+   ],
+   [
+    "00:07:57,738",
+    "00:07:59,138",
+    "than it really is."
+   ]
+  ],
+  "text": "If you would’ve booked a cheaper flight on another airline, or wouldn’t have taken the trip at all, the number can make the reward look better than it really is."
+ },
+ {
+  "id": 114,
+  "start": "00:07:59,138",
+  "end": "00:08:07,788",
+  "cues": [
+   [
+    "00:07:59,138",
+    "00:08:01,098",
+    "That’s the consumer side of the deal:"
+   ],
+   [
+    "00:08:01,098",
+    "00:08:03,138",
+    "you can earn miles on something as ordinary"
+   ],
+   [
+    "00:08:03,138",
+    "00:08:05,618",
+    "as groceries, but their value doesn’t become"
+   ],
+   [
+    "00:08:05,618",
+    "00:08:07,788",
+    "clear until you try to use them."
+   ]
+  ],
+  "text": "That’s the consumer side of the deal: you can earn miles on something as ordinary as groceries, but their value doesn’t become clear until you try to use them."
+ },
+ {
+  "id": 115,
+  "start": "00:08:08,809",
+  "end": "00:08:11,139",
+  "cues": [
+   [
+    "00:08:08,809",
+    "00:08:11,139",
+    "Let’s come back to Delta’s headline number."
+   ]
+  ],
+  "text": "Let’s come back to Delta’s headline number."
+ },
+ {
+  "id": 116,
+  "start": "00:08:11,369",
+  "end": "00:08:18,249",
+  "cues": [
+   [
+    "00:08:11,369",
+    "00:08:14,409",
+    "Eight point two billion dollars is the compensation"
+   ],
+   [
+    "00:08:14,409",
+    "00:08:16,889",
+    "Delta reported from American Express for twenty"
+   ],
+   [
+    "00:08:16,889",
+    "00:08:18,249",
+    "twenty-five."
+   ]
+  ],
+  "text": "Eight point two billion dollars is the compensation Delta reported from American Express for twenty twenty-five."
+ },
+ {
+  "id": 117,
+  "start": "00:08:18,249",
+  "end": "00:08:24,409",
+  "cues": [
+   [
+    "00:08:18,249",
+    "00:08:20,889",
+    "Delta said the figure rose about eleven percent"
+   ],
+   [
+    "00:08:20,889",
+    "00:08:23,449",
+    "and pointed to growth in spending on the co-branded"
+   ],
+   [
+    "00:08:23,449",
+    "00:08:24,409",
+    "cards."
+   ]
+  ],
+  "text": "Delta said the figure rose about eleven percent and pointed to growth in spending on the co-branded cards."
+ },
+ {
+  "id": 118,
+  "start": "00:08:24,409",
+  "end": "00:08:28,179",
+  "cues": [
+   [
+    "00:08:24,409",
+    "00:08:27,089",
+    "Those are useful clues about the size and direction"
+   ],
+   [
+    "00:08:27,089",
+    "00:08:28,179",
+    "of the partnership."
+   ]
+  ],
+  "text": "Those are useful clues about the size and direction of the partnership."
+ },
+ {
+  "id": 119,
+  "start": "00:08:28,409",
+  "end": "00:08:30,569",
+  "cues": [
+   [
+    "00:08:28,409",
+    "00:08:30,569",
+    "Here’s what the number doesn’t tell us."
+   ]
+  ],
+  "text": "Here’s what the number doesn’t tell us."
+ },
+ {
+  "id": 120,
+  "start": "00:08:30,569",
+  "end": "00:08:34,019",
+  "cues": [
+   [
+    "00:08:30,569",
+    "00:08:33,009",
+    "It doesn’t tell us how much profit Delta made"
+   ],
+   [
+    "00:08:33,009",
+    "00:08:34,019",
+    "on the agreement."
+   ]
+  ],
+  "text": "It doesn’t tell us how much profit Delta made on the agreement."
+ },
+ {
+  "id": 121,
+  "start": "00:08:34,169",
+  "end": "00:08:36,929",
+  "cues": [
+   [
+    "00:08:34,169",
+    "00:08:36,929",
+    "It doesn’t give us the price of a single mile."
+   ]
+  ],
+  "text": "It doesn’t give us the price of a single mile."
+ },
+ {
+  "id": 122,
+  "start": "00:08:36,929",
+  "end": "00:08:41,049",
+  "cues": [
+   [
+    "00:08:36,929",
+    "00:08:39,609",
+    "And it doesn’t tell us how much any one customer"
+   ],
+   [
+    "00:08:39,609",
+    "00:08:41,049",
+    "saved on a trip."
+   ]
+  ],
+  "text": "And it doesn’t tell us how much any one customer saved on a trip."
+ },
+ {
+  "id": 123,
+  "start": "00:08:41,049",
+  "end": "00:08:45,809",
+  "cues": [
+   [
+    "00:08:41,049",
+    "00:08:43,369",
+    "It measures the scale of the relationship,"
+   ],
+   [
+    "00:08:43,369",
+    "00:08:45,809",
+    "not what each participant got to keep."
+   ]
+  ],
+  "text": "It measures the scale of the relationship, not what each participant got to keep."
+ },
+ {
+  "id": 124,
+  "start": "00:08:45,809",
+  "end": "00:08:53,089",
+  "cues": [
+   [
+    "00:08:45,809",
+    "00:08:47,689",
+    "That’s why it would be misleading to compare"
+   ],
+   [
+    "00:08:47,689",
+    "00:08:50,329",
+    "the whole payment with Delta’s profit and declare"
+   ],
+   [
+    "00:08:50,329",
+    "00:08:53,089",
+    "that the credit card makes more money than flying."
+   ]
+  ],
+  "text": "That’s why it would be misleading to compare the whole payment with Delta’s profit and declare that the credit card makes more money than flying."
+ },
+ {
+  "id": 125,
+  "start": "00:08:53,089",
+  "end": "00:08:58,542",
+  "cues": [
+   [
+    "00:08:53,089",
+    "00:08:55,209",
+    "You’d be comparing the amount Delta got from"
+   ],
+   [
+    "00:08:55,209",
+    "00:08:57,449",
+    "one partner with what the company kept after"
+   ],
+   [
+    "00:08:57,449",
+    "00:08:58,542",
+    "expenses."
+   ]
+  ],
+  "text": "You’d be comparing the amount Delta got from one partner with what the company kept after expenses."
+ },
+ {
+  "id": 126,
+  "start": "00:08:58,542",
+  "end": "00:09:03,009",
+  "cues": [
+   [
+    "00:08:58,542",
+    "00:09:00,849",
+    "It’s like comparing the total on a store receipt"
+   ],
+   [
+    "00:09:00,849",
+    "00:09:03,009",
+    "with what the store owner took home."
+   ]
+  ],
+  "text": "It’s like comparing the total on a store receipt with what the store owner took home."
+ },
+ {
+  "id": 127,
+  "start": "00:09:03,009",
+  "end": "00:09:04,449",
+  "cues": [
+   [
+    "00:09:03,009",
+    "00:09:04,449",
+    "Neither number is useless."
+   ]
+  ],
+  "text": "Neither number is useless."
+ },
+ {
+  "id": 128,
+  "start": "00:09:04,449",
+  "end": "00:09:06,609",
+  "cues": [
+   [
+    "00:09:04,449",
+    "00:09:06,609",
+    "They just answer different questions."
+   ]
+  ],
+  "text": "They just answer different questions."
+ },
+ {
+  "id": 129,
+  "start": "00:09:06,609",
+  "end": "00:09:12,329",
+  "cues": [
+   [
+    "00:09:06,609",
+    "00:09:08,929",
+    "The more interesting conclusion is that flying"
+   ],
+   [
+    "00:09:08,929",
+    "00:09:11,289",
+    "and the card partnership make each other more"
+   ],
+   [
+    "00:09:11,289",
+    "00:09:12,329",
+    "valuable."
+   ]
+  ],
+  "text": "The more interesting conclusion is that flying and the card partnership make each other more valuable."
+ },
+ {
+  "id": 130,
+  "start": "00:09:12,329",
+  "end": "00:09:16,249",
+  "cues": [
+   [
+    "00:09:12,329",
+    "00:09:14,729",
+    "The planes and routes give people a reason to"
+   ],
+   [
+    "00:09:14,729",
+    "00:09:16,249",
+    "want Delta miles."
+   ]
+  ],
+  "text": "The planes and routes give people a reason to want Delta miles."
+ },
+ {
+  "id": 131,
+  "start": "00:09:16,249",
+  "end": "00:09:21,059",
+  "cues": [
+   [
+    "00:09:16,249",
+    "00:09:18,409",
+    "The card gives people a reason to think about"
+   ],
+   [
+    "00:09:18,409",
+    "00:09:21,059",
+    "Delta on days when they don’t even leave town."
+   ]
+  ],
+  "text": "The card gives people a reason to think about Delta on days when they don’t even leave town."
+ },
+ {
+  "id": 132,
+  "start": "00:09:22,076",
+  "end": "00:09:24,406",
+  "cues": [
+   [
+    "00:09:22,076",
+    "00:09:24,406",
+    "So let’s go back to those eggs and coffee."
+   ]
+  ],
+  "text": "So let’s go back to those eggs and coffee."
+ },
+ {
+  "id": 133,
+  "start": "00:09:24,556",
+  "end": "00:09:26,876",
+  "cues": [
+   [
+    "00:09:24,556",
+    "00:09:26,876",
+    "The grocery store made a grocery sale."
+   ]
+  ],
+  "text": "The grocery store made a grocery sale."
+ },
+ {
+  "id": 134,
+  "start": "00:09:26,876",
+  "end": "00:09:30,086",
+  "cues": [
+   [
+    "00:09:26,876",
+    "00:09:29,356",
+    "American Express got the transaction onto its"
+   ],
+   [
+    "00:09:29,356",
+    "00:09:30,086",
+    "card."
+   ]
+  ],
+  "text": "American Express got the transaction onto its card."
+ },
+ {
+  "id": 135,
+  "start": "00:09:30,236",
+  "end": "00:09:31,766",
+  "cues": [
+   [
+    "00:09:30,236",
+    "00:09:31,766",
+    "You earned a reward."
+   ]
+  ],
+  "text": "You earned a reward."
+ },
+ {
+  "id": 136,
+  "start": "00:09:31,836",
+  "end": "00:09:37,846",
+  "cues": [
+   [
+    "00:09:31,836",
+    "00:09:34,236",
+    "And Delta had a business relationship behind"
+   ],
+   [
+    "00:09:34,236",
+    "00:09:36,716",
+    "that reward, even though no one at that checkout"
+   ],
+   [
+    "00:09:36,716",
+    "00:09:37,846",
+    "was buying a flight."
+   ]
+  ],
+  "text": "And Delta had a business relationship behind that reward, even though no one at that checkout was buying a flight."
+ },
+ {
+  "id": 137,
+  "start": "00:09:37,996",
+  "end": "00:09:41,126",
+  "cues": [
+   [
+    "00:09:37,996",
+    "00:09:40,476",
+    "That’s why airlines care so much about credit"
+   ],
+   [
+    "00:09:40,476",
+    "00:09:41,126",
+    "cards."
+   ]
+  ],
+  "text": "That’s why airlines care so much about credit cards."
+ },
+ {
+  "id": 138,
+  "start": "00:09:41,196",
+  "end": "00:09:44,166",
+  "cues": [
+   [
+    "00:09:41,196",
+    "00:09:43,396",
+    "A plane ticket gives an airline a customer for"
+   ],
+   [
+    "00:09:43,396",
+    "00:09:44,166",
+    "a trip."
+   ]
+  ],
+  "text": "A plane ticket gives an airline a customer for a trip."
+ },
+ {
+  "id": 139,
+  "start": "00:09:44,236",
+  "end": "00:09:48,876",
+  "cues": [
+   [
+    "00:09:44,236",
+    "00:09:46,556",
+    "A rewards card gives it a reason to stay in"
+   ],
+   [
+    "00:09:46,556",
+    "00:09:48,876",
+    "that customer’s mind between trips."
+   ]
+  ],
+  "text": "A rewards card gives it a reason to stay in that customer’s mind between trips."
+ },
+ {
+  "id": 140,
+  "start": "00:09:48,876",
+  "end": "00:09:55,126",
+  "cues": [
+   [
+    "00:09:48,876",
+    "00:09:51,236",
+    "And for Delta, the company paying to be part"
+   ],
+   [
+    "00:09:51,236",
+    "00:09:53,636",
+    "of that relationship isn’t just the person sitting"
+   ],
+   [
+    "00:09:53,636",
+    "00:09:55,126",
+    "in seat twenty-four A."
+   ]
+  ],
+  "text": "And for Delta, the company paying to be part of that relationship isn’t just the person sitting in seat twenty-four A."
+ },
+ {
+  "id": 141,
+  "start": "00:09:55,276",
+  "end": "00:09:56,876",
+  "cues": [
+   [
+    "00:09:55,276",
+    "00:09:56,876",
+    "It’s American Express."
+   ]
+  ],
+  "text": "It’s American Express."
+ },
+ {
+  "id": 142,
+  "start": "00:09:56,876",
+  "end": "00:10:02,566",
+  "cues": [
+   [
+    "00:09:56,876",
+    "00:09:58,556",
+    "Here’s the question I’d ask:"
+   ],
+   [
+    "00:09:58,556",
+    "00:10:00,876",
+    "Have airline miles ever made you book a flight"
+   ],
+   [
+    "00:10:00,876",
+    "00:10:02,566",
+    "you wouldn’t have picked otherwise?"
+   ]
+  ],
+  "text": "Here’s the question I’d ask: Have airline miles ever made you book a flight you wouldn’t have picked otherwise?"
+ },
+ {
+  "id": 143,
+  "start": "00:10:02,716",
+  "end": "00:10:08,366",
+  "cues": [
+   [
+    "00:10:02,716",
+    "00:10:05,156",
+    "Tell me what tipped the decision—the miles,"
+   ],
+   [
+    "00:10:05,156",
+    "00:10:07,516",
+    "a card perk, or just a better price somewhere"
+   ],
+   [
+    "00:10:07,516",
+    "00:10:08,366",
+    "else."
+   ]
+  ],
+  "text": "Tell me what tipped the decision—the miles, a card perk, or just a better price somewhere else."
+ },
+ {
+  "id": 144,
+  "start": "00:10:08,396",
+  "end": "00:10:10,356",
+  "cues": [
+   [
+    "00:10:08,396",
+    "00:10:10,356",
+    "This is The Business Receipt."
+   ]
+  ],
+  "text": "This is The Business Receipt."
+ },
+ {
+  "id": 145,
+  "start": "00:10:10,356",
+  "end": "00:10:15,766",
+  "cues": [
+   [
+    "00:10:10,356",
+    "00:10:12,996",
+    "Next up: why McDonald’s cares so much about"
+   ],
+   [
+    "00:10:12,996",
+    "00:10:15,766",
+    "the property underneath its restaurants."
+   ]
+  ],
+  "text": "Next up: why McDonald’s cares so much about the property underneath its restaurants."
+ }
+]

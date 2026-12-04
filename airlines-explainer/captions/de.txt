@@ -1,0 +1,146 @@
+0	Du gehst in einen Supermarkt, nimmst Eier und Kaffee und bezahlst mit einer Delta-Kreditkarte.
+1	Bis die Buchung auf deinem Konto erscheint, hast du schon Meilen für einen Flug gesammelt.
+2	Du warst nicht am Flughafen.
+3	Du hast kein Flugticket gekauft.
+4	Und aus Sicht des Supermarkts hast du nur Eier und Kaffee gekauft.
+5	Wer hat Delta also für die Meilen bezahlt?
+6	Die Antwort: American Express.
+7	Spannend ist aber, warum ein Kreditkartenunternehmen überhaupt Airline-Meilen kaufen will – und warum eine Airline sie verkaufen will, bevor jemand einen Flug bucht.
+8	2025 meldete Delta 8,2 Milliarden Dollar an Vergütung von American Express im Zusammenhang mit der SkyMiles-Partnerschaft.
+9	Das waren etwa 11 % mehr als im Vorjahr.
+10	Das waren keine 8 Milliarden Dollar Gewinn und auch keine 8 Milliarden Dollar an Flugtickets.
+11	Es war die Vergütung aus einer Partnerschaft, die der Airline Geld bringen kann, auch wenn die nächste Reise des Kunden noch Monate entfernt ist.
+12	Um zu sehen, wie das funktioniert, verfolgen wir den Einkauf im Supermarkt.
+13	Hier gibt es zwei Transaktionen, und man verwechselt sie leicht.
+14	Die erste Transaktion ist die, die du siehst.
+15	Du zahlst mit Karte, der Laden wird für deinen Einkauf bezahlt, und die Belastung erscheint auf deinem Kreditkartenkonto.
+16	Der Händler zahlt dafür, die Karte zu akzeptieren.
+17	Diese Zahlung gehört zur Wirtschaftlichkeit des Kartengeschäfts, ist aber keine direkte Zahlung vom Supermarkt an Delta.
+18	Die zweite Transaktion passiert hinter den Kulissen.
+19	Delta und American Express haben einen separaten Marketingvertrag.
+20	Im Rahmen dieses Vertrags verkauft Delta Meilen an American Express, das damit berechtigte Kartenumsätze belohnen kann.
+21	Der Vertrag umfasst auch mehr als Meilen, etwa die Nutzung der Marke Delta und bestimmte Reisevorteile.
+22	Stell es dir wie zwei Kassenbons vor.
+23	Bon eins ist dein Supermarkteinkauf.
+24	Bon zwei gehört zwei Unternehmen, die miteinander Geschäfte machen.
+25	Du siehst den ersten Bon und die Meilen auf deinem Konto.
+26	Den zweiten Bon siehst du nicht, und aus deinem Einkaufsbetrag lässt sich nicht berechnen, was American Express Delta für deine Prämie gezahlt hat.
+27	Die Händlergebühr und der Airline-Vertrag sind zwei verschiedene Dinge.
+28	Dieser Unterschied ist wichtig, weil er die erste Hälfte des Rätsels löst: Delta braucht nicht, dass der Supermarkt ein Ticket verkauft.
+29	Delta braucht einen Partner, der einen Grund hat, dich für deinen Einkauf zu belohnen.
+30	Was hat American Express also davon?
+31	Stell dir vor, du hast zwei Karten im Portemonnaie.
+32	Die eine gibt dir eine Prämie, die du kaum bemerkst.
+33	Die andere zeigt dir, wie du einer Reise näherkommst, die du sowieso machen willst.
+34	Du stehst an der Kasse.
+35	Welche Karte ziehst du eher?
+36	Das ist die Wette hinter einer Co-Branding-Karte.
+37	„Co-Branding“ heißt einfach, dass auf der Karte beide Namen stehen: der des Kartenunternehmens und der der Airline.
+38	Die Airline bringt eine Marke und Prämien mit, die manchen Kunden schon wichtig sind.
+39	Das Kartenunternehmen bekommt einen Grund, warum diese Leute die Karte beantragen – und vor allem einen Grund, sie nach der Anmeldung weiter zu nutzen.
+40	Kartenunternehmen können Geld verdienen mit Händlergebühren, Jahresgebühren bei Karten, die welche verlangen, und Zinsen von Kunden, die einen Saldo stehen lassen.
+41	Das sind nicht drei Gebühren, die jeder Karteninhaber zahlt.
+42	Wer keine Zinsen zahlt, kann trotzdem ein wertvoller Kunde sein, wenn er die Karte regelmäßig nutzt.
+43	Und der Herausgeber hat auch Kosten, darunter die Prämien und das Risiko, dass manche Salden nicht zurückgezahlt werden.
+44	Deshalb ist das Supermarkt-Beispiel wichtiger, als es zunächst scheint.
+45	Die meisten Leute kaufen nicht jede Woche ein Flugticket.
+46	Aber sie kaufen ständig ganz normale Dinge.
+47	American Express konkurriert nicht nur um den nächsten Flugticketkauf.
+48	Es konkurriert darum, die Karte zu sein, zu der du greifst, wenn keine Reise in Sicht ist.
+49	Ein Willkommensbonus kann jemanden dazu bringen, die Karte auszuprobieren.
+50	Die eigentliche Frage für den Herausgeber ist, was danach passiert.
+51	Landet die Karte in der Schublade?
+52	Oder macht das Versprechen einer weiteren Reise sie zur Karte, die im Portemonnaie bleibt?
+53	Für Delta beginnt der Reiz mit dem Timing.
+54	Ein Ticketverkauf beginnt normalerweise damit, dass jemand irgendwohin will.
+55	Eine Kartenpartnerschaft muss nicht auf diesen Moment warten.
+56	Sie gibt der Airline eine Geschäftsbeziehung zu einem Unternehmen, dessen Kunden jeden Tag einkaufen.
+57	Stell dir jetzt zwei Passagiere vor, die sich denselben Flug ansehen.
+58	Der eine hat kein Treueguthaben und vergleicht gern alle Airlines, die in der Suche auftauchen.
+59	Der andere sammelt seit Monaten Delta-Meilen, hat vielleicht einen Kartenvorteil, den er nutzen kann, und schaut zuerst bei Delta.
+60	Dieser zweite Passagier ist nicht gebunden.
+61	Wenn Uhrzeit oder Preis nicht passen, kann er woanders buchen.
+62	Aber Delta hat einen Grund, die Airline sein zu wollen, bei der er nachschaut, bevor er anfängt zu vergleichen.
+63	Die Meilen belohnen nicht nur einen vergangenen Kauf.
+64	Sie können beeinflussen, wo der Kunde nach dem nächsten sucht.
+65	Es funktioniert auch in die andere Richtung.
+66	Wenn jemand schon regelmäßig mit Delta fliegt, muss American Express ihm nicht erklären, warum die Meilen wichtig sein könnten.
+67	Einen Teil dieser Arbeit hat die Airline schon erledigt.
+68	Das bringen beide Partner ein: Delta gibt American Express eine Prämie, die dessen Kunden kennen, und American Express gibt Delta einen Weg, bei Käufen dabei zu sein, die nichts mit Fliegen zu tun haben.
+69	Aber wird Delta im Grunde dafür bezahlt, Zahlen in einer App erscheinen zu lassen?
+70	Nicht ganz.
+71	Diese Zahlen stehen für Prämien, die Leute tatsächlich einzulösen versuchen können.
+72	Sagen wir, du sammelst heute Meilen und nutzt sie für eine Reise in sechs Monaten.
+73	Zwei Dinge sind zu zwei verschiedenen Zeitpunkten passiert.
+74	Der Partner hat im Rahmen seines Vertrags mit Delta Meilen gekauft.
+75	Später muss Delta die Reise erbringen, für die diese Meilen eingelöst wurden.
+76	Dieses Timing spielt in Deltas Büchern eine Rolle.
+77	Delta sagt, dass es die Vergütung aus seinen Marketingverträgen auf die verschiedenen Leistungen aufteilt, die es zu erbringen verspricht.
+78	Da ist der Reiseanteil, aber es kann auch um die Nutzung der Marke Delta und Vorteile für Karteninhaber gehen, etwa erlassene Gepäckgebühren oder Lounge-Zugang.
+79	Das Unternehmen behandelt nicht all diese Dinge gleich.
+80	Für den Anteil, der künftigen Prämienreisen zugeordnet ist, verbucht Delta abgegrenzte Umsätze.
+81	Einfach gesagt: Geld, das an etwas gebunden ist, das das Unternehmen noch nicht geliefert hat.
+82	Für Meilen, die für einen Flug eingelöst werden, verbucht Delta diesen Anteil als Passagierumsatz, wenn der Flug durchgeführt wird.
+83	Stell dir einen einfachen Kalender vor.
+84	Links: „Partner zahlt“. Rechts: „Passagier fliegt“. Zwischen diesen Daten kann die Airline das Geld haben, ohne den Flug schon erbracht zu haben.
+85	Deshalb sind erhaltenes Geld und verbuchter Umsatz im selben Zeitraum nicht immer dieselbe Zahl.
+86	Und keine von beiden verrät dir für sich allein den Gewinn.
+87	Denk an einen Prämiensitz, der sonst leer geblieben wäre, im Vergleich zu einem Prämiensitz, der gegen Geld hätte verkauft werden können.
+88	Für die Airline sind das unterschiedliche Abwägungen.
+89	Dass beide Passagiere Meilen nutzen, heißt nicht, dass es gleich viel kostet, sie zu befördern.
+90	Wenn du also hörst, dass Delta 8,2 Milliarden Dollar von American Express bekommen hat, stell dir keinen Geldhaufen ohne Bedingungen vor.
+91	Stell dir einen Vertrag vor, der eine Mischung aus Prämien, Vorteilen und Rechten abdeckt, von denen Delta einige erst später erbringen muss.
+92	Es gibt noch einen Grund, warum die Buchhaltung der Airline und deine Erfahrung nicht gleich aussehen.
+93	Welchen Wert eine Meile für dich hat, hängt davon ab, was du tatsächlich damit buchen kannst.
+94	Hier ein ausgedachtes Beispiel.
+95	Sagen wir, ein Flug kostet 300 Dollar in bar.
+96	Derselbe Flug ist auch für 20.000 Meilen plus 20 Dollar Steuern und Gebühren verfügbar.
+97	Mit den Meilen sparst du 280 Dollar gegenüber der Barzahlung.
+98	Teil das durch 20.000, und du bekommst 1,4 Cent pro Meile.
+99	Jetzt änderst du nur eine Sache.
+100	Die Airline verlangt 40.000 Meilen für denselben Flug, und Barpreis und Gebühren bleiben gleich.
+101	Du sparst immer noch 280 Dollar.
+102	Aber du gibst doppelt so viele Meilen dafür aus.
+103	Deine Rendite fällt auf 0,7 Cent pro Meile.
+104	Gleicher Flug.
+105	Gleicher Barpreis.
+106	Halber Wert pro Meile.
+107	Diese Zahlen sind hypothetisch.
+108	Es sind keine Delta-Prämienpreise, und sie sagen nichts darüber, was American Express Delta für eine Meile zahlt.
+109	Genau darum geht es.
+110	Es gibt den Wert, den du beim Einlösen einer Meile bekommst, und es gibt das, was die Unternehmen untereinander aushandeln.
+111	Dein Buchungsbildschirm kann dir das eine zeigen, nicht das andere.
+112	Und selbst die 1,4 Cent bedeuten nur etwas, wenn 300 Dollar für dich ein fairer Vergleich sind.
+113	Wenn du einen billigeren Flug bei einer anderen Airline gebucht oder die Reise gar nicht gemacht hättest, kann die Zahl die Prämie besser aussehen lassen, als sie ist.
+114	Das ist die Verbraucherseite: Du kannst Meilen mit etwas so Alltäglichem wie Einkäufen sammeln, aber ihr Wert wird erst klar, wenn du versuchst, sie einzulösen.
+115	Zurück zu Deltas Schlagzeilenzahl.
+116	8,2 Milliarden Dollar ist die Vergütung, die Delta von American Express für 2025 gemeldet hat.
+117	Delta sagte, die Zahl sei um etwa 11 % gestiegen, und verwies auf höhere Ausgaben mit den Co-Branding-Karten.
+118	Das sind nützliche Hinweise auf Größe und Richtung der Partnerschaft.
+119	Das verrät uns die Zahl nicht.
+120	Sie sagt nicht, wie viel Gewinn Delta mit dem Vertrag gemacht hat.
+121	Sie nennt nicht den Preis einer einzelnen Meile.
+122	Und sie sagt nicht, wie viel ein einzelner Kunde bei einer Reise gespart hat.
+123	Sie misst den Umfang der Beziehung, nicht das, was jeder Beteiligte behalten hat.
+124	Deshalb wäre es irreführend, die gesamte Zahlung mit Deltas Gewinn zu vergleichen und zu behaupten, die Kreditkarte bringe mehr Geld als das Fliegen.
+125	Du würdest den Betrag, den Delta von einem Partner bekam, mit dem vergleichen, was dem Unternehmen nach Ausgaben blieb.
+126	Das ist, als würdest du die Summe auf einem Kassenbon mit dem vergleichen, was der Ladenbesitzer mit nach Hause nimmt.
+127	Keine der beiden Zahlen ist nutzlos.
+128	Sie beantworten nur unterschiedliche Fragen.
+129	Die interessantere Erkenntnis: Das Fliegen und die Kartenpartnerschaft machen sich gegenseitig wertvoller.
+130	Die Flugzeuge und Strecken geben Leuten einen Grund, Delta-Meilen haben zu wollen.
+131	Die Karte gibt Leuten einen Grund, an Delta zu denken, auch an Tagen, an denen sie nicht einmal die Stadt verlassen.
+132	Also zurück zu den Eiern und dem Kaffee.
+133	Der Supermarkt hat einen Verkauf gemacht.
+134	American Express hat die Transaktion auf seine Karte bekommen.
+135	Du hast eine Prämie gesammelt.
+136	Und Delta hatte hinter dieser Prämie eine Geschäftsbeziehung, obwohl an dieser Kasse niemand einen Flug gekauft hat.
+137	Deshalb sind Airlines Kreditkarten so wichtig.
+138	Ein Flugticket bringt einer Airline einen Kunden für eine Reise.
+139	Eine Prämienkarte gibt ihr einen Grund, zwischen den Reisen im Kopf dieses Kunden zu bleiben.
+140	Und für Delta ist derjenige, der dafür zahlt, Teil dieser Beziehung zu sein, nicht nur die Person auf Platz 24A.
+141	Es ist American Express.
+142	Meine Frage an dich: Haben Airline-Meilen dich schon mal einen Flug buchen lassen, den du sonst nicht gewählt hättest?
+143	Erzähl mir, was den Ausschlag gegeben hat – die Meilen, ein Kartenvorteil oder einfach ein besserer Preis woanders.
+144	Das ist The Business Receipt.
+145	Als Nächstes: Warum McDonald’s das Grundstück unter seinen Restaurants so wichtig ist.

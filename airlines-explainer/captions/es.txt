@@ -1,0 +1,146 @@
+0	Entras a un supermercado, tomas unos huevos y café, y pagas con una tarjeta de crédito Delta.
+1	Para cuando la compra aparece en tu cuenta, ya ganaste millas para un vuelo.
+2	No fuiste al aeropuerto.
+3	No compraste un boleto de avión.
+4	Y para el supermercado, solo compraste huevos y café.
+5	Entonces, ¿quién le pagó a Delta por las millas?
+6	La respuesta es American Express.
+7	Pero lo interesante es por qué una compañía de tarjetas querría comprar millas de una aerolínea, y por qué una aerolínea querría venderlas antes de que alguien reserve un vuelo.
+8	En 2025, Delta reportó 8.200 millones de dólares en compensación de American Express vinculada a su alianza SkyMiles.
+9	Eso fue aproximadamente un 11 % más que el año anterior.
+10	No fueron 8.000 millones de dólares de ganancia, ni 8.000 millones de dólares en boletos de avión.
+11	Fue la compensación de una alianza que puede generar dinero para la aerolínea incluso cuando el próximo viaje del cliente está a meses de distancia.
+12	Para ver cómo funciona, sigamos la compra del supermercado.
+13	Aquí hay dos transacciones, y es fácil confundirlas.
+14	La primera transacción es la que ves.
+15	Pagas con tarjeta, la tienda cobra tus compras y el cargo aparece en tu cuenta de la tarjeta de crédito.
+16	El comercio paga por aceptar la tarjeta.
+17	Ese pago es parte de la economía de un negocio de tarjetas, pero no es un pago directo del supermercado a Delta.
+18	La segunda transacción ocurre tras bambalinas.
+19	Delta y American Express tienen un acuerdo de marketing aparte.
+20	Con ese acuerdo, Delta le vende millas a American Express, que puede usarlas para premiar el gasto elegible con la tarjeta.
+21	El acuerdo también cubre más que millas, incluido el uso de la marca Delta y ciertos beneficios de viaje.
+22	Piénsalo como dos recibos.
+23	El recibo uno es tu compra del supermercado.
+24	El recibo dos es entre dos empresas que hacen negocios entre sí.
+25	Tú ves el primer recibo y las millas en tu cuenta.
+26	No ves el segundo recibo, y no puedes usar el total de tu compra para calcular cuánto le pagó American Express a Delta por tu recompensa.
+27	La comisión del comercio y el acuerdo con la aerolínea son dos cosas distintas.
+28	Esa diferencia importa porque resuelve la primera mitad del misterio: Delta no necesita que el supermercado venda un boleto.
+29	Necesita un socio que tenga una razón para premiarte por comprar en el supermercado.
+30	Entonces, ¿qué gana American Express con esto?
+31	Imagina que tienes dos tarjetas en la cartera.
+32	Una te da una recompensa que casi ni notas.
+33	La otra te muestra cómo te acercas a un viaje que ya quieres hacer.
+34	Estás en la caja.
+35	¿Cuál tarjeta es más probable que saques?
+36	Esa es la apuesta detrás de una tarjeta de marca compartida.
+37	“Marca compartida” solo significa que la tarjeta lleva los dos nombres: el de la compañía de tarjetas y el de la aerolínea.
+38	La aerolínea aporta una marca y recompensas que a algunos clientes ya les importan.
+39	La compañía de tarjetas obtiene una razón para que esas personas la soliciten y, sobre todo, una razón para que la sigan usando después de registrarse.
+40	Las compañías de tarjetas pueden ganar dinero con comisiones a comercios, cuotas anuales en las tarjetas que las cobran e intereses de clientes que mantienen saldos.
+41	No son tres cargos que paga todo titular de tarjeta.
+42	Alguien que no paga intereses puede ser un cliente valioso si usa la tarjeta con regularidad.
+43	Y el emisor también tiene costos, como las recompensas y el riesgo de que algunos saldos no se paguen.
+44	Por eso el ejemplo del supermercado importa más de lo que parece.
+45	La mayoría de la gente no compra un boleto de avión cada semana.
+46	Pero sí compra cosas normales todo el tiempo.
+47	American Express no solo compite por la próxima compra de un pasaje.
+48	Compite por ser la tarjeta que sacas cuando no hay ningún viaje a la vista.
+49	Un bono de bienvenida puede hacer que alguien pruebe la tarjeta.
+50	La verdadera pregunta para el emisor es qué pasa después.
+51	¿La tarjeta termina en un cajón?
+52	¿O la promesa de otro viaje la convierte en la tarjeta que se queda en la cartera?
+53	Para Delta, el atractivo empieza con el momento.
+54	Una venta de boletos normalmente empieza cuando alguien quiere ir a algún lado.
+55	Una alianza de tarjetas no tiene que esperar ese momento.
+56	Le da a la aerolínea una relación comercial con una empresa cuyos clientes compran todos los días.
+57	Ahora imagina a dos pasajeros mirando el mismo vuelo.
+58	Uno no tiene saldo de lealtad y compara con gusto cualquier aerolínea que aparezca en la búsqueda.
+59	El otro lleva meses acumulando millas Delta, quizás tiene un beneficio de la tarjeta que puede usar, y revisa Delta primero.
+60	Ese segundo pasajero no está atrapado.
+61	Si el horario o el precio no le convienen, puede reservar con otra aerolínea.
+62	Pero Delta tiene una razón para querer ser la aerolínea que revisa antes de empezar a comparar.
+63	Las millas no solo premian una compra pasada.
+64	Pueden influir en dónde busca el cliente la siguiente.
+65	También funciona en la otra dirección.
+66	Si alguien ya vuela con Delta con frecuencia, American Express no tiene que explicarle por qué las millas podrían importar.
+67	La aerolínea ya hizo parte de ese trabajo.
+68	Eso es lo que cada socio aporta al acuerdo: Delta le da a American Express una recompensa que sus clientes reconocen, y American Express le da a Delta una forma de estar en compras que no tienen nada que ver con volar.
+69	Pero, ¿básicamente le pagan a Delta por hacer aparecer números en una app?
+70	No exactamente.
+71	Esos números representan recompensas que la gente realmente puede intentar usar.
+72	Digamos que ganas millas hoy y las usas para un viaje dentro de seis meses.
+73	Pasaron dos cosas en dos momentos distintos.
+74	El socio compró millas como parte de su acuerdo con Delta.
+75	Después, Delta tiene que dar el viaje por el que se canjearon esas millas.
+76	Ese momento importa en las cuentas de Delta.
+77	Delta dice que reparte la compensación de sus acuerdos de marketing entre las distintas cosas que se compromete a dar.
+78	Está la parte del viaje, pero también puede haber cosas como el uso de la marca Delta y beneficios para tarjetahabientes, como exención de cargos por equipaje o acceso a salas VIP.
+79	La empresa no trata todas esas cosas de la misma manera.
+80	Para la parte asignada a futuros viajes con premio, Delta registra ingresos diferidos.
+81	En pocas palabras, es dinero ligado a algo que la empresa todavía no ha entregado.
+82	Para las millas canjeadas por un vuelo, Delta reconoce esa parte como ingresos de pasajeros cuando se realiza el transporte.
+83	Imagina un calendario sencillo.
+84	A la izquierda: “El socio paga”. A la derecha: “El pasajero vuela”. Entre esas fechas, la aerolínea puede tener el dinero sin haber entregado todavía el vuelo.
+85	Por eso el efectivo recibido y los ingresos reconocidos no siempre son la misma cifra en el mismo periodo.
+86	Y ninguno de los dos te dice por sí solo la ganancia.
+87	Piensa en un asiento de premio que de otro modo habría quedado vacío, frente a uno que se podría haber vendido en efectivo.
+88	Para la aerolínea son compensaciones distintas.
+89	Que ambos pasajeros usen millas no significa que atenderlos cueste lo mismo.
+90	Así que cuando escuches que Delta recibió 8.200 millones de dólares de American Express, no imagines una pila de dinero sin condiciones.
+91	Imagina un acuerdo que cubre una mezcla de recompensas, beneficios y derechos, algunos de los cuales Delta tiene que entregar más adelante.
+92	Hay otra razón por la que la contabilidad de la aerolínea y tu experiencia no se parecen.
+93	El valor que obtienes de una milla depende de lo que realmente puedes reservar con ella.
+94	Aquí va un ejemplo inventado.
+95	Digamos que un vuelo cuesta 300 dólares en efectivo.
+96	El mismo vuelo también está disponible por 20.000 millas más 20 dólares de impuestos y cargos.
+97	Usar las millas te ahorra 280 dólares frente a pagar en efectivo.
+98	Divide eso entre 20.000 y obtienes 1,4 centavos por milla.
+99	Ahora cambia una sola cosa.
+100	La aerolínea pide 40.000 millas por el mismo vuelo, y el precio en efectivo y los cargos no cambian.
+101	Sigues ahorrando 280 dólares.
+102	Pero gastas el doble de millas para ahorrarlos.
+103	Tu rendimiento baja a 0,7 centavos por milla.
+104	Mismo vuelo.
+105	Mismo precio en efectivo.
+106	La mitad del valor por milla.
+107	Esas cifras son hipotéticas.
+108	No son precios de premios de Delta, y no nos dicen cuánto le paga American Express a Delta por una milla.
+109	Ese es el punto.
+110	Está el valor que obtienes al canjear una milla, y está lo que las empresas negocian entre ellas.
+111	Tu pantalla de reserva puede mostrarte una de esas cosas, no la otra.
+112	E incluso esos 1,4 centavos solo significan algo si 300 dólares es una comparación justa para ti.
+113	Si habrías reservado un vuelo más barato en otra aerolínea, o no habrías hecho el viaje, la cifra puede hacer que la recompensa parezca mejor de lo que realmente es.
+114	Ese es el lado del consumidor: puedes ganar millas con algo tan común como el supermercado, pero su valor no queda claro hasta que intentas usarlas.
+115	Volvamos a la cifra principal de Delta.
+116	8.200 millones de dólares es la compensación que Delta reportó de American Express en 2025.
+117	Delta dijo que la cifra subió alrededor de un 11 % y lo atribuyó al aumento del gasto con las tarjetas de marca compartida.
+118	Son pistas útiles sobre el tamaño y la dirección de la alianza.
+119	Esto es lo que la cifra no nos dice.
+120	No nos dice cuánta ganancia obtuvo Delta con el acuerdo.
+121	No nos da el precio de una sola milla.
+122	Y no nos dice cuánto ahorró un cliente en un viaje.
+123	Mide la escala de la relación, no lo que cada participante se quedó.
+124	Por eso sería engañoso comparar el pago total con la ganancia de Delta y declarar que la tarjeta de crédito genera más dinero que volar.
+125	Estarías comparando lo que Delta recibió de un socio con lo que la empresa conservó después de gastos.
+126	Es como comparar el total del recibo de una tienda con lo que el dueño se llevó a casa.
+127	Ninguna cifra es inútil.
+128	Simplemente responden preguntas distintas.
+129	La conclusión más interesante es que volar y la alianza de tarjetas se hacen más valiosos mutuamente.
+130	Los aviones y las rutas le dan a la gente una razón para querer millas Delta.
+131	La tarjeta le da a la gente una razón para pensar en Delta en días en que ni siquiera sale de la ciudad.
+132	Así que volvamos a esos huevos y ese café.
+133	El supermercado hizo una venta.
+134	American Express consiguió la transacción en su tarjeta.
+135	Tú ganaste una recompensa.
+136	Y Delta tenía una relación comercial detrás de esa recompensa, aunque nadie en esa caja estaba comprando un vuelo.
+137	Por eso a las aerolíneas les importan tanto las tarjetas de crédito.
+138	Un boleto de avión le da a una aerolínea un cliente para un viaje.
+139	Una tarjeta de recompensas le da una razón para seguir en la mente de ese cliente entre viajes.
+140	Y para Delta, quien paga por ser parte de esa relación no es solo la persona sentada en el asiento 24A.
+141	Es American Express.
+142	Esta es mi pregunta: ¿alguna vez las millas te hicieron reservar un vuelo que de otro modo no habrías elegido?
+143	Cuéntame qué inclinó la decisión: las millas, un beneficio de la tarjeta o simplemente un mejor precio en otro lado.
+144	Esto es The Business Receipt.
+145	A continuación: por qué a McDonald’s le importa tanto el terreno debajo de sus restaurantes.
