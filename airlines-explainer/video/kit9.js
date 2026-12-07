@@ -15,8 +15,11 @@
       <feTurbulence id="turb" type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="1"/>
       <feColorMatrix type="saturate" values="0"/></filter><rect width="1080" height="1920" filter="url(#gf)"/></svg><div id="vig"></div>`);
     const world = document.getElementById("world"), lamp = document.getElementById("lamp"), turb = document.getElementById("turb");
-    const ticks = [], anims = [], hits = [], SFX = (window.SFX = []);
-    let keys = [[0, 540, 960, 1]], sweeps = [];
+    const ticks = [], anims = [], hits = [], punches = [], flashes = [], SFX = (window.SFX = []);
+    let keys = [[0, 540, 960, 1, 0]], sweeps = [], blurMax = 14;
+    // Optional (opt-in) drama: a full-frame flash layer above the world, under grain/vignette.
+    const flashEl = document.createElement("div"); flashEl.style.cssText = "position:absolute;inset:0;pointer-events:none;opacity:0";
+    frame.insertBefore(flashEl, lamp);
 
     function el(html, x, y, o = {}) {
       const d = document.createElement("div"); d.className = "abs";
@@ -53,12 +56,16 @@
 
     window.seek = function (t) {
       for (const f of ticks) f(t);
-      const [x, y, z] = camAt(t), [x2, y2, z2] = camAt(t - 1 / 30);
+      let [x, y, z, r] = camAt(t); const [x2, y2, z2] = camAt(t - 1 / 30);
       const v = Math.hypot(x - x2, y - y2) * z + Math.abs(z - z2) * 900;
+      for (const [h, amt, dur] of punches) { const d = t - h; if (d > 0 && d < dur * 4) z *= 1 + amt * (d < .05 ? d / .05 : Math.exp(-(d - .05) / dur)); }
       let sx = 0, sy = 0;
       for (const [h, amp] of hits) { const d = t - h; if (d > 0 && d < .5) { sx += Math.sin(d * 75) * amp * (1 - d / .5); sy += Math.cos(d * 61) * amp * .6 * (1 - d / .5); } }
-      world.style.transform = `translate(${540 - x * z + sx}px, ${960 - y * z + sy}px) scale(${z})`;
-      world.style.filter = v > 8 ? `blur(${Math.min(14, (v - 8) / 6)}px)` : "none";
+      world.style.transform = (r ? `translate(540px, 960px) rotate(${r}deg) translate(-540px, -960px) ` : "") +
+        `translate(${540 - x * z + sx}px, ${960 - y * z + sy}px) scale(${z})`;
+      world.style.filter = v > 8 ? `blur(${Math.min(blurMax, (v - 8) / 6)}px)` : "none";
+      let fo = 0, fc = "#fff"; for (const [h, c, amt, dur] of flashes) { const d = t - h; if (d >= 0 && d < dur * 5) { const o = amt * Math.exp(-d / dur); if (o > fo) { fo = o; fc = c; } } }
+      flashEl.style.opacity = fo; flashEl.style.background = fc;
       for (const a of anims) {
         if (a.node._center) a.node.style.left = (a.node._cx - a.node.offsetWidth / 2) + "px";
         const d = t - a.at, gone = t > a.until ? clamp((t - a.until) / .35) : 0;
@@ -86,7 +93,9 @@
       if (q.has("play")) { const t0 = performance.now() - 1000 * start; const f = () => { seek((performance.now() - t0) / 1000); requestAnimationFrame(f); }; f(); }
       else seek(start);
     });
-    return { el, anno, animate, draw, count, loop, sfx, cam: (k) => (keys = k), hit: (t, amp = 18) => hits.push([t, amp]),
+    return { el, anno, animate, draw, count, loop, sfx, cam: (k) => (keys = k.map((q) => (q.length < 5 ? [...q, 0] : q))), hit: (t, amp = 18) => hits.push([t, amp]),
+      punch: (t, amt = .08, dur = .12) => punches.push([t, amt, dur]), flash: (t, c = "#fff", amt = .6, dur = .09) => flashes.push([t, c, amt, dur]),
+      blurMax: (b) => (blurMax = b),
       beats: (l) => (sweeps = l), tick: (f) => ticks.push(f), world, clamp, io, out, back };
   };
 })();
