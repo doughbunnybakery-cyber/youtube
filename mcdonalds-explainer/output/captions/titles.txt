@@ -1,0 +1,4 @@
+en	McDonald’s Charges Rent?
+es	¿McDonald’s cobra alquiler?
+pt	O McDonald’s cobra aluguel?
+hi	क्या McDonald’s किराया लेता है?
