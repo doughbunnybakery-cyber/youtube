@@ -42,7 +42,7 @@
         return d;
       }
       // Camera shots: each key is "be here by t". The camera holds (with a slow push-in) until it has to move.
-      const cam = (keys, move = .8) => keys.forEach(([t, x, y, z], i) => {
+      const cam = (keys, move = window.DRAMA_MOVE || .8) => keys.forEach(([t, x, y, z], i) => {
         if (i > 0) { const [pt, px, py, pz] = keys[i - 1]; if (t - move > pt + .05) CAM.push([t - move, px + ox, py + oy, pz * 1.02]); }
         CAM.push([t, x + ox, y + oy, z]); });
       return { n, S, start: S.start, end: S.start + S.dur, root, T, Te, A, E, arrow, loop, cam, ox, oy };

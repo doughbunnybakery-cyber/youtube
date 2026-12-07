@@ -15,8 +15,14 @@
       <feTurbulence id="turb" type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="1"/>
       <feColorMatrix type="saturate" values="0"/></filter><rect width="1920" height="1080" filter="url(#gf)"/></svg><div id="vig"></div>`);
     const world = document.getElementById("world"), mat = document.getElementById("mat"), lamp = document.getElementById("lamp"), turb = document.getElementById("turb");
-    const ticks = [], anims = [], hits = [], SFX = (window.SFX = []);
-    let keys = [[0, 960, 540, 1]], sweeps = [];
+    const ticks = [], anims = [], hits = [], punches = [], flashes = [], SFX = (window.SFX = []);
+    let keys = [[0, 960, 540, 1]], sweeps = [], blurMax = 12;
+    // opt-in drama (video/drama.js): zoom punches, flashes, speed lines, quicker camera moves
+    const flashEl = document.createElement("div"); flashEl.style.cssText = "position:absolute;inset:0;pointer-events:none;opacity:0";
+    frame.insertBefore(flashEl, lamp);
+    const punch = (t, amt = .08, dur = .12) => punches.push([t, amt, dur]), flash = (t, c = "#fff", amt = .6, dur = .09) => flashes.push([t, c, amt, dur]);
+    const D = opt.drama ? Drama({ frame, W: 1920, H: 1080, hits, anims, SFX, punch, flash, keys: () => keys }, opt.drama) : null;
+    if (D) { window.DRAMA_MOVE = .5 + .3 * (1 - opt.drama); blurMax = 12 + 6 * opt.drama; }
 
     function el(html, x, y, o = {}) {
       const d = document.createElement("div"); d.className = "abs";
@@ -52,9 +58,11 @@
     }
 
     window.seek = function (t) {
+      if (D) D.seek(t);
       for (const f of ticks) f(t);
-      const [x, y, z] = camAt(t), [x2, y2, z2] = camAt(t - 1 / 30);
+      let [x, y, z] = camAt(t); const [x2, y2, z2] = camAt(t - 1 / 30);
       const v = Math.hypot(x - x2, y - y2) * z + Math.abs(z - z2) * 900;
+      for (const [h, amt, dur] of punches) { const d = t - h; if (d > 0 && d < dur * 4) z *= 1 + amt * (d < .05 ? d / .05 : Math.exp(-(d - .05) / dur)); }
       let sx = 0, sy = 0;
       for (const [h, amp] of hits) { const d = t - h; if (d > 0 && d < .5) { sx += Math.sin(d * 75) * amp * (1 - d / .5); sy += Math.cos(d * 61) * amp * .6 * (1 - d / .5); } }
       const tx = 960 - x * z + sx, ty = 540 - y * z + sy;
@@ -63,7 +71,9 @@
       mat.style.backgroundSize = `${g1}px ${g1}px, ${g1}px ${g1}px, ${g2}px ${g2}px, ${g2}px ${g2}px, 100% 100%`;
       mat.style.backgroundPosition = `${tx}px ${ty}px, ${tx}px ${ty}px, ${tx}px ${ty}px, ${tx}px ${ty}px, 0 0`;
       mat.style.filter = world.style.filter;
-      world.style.filter = v > 10 ? `blur(${Math.min(12, (v - 10) / 7)}px)` : "none";
+      world.style.filter = v > 10 ? `blur(${Math.min(blurMax, (v - 10) / 7)}px)` : "none";
+      let fo = 0, fc = "#fff"; for (const [h, c, amt, dur] of flashes) { const d = t - h; if (d >= 0 && d < dur * 5) { const o = amt * Math.exp(-d / dur); if (o > fo) { fo = o; fc = c; } } }
+      flashEl.style.opacity = fo; flashEl.style.background = fc;
       for (const a of anims) {
         if (a.node._center) a.node.style.left = (a.node._cx - a.node.offsetWidth / 2) + "px";
         const d = t - a.at, gone = t > a.until ? clamp((t - a.until) / .35) : 0;
@@ -91,7 +101,7 @@
       if (q.has("play")) { const t0 = performance.now() - 1000 * start; const f = () => { seek((performance.now() - t0) / 1000); requestAnimationFrame(f); }; f(); }
       else seek(start);
     });
-    return { el, anno, animate, draw, count, loop, sfx, cam: (k) => (keys = k), hit: (t, amp = 18) => hits.push([t, amp]),
+    return { el, anno, animate, draw, count, loop, sfx, punch, flash, cam: (k) => (keys = k), hit: (t, amp = 18) => hits.push([t, amp]),
       beats: (l) => (sweeps = l), tick: (f) => ticks.push(f), world, clamp, io, out, back };
   };
 })();

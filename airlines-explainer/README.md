@@ -101,3 +101,17 @@ ivory paper, Fraunces / Caveat / JetBrains Mono, the original simple SFX). No ca
   (`Clip(A, B)` sets the window; `T("phrase")` places cues on the real word timings).
 - Render: `node tools/render_short.js shortNN.html <name>` (`AUDIO_ONLY=1` remixes sound only).
   Check frames first: `node tools/snap9.js shortNN.html out.png <t> [t ...]`.
+
+## House style for future videos (reference)
+
+Agreed after Short 1 (`output/shorts/01c_who_paid_delta_for_your_miles_real_sfx.mp4` is the model):
+- **Shorts:** the dramatic style at full strength, meaning whip pans, zoom punches, flashes, bigger shakes, speed lines on the
+  biggest reveals and a whip-in opening, with **no camera rotation**, and **real recorded sound effects**, not synthesized ones.
+- **Long form:** the same style toned down a little (about 60% strength), also with real sound effects.
+- How: `video/drama.js` is an opt-in layer for both kits. Add `<script src="drama.js"></script>` before the kit and pass
+  `Kit({ A, drama: 1 })` for a Short or `drama: .6` for the long form. It reads the moments a page already marks (`hit()`,
+  slam entrances, buzz/coin/ding cues) and never changes text, figures or timing. Without `drama`, the kits behave exactly as before.
+- Real sound effects: 40 CC0 recordings in `audio/sfx_real/` (credits in `CREDITS.txt`; found via Openverse), placed on a page's cue list
+  with the real-sfx skill. Short 1's cue sheet and sound map are in `audio/sfx_real/short01b_*.json`. Level tweaks that
+  worked: whooshes −4 dB, buzzers −8 dB under the voice, booms −5 dB with a 70 Hz high-pass, stamps and thuds −4 to −6 dB with a 140 Hz high-pass,
+  risers placed to peak on their boom.

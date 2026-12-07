@@ -54,7 +54,11 @@
       return keys[keys.length - 1].slice(1);
     }
 
+    const punch = (t, amt = .08, dur = .12) => punches.push([t, amt, dur]), flash = (t, c = "#fff", amt = .6, dur = .09) => flashes.push([t, c, amt, dur]);
+    const D = opt.drama ? Drama({ frame, W: 1080, H: 1920, hits, anims, SFX, punch, flash, keys: () => keys }, opt.drama) : null;
+    if (D) { window.DRAMA_MOVE = .5 + .3 * (1 - opt.drama); blurMax = 14 + 8 * opt.drama; }
     window.seek = function (t) {
+      if (D) D.seek(t);
       for (const f of ticks) f(t);
       let [x, y, z, r] = camAt(t); const [x2, y2, z2] = camAt(t - 1 / 30);
       const v = Math.hypot(x - x2, y - y2) * z + Math.abs(z - z2) * 900;
@@ -94,7 +98,7 @@
       else seek(start);
     });
     return { el, anno, animate, draw, count, loop, sfx, cam: (k) => (keys = k.map((q) => (q.length < 5 ? [...q, 0] : q))), hit: (t, amp = 18) => hits.push([t, amp]),
-      punch: (t, amt = .08, dur = .12) => punches.push([t, amt, dur]), flash: (t, c = "#fff", amt = .6, dur = .09) => flashes.push([t, c, amt, dur]),
+      punch, flash,
       blurMax: (b) => (blurMax = b),
       beats: (l) => (sweeps = l), tick: (f) => ticks.push(f), world, clamp, io, out, back };
   };
