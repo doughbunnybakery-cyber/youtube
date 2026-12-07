@@ -10,7 +10,7 @@ It uses the long-form house style, which is the drama layer at 60% (`drama: .6`)
 | `output/mcdonalds_draft_review.mp4` | **The draft to watch.** 1920×1080, 30 fps, 10:18, with VO, music bed and real SFX at about −14 LUFS. This is a smaller review encode. The full-quality master `output/mcdonalds_draft.mp4` is too big for GitHub, so it isn't in the repo; rebuild it with the steps below. |
 | `output/stems/vo.flac`, `music.flac`, `sfx.flac` | **Editable stems** (48 kHz FLAC, lossless, each starting at 0:00 on the video timeline): the voice, the music bed as ducked in the mix, and the real-SFX layer as heard in the mix. All three summed (then normalised to −14 LUFS) give the draft. Mute or rebalance any of them in an editor. |
 | `output/thumbnail.png` | 1280×720 thumbnail: **McDONALD’S EMPIRE**, a plain unbranded restaurant with a "BILL #2 · TO: THE OPERATOR · RENT" receipt slapped on it, and the hook "they charge rent?" (source: `video/thumbnail.html`). |
-| `output/captions.srt` | captions built from the VO word timings |
+| `output/captions/en.srt`, `es.srt`, `pt.srt` | captions in English (from the VO word timings), Spanish and Brazilian Portuguese (translated per sentence from `captions/<lang>.txt`, spread over the same 292 cue timings by `tools/build_captions.py`; brand names stay in English). Upload: YouTube Studio → Subtitles → Add language → Upload file → With timing. |
 | `output/chapters.txt` | YouTube chapters (paste into the description) |
 | `output/transcript.txt` | the narration exactly as spoken |
 | `audio/sfx_cue_sheet.json` | the real-SFX cue sheet (time, sound id, gain, high-pass) for re-editing with the real-sfx skill; `sfx_resolved_cues.json` / `sfx_cue_report.md` list the exact files placed |

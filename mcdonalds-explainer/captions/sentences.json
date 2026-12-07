@@ -1,0 +1,2558 @@
+[
+ {
+  "id": 0,
+  "start": "00:00:00,800",
+  "end": "00:00:04,800",
+  "cues": [
+   [
+    "00:00:00,800",
+    "00:00:02,400",
+    "You pull up to a McDonald’s,"
+   ],
+   [
+    "00:00:02,400",
+    "00:00:04,800",
+    "order a burger, and get a receipt."
+   ]
+  ],
+  "text": "You pull up to a McDonald’s, order a burger, and get a receipt."
+ },
+ {
+  "id": 1,
+  "start": "00:00:04,800",
+  "end": "00:00:07,640",
+  "cues": [
+   [
+    "00:00:04,800",
+    "00:00:07,640",
+    "But there’s another bill attached to that restaurant."
+   ]
+  ],
+  "text": "But there’s another bill attached to that restaurant."
+ },
+ {
+  "id": 2,
+  "start": "00:00:07,640",
+  "end": "00:00:09,480",
+  "cues": [
+   [
+    "00:00:07,640",
+    "00:00:09,480",
+    "You don’t see it at the drive-thru."
+   ]
+  ],
+  "text": "You don’t see it at the drive-thru."
+ },
+ {
+  "id": 3,
+  "start": "00:00:09,480",
+  "end": "00:00:11,840",
+  "cues": [
+   [
+    "00:00:09,480",
+    "00:00:11,840",
+    "The person who runs the McDonald’s does."
+   ]
+  ],
+  "text": "The person who runs the McDonald’s does."
+ },
+ {
+  "id": 4,
+  "start": "00:00:11,840",
+  "end": "00:00:13,160",
+  "cues": [
+   [
+    "00:00:11,840",
+    "00:00:13,160",
+    "It’s for rent."
+   ]
+  ],
+  "text": "It’s for rent."
+ },
+ {
+  "id": 5,
+  "start": "00:00:13,160",
+  "end": "00:00:18,880",
+  "cues": [
+   [
+    "00:00:13,160",
+    "00:00:15,520",
+    "And in a conventional McDonald’s franchise,"
+   ],
+   [
+    "00:00:15,520",
+    "00:00:17,960",
+    "the company collecting that rent is McDonald’s"
+   ],
+   [
+    "00:00:17,960",
+    "00:00:18,880",
+    "itself."
+   ]
+  ],
+  "text": "And in a conventional McDonald’s franchise, the company collecting that rent is McDonald’s itself."
+ },
+ {
+  "id": 6,
+  "start": "00:00:18,880",
+  "end": "00:00:26,400",
+  "cues": [
+   [
+    "00:00:18,880",
+    "00:00:21,200",
+    "The same company that gives the operator permission"
+   ],
+   [
+    "00:00:21,200",
+    "00:00:23,520",
+    "to put the Golden Arches on the building can"
+   ],
+   [
+    "00:00:23,520",
+    "00:00:26,400",
+    "also be the company that lets them use the building."
+   ]
+  ],
+  "text": "The same company that gives the operator permission to put the Golden Arches on the building can also be the company that lets them use the building."
+ },
+ {
+  "id": 7,
+  "start": "00:00:26,400",
+  "end": "00:00:32,960",
+  "cues": [
+   [
+    "00:00:26,400",
+    "00:00:30,000",
+    "In 2025, McDonald’s reported more than ten billion"
+   ],
+   [
+    "00:00:30,000",
+    "00:00:32,960",
+    "dollars in rent revenue from franchised restaurants."
+   ]
+  ],
+  "text": "In 2025, McDonald’s reported more than ten billion dollars in rent revenue from franchised restaurants."
+ },
+ {
+  "id": 8,
+  "start": "00:00:32,960",
+  "end": "00:00:36,080",
+  "cues": [
+   [
+    "00:00:32,960",
+    "00:00:34,960",
+    "That was more than it reported in franchise"
+   ],
+   [
+    "00:00:34,960",
+    "00:00:36,080",
+    "royalties."
+   ]
+  ],
+  "text": "That was more than it reported in franchise royalties."
+ },
+ {
+  "id": 9,
+  "start": "00:00:36,080",
+  "end": "00:00:43,930",
+  "cues": [
+   [
+    "00:00:36,080",
+    "00:00:38,880",
+    "So here’s the question: If McDonald’s can already"
+   ],
+   [
+    "00:00:38,880",
+    "00:00:41,440",
+    "get paid for letting someone use its name,"
+   ],
+   [
+    "00:00:41,440",
+    "00:00:43,240",
+    "why does it want to control the address,"
+   ],
+   [
+    "00:00:43,240",
+    "00:00:43,930",
+    "too?"
+   ]
+  ],
+  "text": "So here’s the question: If McDonald’s can already get paid for letting someone use its name, why does it want to control the address, too?"
+ },
+ {
+  "id": 10,
+  "start": "00:00:44,941",
+  "end": "00:00:50,861",
+  "cues": [
+   [
+    "00:00:44,941",
+    "00:00:47,581",
+    "Last time, we followed a grocery purchase into"
+   ],
+   [
+    "00:00:47,581",
+    "00:00:49,901",
+    "a deal between an airline and a credit card"
+   ],
+   [
+    "00:00:49,901",
+    "00:00:50,861",
+    "company."
+   ]
+  ],
+  "text": "Last time, we followed a grocery purchase into a deal between an airline and a credit card company."
+ },
+ {
+  "id": 11,
+  "start": "00:00:50,861",
+  "end": "00:00:54,471",
+  "cues": [
+   [
+    "00:00:50,861",
+    "00:00:53,381",
+    "This time, we’re following a burger order into"
+   ],
+   [
+    "00:00:53,381",
+    "00:00:54,471",
+    "a lease."
+   ]
+  ],
+  "text": "This time, we’re following a burger order into a lease."
+ },
+ {
+  "id": 12,
+  "start": "00:00:54,541",
+  "end": "00:00:58,221",
+  "cues": [
+   [
+    "00:00:54,541",
+    "00:00:57,021",
+    "From the drive-thru, one McDonald’s looks a"
+   ],
+   [
+    "00:00:57,021",
+    "00:00:58,221",
+    "lot like another."
+   ]
+  ],
+  "text": "From the drive-thru, one McDonald’s looks a lot like another."
+ },
+ {
+  "id": 13,
+  "start": "00:00:58,221",
+  "end": "00:00:59,741",
+  "cues": [
+   [
+    "00:00:58,221",
+    "00:00:59,741",
+    "You see the same arches."
+   ]
+  ],
+  "text": "You see the same arches."
+ },
+ {
+  "id": 14,
+  "start": "00:00:59,741",
+  "end": "00:01:01,271",
+  "cues": [
+   [
+    "00:00:59,741",
+    "00:01:01,271",
+    "You know what a Big Mac is."
+   ]
+  ],
+  "text": "You know what a Big Mac is."
+ },
+ {
+  "id": 15,
+  "start": "00:01:01,421",
+  "end": "00:01:05,181",
+  "cues": [
+   [
+    "00:01:01,421",
+    "00:01:03,861",
+    "You don’t usually stop to ask who runs that"
+   ],
+   [
+    "00:01:03,861",
+    "00:01:05,181",
+    "particular restaurant."
+   ]
+  ],
+  "text": "You don’t usually stop to ask who runs that particular restaurant."
+ },
+ {
+  "id": 16,
+  "start": "00:01:05,181",
+  "end": "00:01:08,551",
+  "cues": [
+   [
+    "00:01:05,181",
+    "00:01:07,021",
+    "But that’s the first thing you need to know"
+   ],
+   [
+    "00:01:07,021",
+    "00:01:08,551",
+    "to make sense of the rent."
+   ]
+  ],
+  "text": "But that’s the first thing you need to know to make sense of the rent."
+ },
+ {
+  "id": 17,
+  "start": "00:01:08,781",
+  "end": "00:01:11,991",
+  "cues": [
+   [
+    "00:01:08,781",
+    "00:01:11,181",
+    "McDonald’s Corporation runs some restaurants"
+   ],
+   [
+    "00:01:11,181",
+    "00:01:11,991",
+    "itself."
+   ]
+  ],
+  "text": "McDonald’s Corporation runs some restaurants itself."
+ },
+ {
+  "id": 18,
+  "start": "00:01:12,141",
+  "end": "00:01:14,541",
+  "cues": [
+   [
+    "00:01:12,141",
+    "00:01:14,541",
+    "Most are run by franchisees."
+   ]
+  ],
+  "text": "Most are run by franchisees."
+ },
+ {
+  "id": 19,
+  "start": "00:01:14,541",
+  "end": "00:01:22,861",
+  "cues": [
+   [
+    "00:01:14,541",
+    "00:01:17,221",
+    "A franchisee is an independent operator who"
+   ],
+   [
+    "00:01:17,221",
+    "00:01:19,101",
+    "gets the right to run a restaurant under the"
+   ],
+   [
+    "00:01:19,101",
+    "00:01:21,981",
+    "McDonald’s name, subject to the terms of a franchise"
+   ],
+   [
+    "00:01:21,981",
+    "00:01:22,861",
+    "agreement."
+   ]
+  ],
+  "text": "A franchisee is an independent operator who gets the right to run a restaurant under the McDonald’s name, subject to the terms of a franchise agreement."
+ },
+ {
+  "id": 20,
+  "start": "00:01:22,861",
+  "end": "00:01:25,271",
+  "cues": [
+   [
+    "00:01:22,861",
+    "00:01:25,271",
+    "The name above the door tells you the brand."
+   ]
+  ],
+  "text": "The name above the door tells you the brand."
+ },
+ {
+  "id": 21,
+  "start": "00:01:25,341",
+  "end": "00:01:28,941",
+  "cues": [
+   [
+    "00:01:25,341",
+    "00:01:27,461",
+    "It doesn’t necessarily tell you who’s running"
+   ],
+   [
+    "00:01:27,461",
+    "00:01:28,941",
+    "the business inside."
+   ]
+  ],
+  "text": "It doesn’t necessarily tell you who’s running the business inside."
+ },
+ {
+  "id": 22,
+  "start": "00:01:28,941",
+  "end": "00:01:37,511",
+  "cues": [
+   [
+    "00:01:28,941",
+    "00:01:31,221",
+    "And for a conventional McDonald’s franchise,"
+   ],
+   [
+    "00:01:31,221",
+    "00:01:34,261",
+    "there are two separate things the operator needs:"
+   ],
+   [
+    "00:01:34,261",
+    "00:01:35,821",
+    "permission to run a McDonald’s,"
+   ],
+   [
+    "00:01:35,821",
+    "00:01:37,511",
+    "and a place to run it."
+   ]
+  ],
+  "text": "And for a conventional McDonald’s franchise, there are two separate things the operator needs: permission to run a McDonald’s, and a place to run it."
+ },
+ {
+  "id": 23,
+  "start": "00:01:37,741",
+  "end": "00:01:40,551",
+  "cues": [
+   [
+    "00:01:37,741",
+    "00:01:39,661",
+    "Let’s start with what happens when you pay for"
+   ],
+   [
+    "00:01:39,661",
+    "00:01:40,551",
+    "lunch."
+   ]
+  ],
+  "text": "Let’s start with what happens when you pay for lunch."
+ },
+ {
+  "id": 24,
+  "start": "00:01:41,568",
+  "end": "00:01:45,368",
+  "cues": [
+   [
+    "00:01:41,568",
+    "00:01:44,288",
+    "Imagine you buy lunch from a conventional McDonald’s"
+   ],
+   [
+    "00:01:44,288",
+    "00:01:45,368",
+    "franchise."
+   ]
+  ],
+  "text": "Imagine you buy lunch from a conventional McDonald’s franchise."
+ },
+ {
+  "id": 25,
+  "start": "00:01:45,368",
+  "end": "00:01:48,208",
+  "cues": [
+   [
+    "00:01:45,368",
+    "00:01:48,208",
+    "For the operator, that order is a sale."
+   ]
+  ],
+  "text": "For the operator, that order is a sale."
+ },
+ {
+  "id": 26,
+  "start": "00:01:48,208",
+  "end": "00:01:53,008",
+  "cues": [
+   [
+    "00:01:48,208",
+    "00:01:49,728",
+    "Out of the restaurant’s sales,"
+   ],
+   [
+    "00:01:49,728",
+    "00:01:51,848",
+    "the operator has to cover the costs of keeping"
+   ],
+   [
+    "00:01:51,848",
+    "00:01:53,008",
+    "the place running."
+   ]
+  ],
+  "text": "Out of the restaurant’s sales, the operator has to cover the costs of keeping the place running."
+ },
+ {
+  "id": 27,
+  "start": "00:01:53,008",
+  "end": "00:01:56,528",
+  "cues": [
+   [
+    "00:01:53,008",
+    "00:01:54,848",
+    "Think ingredients, wages,"
+   ],
+   [
+    "00:01:54,848",
+    "00:01:56,528",
+    "utilities, and equipment."
+   ]
+  ],
+  "text": "Think ingredients, wages, utilities, and equipment."
+ },
+ {
+  "id": 28,
+  "start": "00:01:56,528",
+  "end": "00:02:00,608",
+  "cues": [
+   [
+    "00:01:56,528",
+    "00:01:58,928",
+    "And then there’s what the operator owes McDonald’s"
+   ],
+   [
+    "00:01:58,928",
+    "00:02:00,608",
+    "under the franchise agreement."
+   ]
+  ],
+  "text": "And then there’s what the operator owes McDonald’s under the franchise agreement."
+ },
+ {
+  "id": 29,
+  "start": "00:02:00,608",
+  "end": "00:02:05,968",
+  "cues": [
+   [
+    "00:02:00,608",
+    "00:02:03,408",
+    "That agreement generally comes with two ongoing"
+   ],
+   [
+    "00:02:03,408",
+    "00:02:05,968",
+    "payments: a royalty and rent."
+   ]
+  ],
+  "text": "That agreement generally comes with two ongoing payments: a royalty and rent."
+ },
+ {
+  "id": 30,
+  "start": "00:02:05,968",
+  "end": "00:02:11,168",
+  "cues": [
+   [
+    "00:02:05,968",
+    "00:02:08,208",
+    "The royalty is what the operator pays under"
+   ],
+   [
+    "00:02:08,208",
+    "00:02:11,168",
+    "the license to run the business as a McDonald’s."
+   ]
+  ],
+  "text": "The royalty is what the operator pays under the license to run the business as a McDonald’s."
+ },
+ {
+  "id": 31,
+  "start": "00:02:11,168",
+  "end": "00:02:14,808",
+  "cues": [
+   [
+    "00:02:11,168",
+    "00:02:13,488",
+    "The rent is what the operator pays to use the"
+   ],
+   [
+    "00:02:13,488",
+    "00:02:14,808",
+    "restaurant property."
+   ]
+  ],
+  "text": "The rent is what the operator pays to use the restaurant property."
+ },
+ {
+  "id": 32,
+  "start": "00:02:14,808",
+  "end": "00:02:19,168",
+  "cues": [
+   [
+    "00:02:14,808",
+    "00:02:16,168",
+    "They’re separate charges,"
+   ],
+   [
+    "00:02:16,168",
+    "00:02:18,128",
+    "even though both can be tied to the restaurant’s"
+   ],
+   [
+    "00:02:18,128",
+    "00:02:19,168",
+    "sales."
+   ]
+  ],
+  "text": "They’re separate charges, even though both can be tied to the restaurant’s sales."
+ },
+ {
+  "id": 33,
+  "start": "00:02:19,168",
+  "end": "00:02:28,728",
+  "cues": [
+   [
+    "00:02:19,168",
+    "00:02:21,168",
+    "That distinction matters when you hear a number"
+   ],
+   [
+    "00:02:21,168",
+    "00:02:24,208",
+    "like “McDonald’s sales.” If you buy lunch at"
+   ],
+   [
+    "00:02:24,208",
+    "00:02:26,128",
+    "a restaurant the corporation runs,"
+   ],
+   [
+    "00:02:26,128",
+    "00:02:28,728",
+    "the sale goes into the corporation’s revenue."
+   ]
+  ],
+  "text": "That distinction matters when you hear a number like “McDonald’s sales.” If you buy lunch at a restaurant the corporation runs, the sale goes into the corporation’s revenue."
+ },
+ {
+  "id": 34,
+  "start": "00:02:28,728",
+  "end": "00:02:32,888",
+  "cues": [
+   [
+    "00:02:28,728",
+    "00:02:30,368",
+    "At a franchised restaurant,"
+   ],
+   [
+    "00:02:30,368",
+    "00:02:32,888",
+    "your order is the franchisee’s sale."
+   ]
+  ],
+  "text": "At a franchised restaurant, your order is the franchisee’s sale."
+ },
+ {
+  "id": 35,
+  "start": "00:02:32,888",
+  "end": "00:02:40,408",
+  "cues": [
+   [
+    "00:02:32,888",
+    "00:02:35,448",
+    "McDonald’s Corporation records the fees it earns"
+   ],
+   [
+    "00:02:35,448",
+    "00:02:37,808",
+    "from that business, not the entire price of"
+   ],
+   [
+    "00:02:37,808",
+    "00:02:40,408",
+    "your lunch as its own restaurant sales."
+   ]
+  ],
+  "text": "McDonald’s Corporation records the fees it earns from that business, not the entire price of your lunch as its own restaurant sales."
+ },
+ {
+  "id": 36,
+  "start": "00:02:40,408",
+  "end": "00:02:46,848",
+  "cues": [
+   [
+    "00:02:40,408",
+    "00:02:42,528",
+    "So there’s no line on your receipt that says"
+   ],
+   [
+    "00:02:42,528",
+    "00:02:45,168",
+    "“rent.” And McDonald’s isn’t collecting a second"
+   ],
+   [
+    "00:02:45,168",
+    "00:02:46,848",
+    "charge from you at the window."
+   ]
+  ],
+  "text": "So there’s no line on your receipt that says “rent.” And McDonald’s isn’t collecting a second charge from you at the window."
+ },
+ {
+  "id": 37,
+  "start": "00:02:46,848",
+  "end": "00:02:52,768",
+  "cues": [
+   [
+    "00:02:46,848",
+    "00:02:49,168",
+    "Your lunch goes into the restaurant’s sales,"
+   ],
+   [
+    "00:02:49,168",
+    "00:02:51,328",
+    "and those sales matter to a separate agreement"
+   ],
+   [
+    "00:02:51,328",
+    "00:02:52,768",
+    "you never see."
+   ]
+  ],
+  "text": "Your lunch goes into the restaurant’s sales, and those sales matter to a separate agreement you never see."
+ },
+ {
+  "id": 38,
+  "start": "00:02:52,768",
+  "end": "00:02:55,808",
+  "cues": [
+   [
+    "00:02:52,768",
+    "00:02:55,808",
+    "Now imagine you’re the one signing that agreement."
+   ]
+  ],
+  "text": "Now imagine you’re the one signing that agreement."
+ },
+ {
+  "id": 39,
+  "start": "00:02:55,808",
+  "end": "00:02:58,298",
+  "cues": [
+   [
+    "00:02:55,808",
+    "00:02:58,298",
+    "What, exactly, is McDonald’s giving you?"
+   ]
+  ],
+  "text": "What, exactly, is McDonald’s giving you?"
+ },
+ {
+  "id": 40,
+  "start": "00:02:59,302",
+  "end": "00:03:02,742",
+  "cues": [
+   [
+    "00:02:59,302",
+    "00:03:01,542",
+    "Say you want to open a restaurant on a busy"
+   ],
+   [
+    "00:03:01,542",
+    "00:03:02,742",
+    "stretch of road."
+   ]
+  ],
+  "text": "Say you want to open a restaurant on a busy stretch of road."
+ },
+ {
+  "id": 41,
+  "start": "00:03:02,742",
+  "end": "00:03:10,902",
+  "cues": [
+   [
+    "00:03:02,742",
+    "00:03:04,622",
+    "You need a place people can get to,"
+   ],
+   [
+    "00:03:04,622",
+    "00:03:07,382",
+    "room for a kitchen, and, if you want a drive-thru,"
+   ],
+   [
+    "00:03:07,382",
+    "00:03:09,742",
+    "enough space for cars to line up without blocking"
+   ],
+   [
+    "00:03:09,742",
+    "00:03:10,902",
+    "the entrance."
+   ]
+  ],
+  "text": "You need a place people can get to, room for a kitchen, and, if you want a drive-thru, enough space for cars to line up without blocking the entrance."
+ },
+ {
+  "id": 42,
+  "start": "00:03:10,902",
+  "end": "00:03:15,182",
+  "cues": [
+   [
+    "00:03:10,902",
+    "00:03:13,302",
+    "Finding the right spot is a different job from"
+   ],
+   [
+    "00:03:13,302",
+    "00:03:15,182",
+    "selling burgers once you’re there."
+   ]
+  ],
+  "text": "Finding the right spot is a different job from selling burgers once you’re there."
+ },
+ {
+  "id": 43,
+  "start": "00:03:15,182",
+  "end": "00:03:21,502",
+  "cues": [
+   [
+    "00:03:15,182",
+    "00:03:16,822",
+    "In a conventional franchise,"
+   ],
+   [
+    "00:03:16,822",
+    "00:03:19,702",
+    "McDonald’s generally owns or secures a long-term"
+   ],
+   [
+    "00:03:19,702",
+    "00:03:21,502",
+    "lease on the restaurant property."
+   ]
+  ],
+  "text": "In a conventional franchise, McDonald’s generally owns or secures a long-term lease on the restaurant property."
+ },
+ {
+  "id": 44,
+  "start": "00:03:21,502",
+  "end": "00:03:27,062",
+  "cues": [
+   [
+    "00:03:21,502",
+    "00:03:23,862",
+    "The franchisee typically pays for things like"
+   ],
+   [
+    "00:03:23,862",
+    "00:03:25,542",
+    "kitchen equipment, signs,"
+   ],
+   [
+    "00:03:25,542",
+    "00:03:27,062",
+    "seating, and décor."
+   ]
+  ],
+  "text": "The franchisee typically pays for things like kitchen equipment, signs, seating, and décor."
+ },
+ {
+  "id": 45,
+  "start": "00:03:27,062",
+  "end": "00:03:28,822",
+  "cues": [
+   [
+    "00:03:27,062",
+    "00:03:28,822",
+    "One side secures the site."
+   ]
+  ],
+  "text": "One side secures the site."
+ },
+ {
+  "id": 46,
+  "start": "00:03:28,822",
+  "end": "00:03:32,462",
+  "cues": [
+   [
+    "00:03:28,822",
+    "00:03:31,062",
+    "The other invests in outfitting the restaurant"
+   ],
+   [
+    "00:03:31,062",
+    "00:03:32,462",
+    "and runs the business."
+   ]
+  ],
+  "text": "The other invests in outfitting the restaurant and runs the business."
+ },
+ {
+  "id": 47,
+  "start": "00:03:32,462",
+  "end": "00:03:40,822",
+  "cues": [
+   [
+    "00:03:32,462",
+    "00:03:34,422",
+    "But here’s the part that gets lost when people"
+   ],
+   [
+    "00:03:34,422",
+    "00:03:37,622",
+    "say McDonald’s owns the land under its restaurants:"
+   ],
+   [
+    "00:03:37,622",
+    "00:03:40,822",
+    "it doesn’t have to own the land to charge rent."
+   ]
+  ],
+  "text": "But here’s the part that gets lost when people say McDonald’s owns the land under its restaurants: it doesn’t have to own the land to charge rent."
+ },
+ {
+  "id": 48,
+  "start": "00:03:40,822",
+  "end": "00:03:42,382",
+  "cues": [
+   [
+    "00:03:40,822",
+    "00:03:42,382",
+    "Picture two locations."
+   ]
+  ],
+  "text": "Picture two locations."
+ },
+ {
+  "id": 49,
+  "start": "00:03:42,382",
+  "end": "00:03:46,502",
+  "cues": [
+   [
+    "00:03:42,382",
+    "00:03:44,902",
+    "At the first, McDonald’s owns the property and"
+   ],
+   [
+    "00:03:44,902",
+    "00:03:46,502",
+    "leases it to the operator."
+   ]
+  ],
+  "text": "At the first, McDonald’s owns the property and leases it to the operator."
+ },
+ {
+  "id": 50,
+  "start": "00:03:46,502",
+  "end": "00:03:49,142",
+  "cues": [
+   [
+    "00:03:46,502",
+    "00:03:49,142",
+    "At the second, someone else owns the land."
+   ]
+  ],
+  "text": "At the second, someone else owns the land."
+ },
+ {
+  "id": 51,
+  "start": "00:03:49,142",
+  "end": "00:03:56,902",
+  "cues": [
+   [
+    "00:03:49,142",
+    "00:03:51,982",
+    "McDonald’s leases the site from that owner and,"
+   ],
+   [
+    "00:03:51,982",
+    "00:03:53,302",
+    "under a separate agreement,"
+   ],
+   [
+    "00:03:53,302",
+    "00:03:56,022",
+    "charges the franchisee rent for using the restaurant"
+   ],
+   [
+    "00:03:56,022",
+    "00:03:56,902",
+    "property."
+   ]
+  ],
+  "text": "McDonald’s leases the site from that owner and, under a separate agreement, charges the franchisee rent for using the restaurant property."
+ },
+ {
+  "id": 52,
+  "start": "00:03:56,902",
+  "end": "00:04:02,422",
+  "cues": [
+   [
+    "00:03:56,902",
+    "00:03:59,622",
+    "McDonald’s can be paying rent on a site and"
+   ],
+   [
+    "00:03:59,622",
+    "00:04:02,422",
+    "earning rent from the operator at the same time."
+   ]
+  ],
+  "text": "McDonald’s can be paying rent on a site and earning rent from the operator at the same time."
+ },
+ {
+  "id": 53,
+  "start": "00:04:02,422",
+  "end": "00:04:05,595",
+  "cues": [
+   [
+    "00:04:02,422",
+    "00:04:04,582",
+    "From the parking lot, the two restaurants might"
+   ],
+   [
+    "00:04:04,582",
+    "00:04:05,595",
+    "look identical."
+   ]
+  ],
+  "text": "From the parking lot, the two restaurants might look identical."
+ },
+ {
+  "id": 54,
+  "start": "00:04:05,595",
+  "end": "00:04:08,422",
+  "cues": [
+   [
+    "00:04:05,595",
+    "00:04:08,422",
+    "But on paper, the property deals are different."
+   ]
+  ],
+  "text": "But on paper, the property deals are different."
+ },
+ {
+  "id": 55,
+  "start": "00:04:08,422",
+  "end": "00:04:12,289",
+  "cues": [
+   [
+    "00:04:08,422",
+    "00:04:11,062",
+    "At one site, McDonald’s has money invested in"
+   ],
+   [
+    "00:04:11,062",
+    "00:04:12,289",
+    "property it owns."
+   ]
+  ],
+  "text": "At one site, McDonald’s has money invested in property it owns."
+ },
+ {
+  "id": 56,
+  "start": "00:04:12,289",
+  "end": "00:04:15,542",
+  "cues": [
+   [
+    "00:04:12,289",
+    "00:04:14,742",
+    "At the other, it has a lease obligation to someone"
+   ],
+   [
+    "00:04:14,742",
+    "00:04:15,542",
+    "else."
+   ]
+  ],
+  "text": "At the other, it has a lease obligation to someone else."
+ },
+ {
+  "id": 57,
+  "start": "00:04:15,542",
+  "end": "00:04:20,529",
+  "cues": [
+   [
+    "00:04:15,542",
+    "00:04:18,022",
+    "In both cases, though, McDonald’s didn’t just"
+   ],
+   [
+    "00:04:18,022",
+    "00:04:20,529",
+    "give an operator permission to use its name."
+   ]
+  ],
+  "text": "In both cases, though, McDonald’s didn’t just give an operator permission to use its name."
+ },
+ {
+  "id": 58,
+  "start": "00:04:20,529",
+  "end": "00:04:23,569",
+  "cues": [
+   [
+    "00:04:20,529",
+    "00:04:23,072",
+    "It secured the location where that name would"
+   ],
+   [
+    "00:04:23,142",
+    "00:04:23,569",
+    "go."
+   ]
+  ],
+  "text": "It secured the location where that name would go."
+ },
+ {
+  "id": 59,
+  "start": "00:04:23,569",
+  "end": "00:04:30,592",
+  "cues": [
+   [
+    "00:04:23,569",
+    "00:04:25,742",
+    "And that brings us to the most interesting clause"
+   ],
+   [
+    "00:04:25,742",
+    "00:04:28,475",
+    "on the bill: the rent can move with sales,"
+   ],
+   [
+    "00:04:28,475",
+    "00:04:30,592",
+    "but it can also have a floor."
+   ]
+  ],
+  "text": "And that brings us to the most interesting clause on the bill: the rent can move with sales, but it can also have a floor."
+ },
+ {
+  "id": 60,
+  "start": "00:04:31,613",
+  "end": "00:04:33,623",
+  "cues": [
+   [
+    "00:04:31,613",
+    "00:04:33,623",
+    "Think about rent on an apartment."
+   ]
+  ],
+  "text": "Think about rent on an apartment."
+ },
+ {
+  "id": 61,
+  "start": "00:04:33,773",
+  "end": "00:04:38,493",
+  "cues": [
+   [
+    "00:04:33,773",
+    "00:04:36,013",
+    "Your landlord generally doesn’t get more money"
+   ],
+   [
+    "00:04:36,013",
+    "00:04:38,493",
+    "just because you had a great month at work."
+   ]
+  ],
+  "text": "Your landlord generally doesn’t get more money just because you had a great month at work."
+ },
+ {
+  "id": 62,
+  "start": "00:04:38,493",
+  "end": "00:04:41,613",
+  "cues": [
+   [
+    "00:04:38,493",
+    "00:04:40,813",
+    "A conventional McDonald’s franchise can work"
+   ],
+   [
+    "00:04:40,813",
+    "00:04:41,613",
+    "differently."
+   ]
+  ],
+  "text": "A conventional McDonald’s franchise can work differently."
+ },
+ {
+  "id": 63,
+  "start": "00:04:41,613",
+  "end": "00:04:49,293",
+  "cues": [
+   [
+    "00:04:41,613",
+    "00:04:44,333",
+    "McDonald’s says these agreements generally provide"
+   ],
+   [
+    "00:04:44,333",
+    "00:04:46,733",
+    "for rent and royalties based on a percentage"
+   ],
+   [
+    "00:04:46,733",
+    "00:04:49,293",
+    "of sales, with minimum rent payments."
+   ]
+  ],
+  "text": "McDonald’s says these agreements generally provide for rent and royalties based on a percentage of sales, with minimum rent payments."
+ },
+ {
+  "id": 64,
+  "start": "00:04:49,293",
+  "end": "00:04:51,453",
+  "cues": [
+   [
+    "00:04:49,293",
+    "00:04:51,453",
+    "Here’s an example with made-up numbers."
+   ]
+  ],
+  "text": "Here’s an example with made-up numbers."
+ },
+ {
+  "id": 65,
+  "start": "00:04:51,453",
+  "end": "00:04:56,333",
+  "cues": [
+   [
+    "00:04:51,453",
+    "00:04:53,893",
+    "This is not a McDonald’s quote or an estimate"
+   ],
+   [
+    "00:04:53,893",
+    "00:04:56,333",
+    "of what a franchisee actually pays."
+   ]
+  ],
+  "text": "This is not a McDonald’s quote or an estimate of what a franchisee actually pays."
+ },
+ {
+  "id": 66,
+  "start": "00:04:56,333",
+  "end": "00:05:03,053",
+  "cues": [
+   [
+    "00:04:56,333",
+    "00:04:58,573",
+    "Say a restaurant agreement calls for rent equal"
+   ],
+   [
+    "00:04:58,573",
+    "00:05:00,693",
+    "to ten percent of monthly sales,"
+   ],
+   [
+    "00:05:00,693",
+    "00:05:03,053",
+    "with a minimum of five thousand dollars."
+   ]
+  ],
+  "text": "Say a restaurant agreement calls for rent equal to ten percent of monthly sales, with a minimum of five thousand dollars."
+ },
+ {
+  "id": 67,
+  "start": "00:05:03,053",
+  "end": "00:05:09,133",
+  "cues": [
+   [
+    "00:05:03,053",
+    "00:05:05,240",
+    "If the restaurant sells eighty thousand dollars’"
+   ],
+   [
+    "00:05:05,240",
+    "00:05:06,653",
+    "worth of food that month,"
+   ],
+   [
+    "00:05:06,653",
+    "00:05:09,133",
+    "ten percent comes to eight thousand dollars."
+   ]
+  ],
+  "text": "If the restaurant sells eighty thousand dollars’ worth of food that month, ten percent comes to eight thousand dollars."
+ },
+ {
+  "id": 68,
+  "start": "00:05:09,133",
+  "end": "00:05:13,093",
+  "cues": [
+   [
+    "00:05:09,133",
+    "00:05:10,333",
+    "That’s above the minimum,"
+   ],
+   [
+    "00:05:10,333",
+    "00:05:13,093",
+    "so in our example the rent is eight thousand."
+   ]
+  ],
+  "text": "That’s above the minimum, so in our example the rent is eight thousand."
+ },
+ {
+  "id": 69,
+  "start": "00:05:13,093",
+  "end": "00:05:16,013",
+  "cues": [
+   [
+    "00:05:13,093",
+    "00:05:16,013",
+    "But suppose sales fall to forty thousand dollars."
+   ]
+  ],
+  "text": "But suppose sales fall to forty thousand dollars."
+ },
+ {
+  "id": 70,
+  "start": "00:05:16,013",
+  "end": "00:05:18,093",
+  "cues": [
+   [
+    "00:05:16,013",
+    "00:05:18,093",
+    "Ten percent comes to four thousand."
+   ]
+  ],
+  "text": "Ten percent comes to four thousand."
+ },
+ {
+  "id": 71,
+  "start": "00:05:18,093",
+  "end": "00:05:23,293",
+  "cues": [
+   [
+    "00:05:18,093",
+    "00:05:20,613",
+    "The lease has a five-thousand-dollar floor,"
+   ],
+   [
+    "00:05:20,613",
+    "00:05:23,293",
+    "so the operator still owes five thousand."
+   ]
+  ],
+  "text": "The lease has a five-thousand-dollar floor, so the operator still owes five thousand."
+ },
+ {
+  "id": 72,
+  "start": "00:05:23,293",
+  "end": "00:05:26,333",
+  "cues": [
+   [
+    "00:05:23,293",
+    "00:05:25,693",
+    "That’s one made-up rent bill in two different"
+   ],
+   [
+    "00:05:25,693",
+    "00:05:26,333",
+    "months."
+   ]
+  ],
+  "text": "That’s one made-up rent bill in two different months."
+ },
+ {
+  "id": 73,
+  "start": "00:05:26,333",
+  "end": "00:05:31,653",
+  "cues": [
+   [
+    "00:05:26,333",
+    "00:05:28,040",
+    "It doesn’t include royalties,"
+   ],
+   [
+    "00:05:28,040",
+    "00:05:30,733",
+    "wages, food, or any of the other costs the operator"
+   ],
+   [
+    "00:05:30,733",
+    "00:05:31,653",
+    "has to cover."
+   ]
+  ],
+  "text": "It doesn’t include royalties, wages, food, or any of the other costs the operator has to cover."
+ },
+ {
+  "id": 74,
+  "start": "00:05:31,653",
+  "end": "00:05:34,333",
+  "cues": [
+   [
+    "00:05:31,653",
+    "00:05:34,333",
+    "But it shows why the rent structure matters."
+   ]
+  ],
+  "text": "But it shows why the rent structure matters."
+ },
+ {
+  "id": 75,
+  "start": "00:05:34,333",
+  "end": "00:05:37,333",
+  "cues": [
+   [
+    "00:05:34,333",
+    "00:05:36,453",
+    "In the stronger month, the landlord can get"
+   ],
+   [
+    "00:05:36,453",
+    "00:05:37,333",
+    "more rent."
+   ]
+  ],
+  "text": "In the stronger month, the landlord can get more rent."
+ },
+ {
+  "id": 76,
+  "start": "00:05:37,333",
+  "end": "00:05:41,893",
+  "cues": [
+   [
+    "00:05:37,333",
+    "00:05:39,853",
+    "In the weaker month, the minimum sets a limit"
+   ],
+   [
+    "00:05:39,853",
+    "00:05:41,893",
+    "on how far that bill falls."
+   ]
+  ],
+  "text": "In the weaker month, the minimum sets a limit on how far that bill falls."
+ },
+ {
+  "id": 77,
+  "start": "00:05:41,893",
+  "end": "00:05:50,653",
+  "cues": [
+   [
+    "00:05:41,893",
+    "00:05:44,533",
+    "And because the calculation is based on sales,"
+   ],
+   [
+    "00:05:44,533",
+    "00:05:46,653",
+    "not what’s left over after expenses,"
+   ],
+   [
+    "00:05:46,653",
+    "00:05:48,973",
+    "a restaurant can owe rent even in a month when"
+   ],
+   [
+    "00:05:48,973",
+    "00:05:50,653",
+    "it doesn’t make a profit."
+   ]
+  ],
+  "text": "And because the calculation is based on sales, not what’s left over after expenses, a restaurant can owe rent even in a month when it doesn’t make a profit."
+ },
+ {
+  "id": 78,
+  "start": "00:05:50,653",
+  "end": "00:05:53,453",
+  "cues": [
+   [
+    "00:05:50,653",
+    "00:05:53,453",
+    "That doesn’t make the deal risk-free for McDonald’s."
+   ]
+  ],
+  "text": "That doesn’t make the deal risk-free for McDonald’s."
+ },
+ {
+  "id": 79,
+  "start": "00:05:53,453",
+  "end": "00:05:58,613",
+  "cues": [
+   [
+    "00:05:53,453",
+    "00:05:56,173",
+    "A minimum is an amount the operator owes,"
+   ],
+   [
+    "00:05:56,173",
+    "00:05:58,613",
+    "not a guarantee that the operator can pay it."
+   ]
+  ],
+  "text": "A minimum is an amount the operator owes, not a guarantee that the operator can pay it."
+ },
+ {
+  "id": 80,
+  "start": "00:05:58,613",
+  "end": "00:06:06,173",
+  "cues": [
+   [
+    "00:05:58,613",
+    "00:06:00,493",
+    "And if McDonald’s is leasing the property from"
+   ],
+   [
+    "00:06:00,493",
+    "00:06:03,293",
+    "somebody else, its own lease doesn’t disappear"
+   ],
+   [
+    "00:06:03,293",
+    "00:06:05,133",
+    "just because fewer customers came through the"
+   ],
+   [
+    "00:06:05,133",
+    "00:06:06,173",
+    "drive-thru."
+   ]
+  ],
+  "text": "And if McDonald’s is leasing the property from somebody else, its own lease doesn’t disappear just because fewer customers came through the drive-thru."
+ },
+ {
+  "id": 81,
+  "start": "00:06:06,173",
+  "end": "00:06:09,733",
+  "cues": [
+   [
+    "00:06:06,173",
+    "00:06:08,413",
+    "The two sides want the same thing:"
+   ],
+   [
+    "00:06:08,413",
+    "00:06:09,733",
+    "a busy restaurant."
+   ]
+  ],
+  "text": "The two sides want the same thing: a busy restaurant."
+ },
+ {
+  "id": 82,
+  "start": "00:06:09,733",
+  "end": "00:06:12,823",
+  "cues": [
+   [
+    "00:06:09,733",
+    "00:06:11,773",
+    "They just have different bills to pay when it"
+   ],
+   [
+    "00:06:11,773",
+    "00:06:12,823",
+    "isn’t busy."
+   ]
+  ],
+  "text": "They just have different bills to pay when it isn’t busy."
+ },
+ {
+  "id": 83,
+  "start": "00:06:13,824",
+  "end": "00:06:17,034",
+  "cues": [
+   [
+    "00:06:13,824",
+    "00:06:16,144",
+    "Now let’s see what those individual arrangements"
+   ],
+   [
+    "00:06:16,144",
+    "00:06:17,034",
+    "add up to."
+   ]
+  ],
+  "text": "Now let’s see what those individual arrangements add up to."
+ },
+ {
+  "id": 84,
+  "start": "00:06:17,344",
+  "end": "00:06:23,464",
+  "cues": [
+   [
+    "00:06:17,344",
+    "00:06:19,744",
+    "In its 2025 annual report,"
+   ],
+   [
+    "00:06:19,744",
+    "00:06:21,824",
+    "McDonald’s breaks out the revenue it earned"
+   ],
+   [
+    "00:06:21,824",
+    "00:06:23,464",
+    "from franchised restaurants."
+   ]
+  ],
+  "text": "In its 2025 annual report, McDonald’s breaks out the revenue it earned from franchised restaurants."
+ },
+ {
+  "id": 85,
+  "start": "00:06:23,464",
+  "end": "00:06:25,434",
+  "cues": [
+   [
+    "00:06:23,464",
+    "00:06:25,434",
+    "There are three lines worth looking at."
+   ]
+  ],
+  "text": "There are three lines worth looking at."
+ },
+ {
+  "id": 86,
+  "start": "00:06:25,584",
+  "end": "00:06:28,984",
+  "cues": [
+   [
+    "00:06:25,584",
+    "00:06:28,984",
+    "Rent: about ten point four billion dollars."
+   ]
+  ],
+  "text": "Rent: about ten point four billion dollars."
+ },
+ {
+  "id": 87,
+  "start": "00:06:28,984",
+  "end": "00:06:31,784",
+  "cues": [
+   [
+    "00:06:28,984",
+    "00:06:31,784",
+    "Royalties: about six billion dollars."
+   ]
+  ],
+  "text": "Royalties: about six billion dollars."
+ },
+ {
+  "id": 88,
+  "start": "00:06:31,784",
+  "end": "00:06:34,864",
+  "cues": [
+   [
+    "00:06:31,784",
+    "00:06:34,864",
+    "Initial fees: eighty-eight million dollars."
+   ]
+  ],
+  "text": "Initial fees: eighty-eight million dollars."
+ },
+ {
+  "id": 89,
+  "start": "00:06:34,864",
+  "end": "00:06:40,864",
+  "cues": [
+   [
+    "00:06:34,864",
+    "00:06:37,104",
+    "Add those together and you get roughly sixteen"
+   ],
+   [
+    "00:06:37,104",
+    "00:06:39,904",
+    "and a half billion dollars in revenue from franchised"
+   ],
+   [
+    "00:06:39,904",
+    "00:06:40,864",
+    "restaurants."
+   ]
+  ],
+  "text": "Add those together and you get roughly sixteen and a half billion dollars in revenue from franchised restaurants."
+ },
+ {
+  "id": 90,
+  "start": "00:06:40,864",
+  "end": "00:06:44,024",
+  "cues": [
+   [
+    "00:06:40,864",
+    "00:06:44,024",
+    "Rent was about sixty-three percent of that total."
+   ]
+  ],
+  "text": "Rent was about sixty-three percent of that total."
+ },
+ {
+  "id": 91,
+  "start": "00:06:44,024",
+  "end": "00:06:51,424",
+  "cues": [
+   [
+    "00:06:44,024",
+    "00:06:46,394",
+    "In other words, for every dollar McDonald’s"
+   ],
+   [
+    "00:06:46,424",
+    "00:06:48,704",
+    "reported in that franchise revenue category,"
+   ],
+   [
+    "00:06:48,704",
+    "00:06:51,424",
+    "about sixty-three cents came from rent."
+   ]
+  ],
+  "text": "In other words, for every dollar McDonald’s reported in that franchise revenue category, about sixty-three cents came from rent."
+ },
+ {
+  "id": 92,
+  "start": "00:06:51,424",
+  "end": "00:06:54,984",
+  "cues": [
+   [
+    "00:06:51,424",
+    "00:06:53,744",
+    "That’s not sixty-three cents out of every dollar"
+   ],
+   [
+    "00:06:53,744",
+    "00:06:54,984",
+    "you spend on lunch."
+   ]
+  ],
+  "text": "That’s not sixty-three cents out of every dollar you spend on lunch."
+ },
+ {
+  "id": 93,
+  "start": "00:06:54,984",
+  "end": "00:06:58,504",
+  "cues": [
+   [
+    "00:06:54,984",
+    "00:06:57,424",
+    "It’s not sixty-three percent of all McDonald’s"
+   ],
+   [
+    "00:06:57,424",
+    "00:06:58,504",
+    "corporate revenue."
+   ]
+  ],
+  "text": "It’s not sixty-three percent of all McDonald’s corporate revenue."
+ },
+ {
+  "id": 94,
+  "start": "00:06:58,504",
+  "end": "00:07:01,864",
+  "cues": [
+   [
+    "00:06:58,504",
+    "00:07:00,904",
+    "And it’s definitely not ten billion dollars"
+   ],
+   [
+    "00:07:00,904",
+    "00:07:01,864",
+    "of profit."
+   ]
+  ],
+  "text": "And it’s definitely not ten billion dollars of profit."
+ },
+ {
+  "id": 95,
+  "start": "00:07:01,864",
+  "end": "00:07:08,784",
+  "cues": [
+   [
+    "00:07:01,864",
+    "00:07:04,384",
+    "The rent line shows revenue before accounting"
+   ],
+   [
+    "00:07:04,384",
+    "00:07:06,384",
+    "for the costs McDonald’s bears,"
+   ],
+   [
+    "00:07:06,384",
+    "00:07:08,784",
+    "including its own rent at leased sites."
+   ]
+  ],
+  "text": "The rent line shows revenue before accounting for the costs McDonald’s bears, including its own rent at leased sites."
+ },
+ {
+  "id": 96,
+  "start": "00:07:08,784",
+  "end": "00:07:11,104",
+  "cues": [
+   [
+    "00:07:08,784",
+    "00:07:11,104",
+    "Still, look at those three lines again."
+   ]
+  ],
+  "text": "Still, look at those three lines again."
+ },
+ {
+  "id": 97,
+  "start": "00:07:11,104",
+  "end": "00:07:18,944",
+  "cues": [
+   [
+    "00:07:11,104",
+    "00:07:13,424",
+    "If you guessed that the biggest check a franchise"
+   ],
+   [
+    "00:07:13,424",
+    "00:07:15,824",
+    "business gets must be for the right to use the"
+   ],
+   [
+    "00:07:15,824",
+    "00:07:18,224",
+    "name, the annual report gives you a different"
+   ],
+   [
+    "00:07:18,224",
+    "00:07:18,944",
+    "answer."
+   ]
+  ],
+  "text": "If you guessed that the biggest check a franchise business gets must be for the right to use the name, the annual report gives you a different answer."
+ },
+ {
+  "id": 98,
+  "start": "00:07:18,944",
+  "end": "00:07:25,024",
+  "cues": [
+   [
+    "00:07:18,944",
+    "00:07:22,304",
+    "In 2025, the rent line was bigger than the royalty"
+   ],
+   [
+    "00:07:22,304",
+    "00:07:25,024",
+    "line by more than four billion dollars."
+   ]
+  ],
+  "text": "In 2025, the rent line was bigger than the royalty line by more than four billion dollars."
+ },
+ {
+  "id": 99,
+  "start": "00:07:25,024",
+  "end": "00:07:28,344",
+  "cues": [
+   [
+    "00:07:25,024",
+    "00:07:26,704",
+    "But the rent number only tells you what the"
+   ],
+   [
+    "00:07:26,704",
+    "00:07:28,344",
+    "company earned in a year."
+   ]
+  ],
+  "text": "But the rent number only tells you what the company earned in a year."
+ },
+ {
+  "id": 100,
+  "start": "00:07:28,344",
+  "end": "00:07:34,634",
+  "cues": [
+   [
+    "00:07:28,344",
+    "00:07:30,624",
+    "To understand why McDonald’s wants the address"
+   ],
+   [
+    "00:07:30,624",
+    "00:07:33,131",
+    "in the first place, skip ahead to the end of"
+   ],
+   [
+    "00:07:33,131",
+    "00:07:34,634",
+    "the franchise agreement."
+   ]
+  ],
+  "text": "To understand why McDonald’s wants the address in the first place, skip ahead to the end of the franchise agreement."
+ },
+ {
+  "id": 101,
+  "start": "00:07:35,633",
+  "end": "00:07:39,833",
+  "cues": [
+   [
+    "00:07:35,633",
+    "00:07:38,393",
+    "Imagine an operator has run the same McDonald’s"
+   ],
+   [
+    "00:07:38,393",
+    "00:07:39,833",
+    "for twenty years."
+   ]
+  ],
+  "text": "Imagine an operator has run the same McDonald’s for twenty years."
+ },
+ {
+  "id": 102,
+  "start": "00:07:39,833",
+  "end": "00:07:41,593",
+  "cues": [
+   [
+    "00:07:39,833",
+    "00:07:41,593",
+    "The customers know the turnoff."
+   ]
+  ],
+  "text": "The customers know the turnoff."
+ },
+ {
+  "id": 103,
+  "start": "00:07:41,593",
+  "end": "00:07:43,473",
+  "cues": [
+   [
+    "00:07:41,593",
+    "00:07:43,473",
+    "They know which lane to get into."
+   ]
+  ],
+  "text": "They know which lane to get into."
+ },
+ {
+  "id": 104,
+  "start": "00:07:43,473",
+  "end": "00:07:47,313",
+  "cues": [
+   [
+    "00:07:43,473",
+    "00:07:45,483",
+    "Some of them have been going to that particular"
+   ],
+   [
+    "00:07:45,513",
+    "00:07:47,313",
+    "restaurant since they were kids."
+   ]
+  ],
+  "text": "Some of them have been going to that particular restaurant since they were kids."
+ },
+ {
+  "id": 105,
+  "start": "00:07:47,313",
+  "end": "00:07:49,553",
+  "cues": [
+   [
+    "00:07:47,313",
+    "00:07:49,553",
+    "Now the franchise term ends."
+   ]
+  ],
+  "text": "Now the franchise term ends."
+ },
+ {
+  "id": 106,
+  "start": "00:07:49,553",
+  "end": "00:07:51,193",
+  "cues": [
+   [
+    "00:07:49,553",
+    "00:07:51,193",
+    "What happens to the restaurant?"
+   ]
+  ],
+  "text": "What happens to the restaurant?"
+ },
+ {
+  "id": 107,
+  "start": "00:07:51,193",
+  "end": "00:07:59,873",
+  "cues": [
+   [
+    "00:07:51,193",
+    "00:07:53,153",
+    "Under the conventional arrangement McDonald’s"
+   ],
+   [
+    "00:07:53,153",
+    "00:07:55,153",
+    "describes in its annual report,"
+   ],
+   [
+    "00:07:55,153",
+    "00:07:57,233",
+    "the company keeps control of the underlying"
+   ],
+   [
+    "00:07:57,233",
+    "00:07:59,873",
+    "property at the end of the twenty-year term."
+   ]
+  ],
+  "text": "Under the conventional arrangement McDonald’s describes in its annual report, the company keeps control of the underlying property at the end of the twenty-year term."
+ },
+ {
+  "id": 108,
+  "start": "00:07:59,873",
+  "end": "00:08:05,233",
+  "cues": [
+   [
+    "00:07:59,873",
+    "00:08:02,353",
+    "It can make a new agreement with the same operator,"
+   ],
+   [
+    "00:08:02,353",
+    "00:08:03,593",
+    "bring in a different one,"
+   ],
+   [
+    "00:08:03,593",
+    "00:08:05,233",
+    "or close the restaurant."
+   ]
+  ],
+  "text": "It can make a new agreement with the same operator, bring in a different one, or close the restaurant."
+ },
+ {
+  "id": 109,
+  "start": "00:08:05,233",
+  "end": "00:08:11,233",
+  "cues": [
+   [
+    "00:08:05,233",
+    "00:08:07,713",
+    "That means a change in who runs the restaurant"
+   ],
+   [
+    "00:08:07,713",
+    "00:08:09,873",
+    "doesn’t automatically have to mean a change"
+   ],
+   [
+    "00:08:09,873",
+    "00:08:11,233",
+    "in where it is."
+   ]
+  ],
+  "text": "That means a change in who runs the restaurant doesn’t automatically have to mean a change in where it is."
+ },
+ {
+  "id": 110,
+  "start": "00:08:11,233",
+  "end": "00:08:20,803",
+  "cues": [
+   [
+    "00:08:11,233",
+    "00:08:13,473",
+    "If the site still makes sense and McDonald’s"
+   ],
+   [
+    "00:08:13,473",
+    "00:08:14,993",
+    "puts another operator there,"
+   ],
+   [
+    "00:08:14,993",
+    "00:08:17,553",
+    "a customer can come back to the same drive-thru"
+   ],
+   [
+    "00:08:17,553",
+    "00:08:19,313",
+    "even though the business behind the counter"
+   ],
+   [
+    "00:08:19,313",
+    "00:08:20,803",
+    "has changed hands."
+   ]
+  ],
+  "text": "If the site still makes sense and McDonald’s puts another operator there, a customer can come back to the same drive-thru even though the business behind the counter has changed hands."
+ },
+ {
+  "id": 111,
+  "start": "00:08:20,833",
+  "end": "00:08:22,283",
+  "cues": [
+   [
+    "00:08:20,833",
+    "00:08:22,283",
+    "Now flip that around."
+   ]
+  ],
+  "text": "Now flip that around."
+ },
+ {
+  "id": 112,
+  "start": "00:08:22,353",
+  "end": "00:08:26,593",
+  "cues": [
+   [
+    "00:08:22,353",
+    "00:08:24,833",
+    "Imagine McDonald’s licensed the name but had"
+   ],
+   [
+    "00:08:24,833",
+    "00:08:26,593",
+    "no control of the property."
+   ]
+  ],
+  "text": "Imagine McDonald’s licensed the name but had no control of the property."
+ },
+ {
+  "id": 113,
+  "start": "00:08:26,593",
+  "end": "00:08:34,763",
+  "cues": [
+   [
+    "00:08:26,593",
+    "00:08:28,633",
+    "If a franchise relationship ended,"
+   ],
+   [
+    "00:08:28,633",
+    "00:08:30,233",
+    "getting a new operator wouldn’t,"
+   ],
+   [
+    "00:08:30,233",
+    "00:08:32,593",
+    "by itself, give McDonald’s the right to keep"
+   ],
+   [
+    "00:08:32,593",
+    "00:08:34,763",
+    "serving customers at the same address."
+   ]
+  ],
+  "text": "If a franchise relationship ended, getting a new operator wouldn’t, by itself, give McDonald’s the right to keep serving customers at the same address."
+ },
+ {
+  "id": 114,
+  "start": "00:08:34,833",
+  "end": "00:08:38,283",
+  "cues": [
+   [
+    "00:08:34,833",
+    "00:08:36,913",
+    "It would have to secure the site separately"
+   ],
+   [
+    "00:08:36,913",
+    "00:08:38,283",
+    "or find another one."
+   ]
+  ],
+  "text": "It would have to secure the site separately or find another one."
+ },
+ {
+  "id": 115,
+  "start": "00:08:38,433",
+  "end": "00:08:46,153",
+  "cues": [
+   [
+    "00:08:38,433",
+    "00:08:40,913",
+    "That’s what the property arrangement buys McDonald’s"
+   ],
+   [
+    "00:08:40,913",
+    "00:08:44,193",
+    "beyond rent: the option to keep a location even"
+   ],
+   [
+    "00:08:44,193",
+    "00:08:46,153",
+    "when it doesn’t keep the operator."
+   ]
+  ],
+  "text": "That’s what the property arrangement buys McDonald’s beyond rent: the option to keep a location even when it doesn’t keep the operator."
+ },
+ {
+  "id": 116,
+  "start": "00:08:46,153",
+  "end": "00:08:51,673",
+  "cues": [
+   [
+    "00:08:46,153",
+    "00:08:48,313",
+    "And if the location no longer makes sense,"
+   ],
+   [
+    "00:08:48,313",
+    "00:08:50,513",
+    "the company can decide not to keep a restaurant"
+   ],
+   [
+    "00:08:50,513",
+    "00:08:51,673",
+    "there at all."
+   ]
+  ],
+  "text": "And if the location no longer makes sense, the company can decide not to keep a restaurant there at all."
+ },
+ {
+  "id": 117,
+  "start": "00:08:51,673",
+  "end": "00:08:55,953",
+  "cues": [
+   [
+    "00:08:51,673",
+    "00:08:53,393",
+    "One important distinction:"
+   ],
+   [
+    "00:08:53,393",
+    "00:08:55,953",
+    "not every McDonald’s is on this deal."
+   ]
+  ],
+  "text": "One important distinction: not every McDonald’s is on this deal."
+ },
+ {
+  "id": 118,
+  "start": "00:08:55,953",
+  "end": "00:09:00,633",
+  "cues": [
+   [
+    "00:08:55,953",
+    "00:08:58,113",
+    "There are company-operated stores and other"
+   ],
+   [
+    "00:08:58,113",
+    "00:09:00,633",
+    "kinds of franchise and licensing arrangements."
+   ]
+  ],
+  "text": "There are company-operated stores and other kinds of franchise and licensing arrangements."
+ },
+ {
+  "id": 119,
+  "start": "00:09:00,633",
+  "end": "00:09:08,203",
+  "cues": [
+   [
+    "00:09:00,633",
+    "00:09:02,913",
+    "The lease-and-license setup we’ve been following"
+   ],
+   [
+    "00:09:02,913",
+    "00:09:05,193",
+    "is the conventional franchise model,"
+   ],
+   [
+    "00:09:05,193",
+    "00:09:08,203",
+    "not a description of every McDonald’s worldwide."
+   ]
+  ],
+  "text": "The lease-and-license setup we’ve been following is the conventional franchise model, not a description of every McDonald’s worldwide."
+ },
+ {
+  "id": 120,
+  "start": "00:09:09,224",
+  "end": "00:09:11,634",
+  "cues": [
+   [
+    "00:09:09,224",
+    "00:09:11,634",
+    "So, does McDonald’s charge rent?"
+   ]
+  ],
+  "text": "So, does McDonald’s charge rent?"
+ },
+ {
+  "id": 121,
+  "start": "00:09:11,864",
+  "end": "00:09:12,664",
+  "cues": [
+   [
+    "00:09:11,864",
+    "00:09:12,664",
+    "Yes."
+   ]
+  ],
+  "text": "Yes."
+ },
+ {
+  "id": 122,
+  "start": "00:09:12,664",
+  "end": "00:09:19,714",
+  "cues": [
+   [
+    "00:09:12,664",
+    "00:09:14,704",
+    "In its conventional franchise model,"
+   ],
+   [
+    "00:09:14,704",
+    "00:09:16,744",
+    "McDonald’s can give an operator the right to"
+   ],
+   [
+    "00:09:16,744",
+    "00:09:18,984",
+    "run the restaurant and lease them the place"
+   ],
+   [
+    "00:09:18,984",
+    "00:09:19,714",
+    "to run it."
+   ]
+  ],
+  "text": "In its conventional franchise model, McDonald’s can give an operator the right to run the restaurant and lease them the place to run it."
+ },
+ {
+  "id": 123,
+  "start": "00:09:19,864",
+  "end": "00:09:23,784",
+  "cues": [
+   [
+    "00:09:19,864",
+    "00:09:21,984",
+    "The next time you pull up to a drive-thru,"
+   ],
+   [
+    "00:09:21,984",
+    "00:09:23,784",
+    "look past the menu for a second."
+   ]
+  ],
+  "text": "The next time you pull up to a drive-thru, look past the menu for a second."
+ },
+ {
+  "id": 124,
+  "start": "00:09:23,784",
+  "end": "00:09:25,394",
+  "cues": [
+   [
+    "00:09:23,784",
+    "00:09:25,394",
+    "Look at where the entrance is."
+   ]
+  ],
+  "text": "Look at where the entrance is."
+ },
+ {
+  "id": 125,
+  "start": "00:09:25,544",
+  "end": "00:09:28,424",
+  "cues": [
+   [
+    "00:09:25,544",
+    "00:09:27,544",
+    "Notice how you get from the main road to the"
+   ],
+   [
+    "00:09:27,544",
+    "00:09:28,424",
+    "window."
+   ]
+  ],
+  "text": "Notice how you get from the main road to the window."
+ },
+ {
+  "id": 126,
+  "start": "00:09:28,424",
+  "end": "00:09:33,714",
+  "cues": [
+   [
+    "00:09:28,424",
+    "00:09:30,744",
+    "Then ask yourself: if that McDonald’s moved"
+   ],
+   [
+    "00:09:30,744",
+    "00:09:33,714",
+    "a mile away, would you still go to it as often?"
+   ]
+  ],
+  "text": "Then ask yourself: if that McDonald’s moved a mile away, would you still go to it as often?"
+ },
+ {
+  "id": 127,
+  "start": "00:09:33,944",
+  "end": "00:09:38,914",
+  "cues": [
+   [
+    "00:09:33,944",
+    "00:09:36,664",
+    "That’s why “McDonald’s is secretly a real estate"
+   ],
+   [
+    "00:09:36,664",
+    "00:09:38,914",
+    "company” doesn’t quite get it right."
+   ]
+  ],
+  "text": "That’s why “McDonald’s is secretly a real estate company” doesn’t quite get it right."
+ },
+ {
+  "id": 128,
+  "start": "00:09:39,064",
+  "end": "00:09:42,664",
+  "cues": [
+   [
+    "00:09:39,064",
+    "00:09:41,464",
+    "The location is valuable because people come"
+   ],
+   [
+    "00:09:41,464",
+    "00:09:42,664",
+    "there for lunch."
+   ]
+  ],
+  "text": "The location is valuable because people come there for lunch."
+ },
+ {
+  "id": 129,
+  "start": "00:09:42,664",
+  "end": "00:09:48,994",
+  "cues": [
+   [
+    "00:09:42,664",
+    "00:09:45,064",
+    "And if a location keeps bringing people in,"
+   ],
+   [
+    "00:09:45,064",
+    "00:09:47,224",
+    "McDonald’s has a reason to hold on to it even"
+   ],
+   [
+    "00:09:47,224",
+    "00:09:48,994",
+    "after one operator is done."
+   ]
+  ],
+  "text": "And if a location keeps bringing people in, McDonald’s has a reason to hold on to it even after one operator is done."
+ },
+ {
+  "id": 130,
+  "start": "00:09:49,144",
+  "end": "00:09:52,584",
+  "cues": [
+   [
+    "00:09:49,144",
+    "00:09:51,624",
+    "The burger business and the property deal work"
+   ],
+   [
+    "00:09:51,624",
+    "00:09:52,584",
+    "together."
+   ]
+  ],
+  "text": "The burger business and the property deal work together."
+ },
+ {
+  "id": 131,
+  "start": "00:09:52,584",
+  "end": "00:09:53,944",
+  "cues": [
+   [
+    "00:09:52,584",
+    "00:09:53,944",
+    "You paid for lunch."
+   ]
+  ],
+  "text": "You paid for lunch."
+ },
+ {
+  "id": 132,
+  "start": "00:09:53,944",
+  "end": "00:09:58,664",
+  "cues": [
+   [
+    "00:09:53,944",
+    "00:09:56,264",
+    "The franchisee paid for the right to sell it"
+   ],
+   [
+    "00:09:56,264",
+    "00:09:58,664",
+    "under those arches, at that address."
+   ]
+  ],
+  "text": "The franchisee paid for the right to sell it under those arches, at that address."
+ },
+ {
+  "id": 133,
+  "start": "00:09:58,664",
+  "end": "00:10:05,624",
+  "cues": [
+   [
+    "00:09:58,664",
+    "00:10:00,344",
+    "If you were opening a restaurant,"
+   ],
+   [
+    "00:10:00,344",
+    "00:10:01,784",
+    "which would you rather have:"
+   ],
+   [
+    "00:10:01,784",
+    "00:10:03,704",
+    "a name everyone recognizes,"
+   ],
+   [
+    "00:10:03,704",
+    "00:10:05,624",
+    "or the best spot in town?"
+   ]
+  ],
+  "text": "If you were opening a restaurant, which would you rather have: a name everyone recognizes, or the best spot in town?"
+ },
+ {
+  "id": 134,
+  "start": "00:10:05,624",
+  "end": "00:10:07,984",
+  "cues": [
+   [
+    "00:10:05,624",
+    "00:10:07,984",
+    "Tell me which one you’d pick and why."
+   ]
+  ],
+  "text": "Tell me which one you’d pick and why."
+ },
+ {
+  "id": 135,
+  "start": "00:10:07,984",
+  "end": "00:10:09,874",
+  "cues": [
+   [
+    "00:10:07,984",
+    "00:10:09,874",
+    "This is The Business Receipt."
+   ]
+  ],
+  "text": "This is The Business Receipt."
+ },
+ {
+  "id": 136,
+  "start": "00:10:09,904",
+  "end": "00:10:13,874",
+  "cues": [
+   [
+    "00:10:09,904",
+    "00:10:12,144",
+    "Subscribe for more stories about the deals you"
+   ],
+   [
+    "00:10:12,144",
+    "00:10:13,874",
+    "don’t see on the receipt."
+   ]
+  ],
+  "text": "Subscribe for more stories about the deals you don’t see on the receipt."
+ }
+]

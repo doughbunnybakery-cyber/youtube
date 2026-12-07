@@ -1,0 +1,137 @@
+0	Llegas a un McDonald’s, pides una hamburguesa y te dan un recibo.
+1	Pero hay otra factura ligada a ese restaurante.
+2	No la ves en el autoservicio.
+3	La ve la persona que opera ese McDonald’s.
+4	Es por el alquiler.
+5	Y en una franquicia convencional de McDonald’s, la empresa que cobra ese alquiler es el propio McDonald’s.
+6	La misma empresa que le da permiso al operador para poner los Arcos Dorados en el edificio también puede ser la que le permite usar el edificio.
+7	En 2025, McDonald’s reportó más de diez mil millones de dólares en ingresos por alquiler de restaurantes franquiciados.
+8	Fue más de lo que reportó en regalías de franquicia.
+9	Así que la pregunta es: si McDonald’s ya puede cobrar por dejar que alguien use su nombre, ¿por qué quiere controlar también la dirección?
+10	La última vez, seguimos una compra en el supermercado hasta un acuerdo entre una aerolínea y una compañía de tarjetas de crédito.
+11	Esta vez, seguimos un pedido de hamburguesa hasta un contrato de arrendamiento.
+12	Desde el autoservicio, un McDonald’s se parece mucho a otro.
+13	Ves los mismos arcos.
+14	Sabes lo que es una Big Mac.
+15	Normalmente no te detienes a preguntar quién opera ese restaurante en particular.
+16	Pero eso es lo primero que necesitas saber para entender el alquiler.
+17	McDonald’s Corporation opera algunos restaurantes por su cuenta.
+18	La mayoría los operan franquiciados.
+19	Un franquiciado es un operador independiente que obtiene el derecho de operar un restaurante bajo el nombre McDonald’s, sujeto a los términos de un contrato de franquicia.
+20	El nombre sobre la puerta te dice la marca.
+21	No necesariamente te dice quién dirige el negocio por dentro.
+22	Y en una franquicia convencional de McDonald’s, el operador necesita dos cosas distintas: permiso para operar un McDonald’s y un lugar donde operarlo.
+23	Empecemos por lo que pasa cuando pagas el almuerzo.
+24	Imagina que compras el almuerzo en una franquicia convencional de McDonald’s.
+25	Para el operador, ese pedido es una venta.
+26	Con las ventas del restaurante, el operador tiene que cubrir los costos de mantener el local funcionando.
+27	Piensa en ingredientes, salarios, servicios y equipos.
+28	Y luego está lo que el operador le debe a McDonald’s según el contrato de franquicia.
+29	Ese contrato generalmente incluye dos pagos continuos: una regalía y el alquiler.
+30	La regalía es lo que el operador paga por la licencia para operar el negocio como un McDonald’s.
+31	El alquiler es lo que el operador paga por usar la propiedad del restaurante.
+32	Son cargos separados, aunque ambos pueden estar ligados a las ventas del restaurante.
+33	Esa distinción importa cuando escuchas una cifra como “ventas de McDonald’s”. Si compras el almuerzo en un restaurante que opera la corporación, la venta entra en los ingresos de la corporación.
+34	En un restaurante franquiciado, tu pedido es una venta del franquiciado.
+35	McDonald’s Corporation registra las comisiones que gana de ese negocio, no el precio completo de tu almuerzo como ventas propias.
+36	Así que no hay ninguna línea en tu recibo que diga “alquiler”. Y McDonald’s no te cobra un segundo cargo en la ventanilla.
+37	Tu almuerzo entra en las ventas del restaurante, y esas ventas cuentan para un contrato aparte que nunca ves.
+38	Ahora imagina que tú eres quien firma ese contrato.
+39	¿Qué es, exactamente, lo que McDonald’s te da?
+40	Digamos que quieres abrir un restaurante en un tramo de carretera con mucho tráfico.
+41	Necesitas un lugar al que la gente pueda llegar, espacio para una cocina y, si quieres un autoservicio, espacio suficiente para que los autos hagan fila sin bloquear la entrada.
+42	Encontrar el lugar correcto es un trabajo distinto a vender hamburguesas una vez que estás ahí.
+43	En una franquicia convencional, McDonald’s generalmente es dueño de la propiedad del restaurante o asegura un arrendamiento a largo plazo.
+44	El franquiciado normalmente paga cosas como el equipo de cocina, los letreros, los asientos y la decoración.
+45	Una parte asegura el sitio.
+46	La otra invierte en equipar el restaurante y dirige el negocio.
+47	Pero esta es la parte que se pierde cuando la gente dice que McDonald’s es dueño del terreno bajo sus restaurantes: no tiene que ser dueño del terreno para cobrar alquiler.
+48	Imagina dos ubicaciones.
+49	En la primera, McDonald’s es dueño de la propiedad y se la arrienda al operador.
+50	En la segunda, el terreno es de otra persona.
+51	McDonald’s arrienda el sitio a ese propietario y, mediante un contrato aparte, le cobra alquiler al franquiciado por usar la propiedad del restaurante.
+52	McDonald’s puede estar pagando alquiler por un sitio y cobrándole alquiler al operador al mismo tiempo.
+53	Desde el estacionamiento, los dos restaurantes pueden verse idénticos.
+54	Pero en el papel, los acuerdos sobre la propiedad son distintos.
+55	En un sitio, McDonald’s tiene dinero invertido en una propiedad que le pertenece.
+56	En el otro, tiene una obligación de arrendamiento con otra persona.
+57	En ambos casos, sin embargo, McDonald’s no solo le dio a un operador permiso para usar su nombre.
+58	Aseguró el lugar donde iría ese nombre.
+59	Y eso nos lleva a la cláusula más interesante de la factura: el alquiler puede moverse con las ventas, pero también puede tener un piso.
+60	Piensa en el alquiler de un apartamento.
+61	Tu arrendador generalmente no recibe más dinero solo porque tuviste un gran mes en el trabajo.
+62	Una franquicia convencional de McDonald’s puede funcionar de otra manera.
+63	McDonald’s dice que estos contratos generalmente establecen alquiler y regalías basados en un porcentaje de las ventas, con pagos mínimos de alquiler.
+64	Aquí hay un ejemplo con números inventados.
+65	Esto no es una cotización de McDonald’s ni una estimación de lo que realmente paga un franquiciado.
+66	Digamos que el contrato de un restaurante fija el alquiler en el diez por ciento de las ventas mensuales, con un mínimo de cinco mil dólares.
+67	Si el restaurante vende ochenta mil dólares en comida ese mes, el diez por ciento son ocho mil dólares.
+68	Eso está por encima del mínimo, así que en nuestro ejemplo el alquiler es de ocho mil.
+69	Pero supongamos que las ventas bajan a cuarenta mil dólares.
+70	El diez por ciento son cuatro mil.
+71	El arrendamiento tiene un piso de cinco mil dólares, así que el operador aún debe cinco mil.
+72	Es una misma factura de alquiler inventada en dos meses distintos.
+73	No incluye regalías, salarios, comida ni ninguno de los otros costos que el operador tiene que cubrir.
+74	Pero muestra por qué importa la estructura del alquiler.
+75	En el mes más fuerte, el arrendador puede recibir más alquiler.
+76	En el mes más débil, el mínimo pone un límite a cuánto puede bajar esa factura.
+77	Y como el cálculo se basa en las ventas, no en lo que queda después de los gastos, un restaurante puede deber alquiler incluso en un mes en que no tiene ganancias.
+78	Eso no hace que el negocio sea libre de riesgo para McDonald’s.
+79	Un mínimo es una cantidad que el operador debe, no una garantía de que el operador pueda pagarla.
+80	Y si McDonald’s arrienda la propiedad a otra persona, su propio arrendamiento no desaparece solo porque pasaron menos clientes por el autoservicio.
+81	Las dos partes quieren lo mismo: un restaurante con mucha clientela.
+82	Solo tienen facturas distintas que pagar cuando no la hay.
+83	Ahora veamos a cuánto suman esos acuerdos individuales.
+84	En su informe anual de 2025, McDonald’s desglosa los ingresos que obtuvo de los restaurantes franquiciados.
+85	Hay tres líneas que vale la pena mirar.
+86	Alquiler: unos diez mil cuatrocientos millones de dólares.
+87	Regalías: unos seis mil millones de dólares.
+88	Cuotas iniciales: ochenta y ocho millones de dólares.
+89	Súmalas y obtienes aproximadamente dieciséis mil quinientos millones de dólares en ingresos de restaurantes franquiciados.
+90	El alquiler fue alrededor del sesenta y tres por ciento de ese total.
+91	En otras palabras, por cada dólar que McDonald’s reportó en esa categoría de ingresos de franquicia, unos sesenta y tres centavos vinieron del alquiler.
+92	No son sesenta y tres centavos de cada dólar que gastas en el almuerzo.
+93	No es el sesenta y tres por ciento de todos los ingresos corporativos de McDonald’s.
+94	Y definitivamente no son diez mil millones de dólares de ganancia.
+95	La línea de alquiler muestra ingresos antes de contabilizar los costos que asume McDonald’s, incluido su propio alquiler en los sitios arrendados.
+96	Aun así, vuelve a mirar esas tres líneas.
+97	Si pensabas que el cheque más grande que recibe un negocio de franquicias tiene que ser por el derecho a usar el nombre, el informe anual te da otra respuesta.
+98	En 2025, la línea de alquiler superó a la de regalías por más de cuatro mil millones de dólares.
+99	Pero la cifra del alquiler solo te dice lo que la empresa ganó en un año.
+100	Para entender por qué McDonald’s quiere la dirección en primer lugar, adelantémonos al final del contrato de franquicia.
+101	Imagina que un operador ha dirigido el mismo McDonald’s durante veinte años.
+102	Los clientes conocen el desvío.
+103	Saben en qué carril meterse.
+104	Algunos van a ese restaurante en particular desde que eran niños.
+105	Ahora el plazo de la franquicia termina.
+106	¿Qué pasa con el restaurante?
+107	Bajo el acuerdo convencional que McDonald’s describe en su informe anual, la empresa conserva el control de la propiedad al final del plazo de veinte años.
+108	Puede hacer un nuevo contrato con el mismo operador, traer a uno distinto o cerrar el restaurante.
+109	Eso significa que un cambio en quién dirige el restaurante no tiene por qué significar un cambio en dónde está.
+110	Si el sitio sigue teniendo sentido y McDonald’s pone a otro operador ahí, un cliente puede volver al mismo autoservicio aunque el negocio detrás del mostrador haya cambiado de manos.
+111	Ahora piénsalo al revés.
+112	Imagina que McDonald’s solo diera licencia del nombre, sin ningún control sobre la propiedad.
+113	Si una relación de franquicia terminara, conseguir un nuevo operador no le daría, por sí solo, a McDonald’s el derecho de seguir atendiendo clientes en la misma dirección.
+114	Tendría que asegurar el sitio por separado o buscar otro.
+115	Eso es lo que el acuerdo sobre la propiedad le da a McDonald’s más allá del alquiler: la opción de conservar una ubicación aunque no conserve al operador.
+116	Y si la ubicación ya no tiene sentido, la empresa puede decidir no mantener ningún restaurante ahí.
+117	Una distinción importante: no todos los McDonald’s tienen este acuerdo.
+118	Hay locales operados por la empresa y otros tipos de acuerdos de franquicia y licencia.
+119	El esquema de arrendamiento y licencia que hemos seguido es el modelo de franquicia convencional, no una descripción de todos los McDonald’s del mundo.
+120	Entonces, ¿McDonald’s cobra alquiler?
+121	Sí.
+122	En su modelo de franquicia convencional, McDonald’s puede darle a un operador el derecho de operar el restaurante y arrendarle el lugar donde operarlo.
+123	La próxima vez que llegues a un autoservicio, mira más allá del menú por un segundo.
+124	Fíjate dónde está la entrada.
+125	Observa cómo llegas de la carretera principal a la ventanilla.
+126	Luego pregúntate: si ese McDonald’s se mudara a una milla de distancia, ¿seguirías yendo con la misma frecuencia?
+127	Por eso decir que “McDonald’s es en secreto una empresa inmobiliaria” no es del todo correcto.
+128	La ubicación es valiosa porque la gente va ahí a almorzar.
+129	Y si una ubicación sigue atrayendo gente, McDonald’s tiene una razón para conservarla incluso después de que un operador termine.
+130	El negocio de las hamburguesas y el acuerdo sobre la propiedad funcionan juntos.
+131	Tú pagaste el almuerzo.
+132	El franquiciado pagó por el derecho a venderlo bajo esos arcos, en esa dirección.
+133	Si fueras a abrir un restaurante, ¿qué preferirías tener: un nombre que todos reconocen o el mejor lugar de la ciudad?
+134	Dime cuál elegirías y por qué.
+135	Esto es The Business Receipt.
+136	Suscríbete para ver más historias sobre los acuerdos que no ves en el recibo.

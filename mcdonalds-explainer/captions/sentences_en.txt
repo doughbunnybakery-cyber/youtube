@@ -1,0 +1,137 @@
+0	You pull up to a McDonald’s, order a burger, and get a receipt.
+1	But there’s another bill attached to that restaurant.
+2	You don’t see it at the drive-thru.
+3	The person who runs the McDonald’s does.
+4	It’s for rent.
+5	And in a conventional McDonald’s franchise, the company collecting that rent is McDonald’s itself.
+6	The same company that gives the operator permission to put the Golden Arches on the building can also be the company that lets them use the building.
+7	In 2025, McDonald’s reported more than ten billion dollars in rent revenue from franchised restaurants.
+8	That was more than it reported in franchise royalties.
+9	So here’s the question: If McDonald’s can already get paid for letting someone use its name, why does it want to control the address, too?
+10	Last time, we followed a grocery purchase into a deal between an airline and a credit card company.
+11	This time, we’re following a burger order into a lease.
+12	From the drive-thru, one McDonald’s looks a lot like another.
+13	You see the same arches.
+14	You know what a Big Mac is.
+15	You don’t usually stop to ask who runs that particular restaurant.
+16	But that’s the first thing you need to know to make sense of the rent.
+17	McDonald’s Corporation runs some restaurants itself.
+18	Most are run by franchisees.
+19	A franchisee is an independent operator who gets the right to run a restaurant under the McDonald’s name, subject to the terms of a franchise agreement.
+20	The name above the door tells you the brand.
+21	It doesn’t necessarily tell you who’s running the business inside.
+22	And for a conventional McDonald’s franchise, there are two separate things the operator needs: permission to run a McDonald’s, and a place to run it.
+23	Let’s start with what happens when you pay for lunch.
+24	Imagine you buy lunch from a conventional McDonald’s franchise.
+25	For the operator, that order is a sale.
+26	Out of the restaurant’s sales, the operator has to cover the costs of keeping the place running.
+27	Think ingredients, wages, utilities, and equipment.
+28	And then there’s what the operator owes McDonald’s under the franchise agreement.
+29	That agreement generally comes with two ongoing payments: a royalty and rent.
+30	The royalty is what the operator pays under the license to run the business as a McDonald’s.
+31	The rent is what the operator pays to use the restaurant property.
+32	They’re separate charges, even though both can be tied to the restaurant’s sales.
+33	That distinction matters when you hear a number like “McDonald’s sales.” If you buy lunch at a restaurant the corporation runs, the sale goes into the corporation’s revenue.
+34	At a franchised restaurant, your order is the franchisee’s sale.
+35	McDonald’s Corporation records the fees it earns from that business, not the entire price of your lunch as its own restaurant sales.
+36	So there’s no line on your receipt that says “rent.” And McDonald’s isn’t collecting a second charge from you at the window.
+37	Your lunch goes into the restaurant’s sales, and those sales matter to a separate agreement you never see.
+38	Now imagine you’re the one signing that agreement.
+39	What, exactly, is McDonald’s giving you?
+40	Say you want to open a restaurant on a busy stretch of road.
+41	You need a place people can get to, room for a kitchen, and, if you want a drive-thru, enough space for cars to line up without blocking the entrance.
+42	Finding the right spot is a different job from selling burgers once you’re there.
+43	In a conventional franchise, McDonald’s generally owns or secures a long-term lease on the restaurant property.
+44	The franchisee typically pays for things like kitchen equipment, signs, seating, and décor.
+45	One side secures the site.
+46	The other invests in outfitting the restaurant and runs the business.
+47	But here’s the part that gets lost when people say McDonald’s owns the land under its restaurants: it doesn’t have to own the land to charge rent.
+48	Picture two locations.
+49	At the first, McDonald’s owns the property and leases it to the operator.
+50	At the second, someone else owns the land.
+51	McDonald’s leases the site from that owner and, under a separate agreement, charges the franchisee rent for using the restaurant property.
+52	McDonald’s can be paying rent on a site and earning rent from the operator at the same time.
+53	From the parking lot, the two restaurants might look identical.
+54	But on paper, the property deals are different.
+55	At one site, McDonald’s has money invested in property it owns.
+56	At the other, it has a lease obligation to someone else.
+57	In both cases, though, McDonald’s didn’t just give an operator permission to use its name.
+58	It secured the location where that name would go.
+59	And that brings us to the most interesting clause on the bill: the rent can move with sales, but it can also have a floor.
+60	Think about rent on an apartment.
+61	Your landlord generally doesn’t get more money just because you had a great month at work.
+62	A conventional McDonald’s franchise can work differently.
+63	McDonald’s says these agreements generally provide for rent and royalties based on a percentage of sales, with minimum rent payments.
+64	Here’s an example with made-up numbers.
+65	This is not a McDonald’s quote or an estimate of what a franchisee actually pays.
+66	Say a restaurant agreement calls for rent equal to ten percent of monthly sales, with a minimum of five thousand dollars.
+67	If the restaurant sells eighty thousand dollars’ worth of food that month, ten percent comes to eight thousand dollars.
+68	That’s above the minimum, so in our example the rent is eight thousand.
+69	But suppose sales fall to forty thousand dollars.
+70	Ten percent comes to four thousand.
+71	The lease has a five-thousand-dollar floor, so the operator still owes five thousand.
+72	That’s one made-up rent bill in two different months.
+73	It doesn’t include royalties, wages, food, or any of the other costs the operator has to cover.
+74	But it shows why the rent structure matters.
+75	In the stronger month, the landlord can get more rent.
+76	In the weaker month, the minimum sets a limit on how far that bill falls.
+77	And because the calculation is based on sales, not what’s left over after expenses, a restaurant can owe rent even in a month when it doesn’t make a profit.
+78	That doesn’t make the deal risk-free for McDonald’s.
+79	A minimum is an amount the operator owes, not a guarantee that the operator can pay it.
+80	And if McDonald’s is leasing the property from somebody else, its own lease doesn’t disappear just because fewer customers came through the drive-thru.
+81	The two sides want the same thing: a busy restaurant.
+82	They just have different bills to pay when it isn’t busy.
+83	Now let’s see what those individual arrangements add up to.
+84	In its 2025 annual report, McDonald’s breaks out the revenue it earned from franchised restaurants.
+85	There are three lines worth looking at.
+86	Rent: about ten point four billion dollars.
+87	Royalties: about six billion dollars.
+88	Initial fees: eighty-eight million dollars.
+89	Add those together and you get roughly sixteen and a half billion dollars in revenue from franchised restaurants.
+90	Rent was about sixty-three percent of that total.
+91	In other words, for every dollar McDonald’s reported in that franchise revenue category, about sixty-three cents came from rent.
+92	That’s not sixty-three cents out of every dollar you spend on lunch.
+93	It’s not sixty-three percent of all McDonald’s corporate revenue.
+94	And it’s definitely not ten billion dollars of profit.
+95	The rent line shows revenue before accounting for the costs McDonald’s bears, including its own rent at leased sites.
+96	Still, look at those three lines again.
+97	If you guessed that the biggest check a franchise business gets must be for the right to use the name, the annual report gives you a different answer.
+98	In 2025, the rent line was bigger than the royalty line by more than four billion dollars.
+99	But the rent number only tells you what the company earned in a year.
+100	To understand why McDonald’s wants the address in the first place, skip ahead to the end of the franchise agreement.
+101	Imagine an operator has run the same McDonald’s for twenty years.
+102	The customers know the turnoff.
+103	They know which lane to get into.
+104	Some of them have been going to that particular restaurant since they were kids.
+105	Now the franchise term ends.
+106	What happens to the restaurant?
+107	Under the conventional arrangement McDonald’s describes in its annual report, the company keeps control of the underlying property at the end of the twenty-year term.
+108	It can make a new agreement with the same operator, bring in a different one, or close the restaurant.
+109	That means a change in who runs the restaurant doesn’t automatically have to mean a change in where it is.
+110	If the site still makes sense and McDonald’s puts another operator there, a customer can come back to the same drive-thru even though the business behind the counter has changed hands.
+111	Now flip that around.
+112	Imagine McDonald’s licensed the name but had no control of the property.
+113	If a franchise relationship ended, getting a new operator wouldn’t, by itself, give McDonald’s the right to keep serving customers at the same address.
+114	It would have to secure the site separately or find another one.
+115	That’s what the property arrangement buys McDonald’s beyond rent: the option to keep a location even when it doesn’t keep the operator.
+116	And if the location no longer makes sense, the company can decide not to keep a restaurant there at all.
+117	One important distinction: not every McDonald’s is on this deal.
+118	There are company-operated stores and other kinds of franchise and licensing arrangements.
+119	The lease-and-license setup we’ve been following is the conventional franchise model, not a description of every McDonald’s worldwide.
+120	So, does McDonald’s charge rent?
+121	Yes.
+122	In its conventional franchise model, McDonald’s can give an operator the right to run the restaurant and lease them the place to run it.
+123	The next time you pull up to a drive-thru, look past the menu for a second.
+124	Look at where the entrance is.
+125	Notice how you get from the main road to the window.
+126	Then ask yourself: if that McDonald’s moved a mile away, would you still go to it as often?
+127	That’s why “McDonald’s is secretly a real estate company” doesn’t quite get it right.
+128	The location is valuable because people come there for lunch.
+129	And if a location keeps bringing people in, McDonald’s has a reason to hold on to it even after one operator is done.
+130	The burger business and the property deal work together.
+131	You paid for lunch.
+132	The franchisee paid for the right to sell it under those arches, at that address.
+133	If you were opening a restaurant, which would you rather have: a name everyone recognizes, or the best spot in town?
+134	Tell me which one you’d pick and why.
+135	This is The Business Receipt.
+136	Subscribe for more stories about the deals you don’t see on the receipt.
