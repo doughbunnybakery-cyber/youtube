@@ -8,12 +8,12 @@ It uses the long-form house style, which is the drama layer at 60% (`drama: .6`)
 | File | What it is |
 |---|---|
 | `output/mcdonalds_draft_review.mp4` | **The draft to watch.** 1920×1080, 30 fps, 10:18, with VO, music bed and real SFX at about −14 LUFS. This is a smaller review encode. The full-quality master `output/mcdonalds_draft.mp4` is too big for GitHub, so it isn't in the repo; rebuild it with the steps below. |
-| `output/stems/vo.flac`, `music.flac`, `sfx.flac` | **Editable stems** (48 kHz FLAC, lossless, each starting at 0:00 on the video timeline): the voice, the music bed as ducked in the mix, and the real-SFX layer. Mute or rebalance any of them in an editor. |
+| `output/stems/vo.flac`, `music.flac`, `sfx.flac` | **Editable stems** (48 kHz FLAC, lossless, each starting at 0:00 on the video timeline): the voice, the music bed as ducked in the mix, and the real-SFX layer as heard in the mix. All three summed (then normalised to −14 LUFS) give the draft. Mute or rebalance any of them in an editor. |
 | `output/thumbnail.png` | 1280×720 thumbnail: **McDONALD’S EMPIRE**, a plain unbranded restaurant with a "BILL #2 · TO: THE OPERATOR · RENT" receipt slapped on it, and the hook "they charge rent?" (source: `video/thumbnail.html`). |
 | `output/captions.srt` | captions built from the VO word timings |
 | `output/chapters.txt` | YouTube chapters (paste into the description) |
 | `output/transcript.txt` | the narration exactly as spoken |
-| `audio/sfx_cue_sheet.json` | the real-SFX cue sheet (time, sound id, gain, high-pass) for re-editing with the real-sfx skill |
+| `audio/sfx_cue_sheet.json` | the real-SFX cue sheet (time, sound id, gain, high-pass) for re-editing with the real-sfx skill; `sfx_resolved_cues.json` / `sfx_cue_report.md` list the exact files placed |
 | `video/` | the editable picture: `mcd.html` plus one file per scene (`s1.js` … `s8.js`). Every visual is a function of time, and cue times are tied to phrases in the real VO (`T("phrase")`), so edits stay in sync. |
 | `script.md` | the supplied script, verbatim (citations and the "Before you render" notes included) |
 | `narration/sceneN.txt` | the text sent to the voice, with headings, citations and production notes removed and the words unchanged |
@@ -80,7 +80,11 @@ restaurants.
 - SFX: real CC0 recordings from `../airlines-explainer/audio/sfx_real/` (credits in its `CREDITS.txt`), placed on the
   page's own cue list (`audio/sfx_events.json`, 205 events) with the real-sfx skill and the same sound map as Short 1.
   The levels are toned down for long form (cues 1 dB under the Short's reference); whooshes and buzzers sit under the voice.
-- Final mix: `--voice-safe`, −14 LUFS.
+- Levels: whooshes −4 dB, buzzers −8 dB, stamps/thuds −5 dB with a 140 Hz high-pass; 11 cues that sat on top of a word were lowered a further 2–9 dB after the critique pass.
+- Final mix: `--voice-safe`, −14.7 LUFS integrated, true peak −1.2 dBTP.
+
+## Known nit
+- In the rendered draft, the small "HYPOTHETICAL TERMS — NOT McDONALD’S PRICING" tag inside each month card is clipped by a few letters at the right edge (the full header above both cards is complete). Fixed in `video/s5.js`; it will be clean on the next render.
 
 ## Review checklist
 - [ ] Narration: every word of the script, in order; no headings, citations or production notes read aloud

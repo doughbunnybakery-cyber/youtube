@@ -1,4 +1,1 @@
-{"pop":{"ids":[8,10,20,9],"role":"paper"},"print":{"ids":[36,32],"role":"paper"},"hit":{"ids":[39,37],"role":"hit"},"tick":{"ids":[33],"role":"paper"},
- "swish":{"ids":[11,17,24,21],"role":"whoosh"},"whoosh":{"ids":[15,1,5],"role":"whoosh"},"stamp":{"ids":[22,19],"role":"hit"},
- "coin":{"ids":[7,14,26],"role":"coin"},"sparkle":{"ids":[29],"role":"chime"},"buzz":{"ids":[18,27],"role":"error"},
- "rise":{"ids":[12,30],"role":"riser"},"boom":{"ids":[23,34,28,6],"role":"hit"},"ding":{"ids":[38,35],"role":"coin"}}
+{"pop": {"ids": [8, 10, 20, 9], "role": "paper"}, "print": {"ids": [36, 32], "role": "paper"}, "hit": {"ids": [39, 37], "role": "hit"}, "tick": {"ids": [33, 20, 9, 10], "role": "paper"}, "swish": {"ids": [11, 17, 24, 21], "role": "whoosh"}, "whoosh": {"ids": [15, 1, 5], "role": "whoosh"}, "stamp": {"ids": [22, 19], "role": "hit"}, "coin": {"ids": [7, 14, 26], "role": "coin"}, "sparkle": {"ids": [29], "role": "chime"}, "buzz": {"ids": [18, 27], "role": "error"}, "rise": {"ids": [12, 30], "role": "riser"}, "boom": {"ids": [23, 34, 28, 6], "role": "hit"}, "ding": {"ids": [38, 35], "role": "coin"}}

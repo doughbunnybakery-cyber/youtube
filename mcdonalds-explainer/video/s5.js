@@ -23,7 +23,7 @@ SCENES[5] = function (K, C) {
   const terms = T("say a restaurant");
   function card(x, title, at) {
     A(`<div class="paper" style="width:780px;height:760px;box-sizing:border-box;padding:30px 44px"><div class="label">${title}</div>
-        <div class="hyp" style="font-size:22px;padding:6px 14px;margin-top:10px;text-align:center">HYPOTHETICAL TERMS — NOT McDONALD’S PRICING</div></div>`, x, HY + 80, at, { kind: "drop" });
+        <div class="hyp" style="font-size:19px;padding:6px 12px;margin-top:10px;text-align:center">HYPOTHETICAL TERMS — NOT McDONALD’S PRICING</div></div>`, x, HY + 80, at, { kind: "drop" });
     // the terms stay visible on both cards for the whole example
     row(x, HY + 230, "Rent rate", "10% of sales", at + .2, { style: "color:#23262D" });
     row(x, HY + 330, "Minimum rent", "$5,000", at + .35, { style: "color:#B7790B" });

@@ -1,0 +1,1841 @@
+{
+ "video": "/home/user/youtube/mcdonalds-explainer/output/.film_nosfx.mov",
+ "keep_audio": "auto",
+ "cues": [
+  {
+   "t": 0.9,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 15,
+   "gain_db": -9.0
+  },
+  {
+   "t": 2.8,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 8,
+   "gain_db": 0.0
+  },
+  {
+   "t": 3.76,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 36,
+   "gain_db": 0.0
+  },
+  {
+   "t": 4.735,
+   "label": "swish x0.66",
+   "_g": 0.661,
+   "role": "whoosh",
+   "id": 11,
+   "gain_db": -7.6
+  },
+  {
+   "t": 5.4,
+   "label": "whoosh x0.71",
+   "_g": 0.708,
+   "role": "whoosh",
+   "id": 1,
+   "gain_db": -7.0
+  },
+  {
+   "t": 6.0,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 32,
+   "gain_db": 0.0
+  },
+  {
+   "t": 7.64,
+   "label": "buzz x0.56",
+   "_g": 0.562,
+   "role": "error",
+   "id": 18,
+   "gain_db": -13.0
+  },
+  {
+   "t": 12.12,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 22,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 12.17,
+   "label": "hit x0.40",
+   "_g": 0.4,
+   "role": "hit",
+   "id": 39,
+   "gain_db": -13.0,
+   "highpass": 140
+  },
+  {
+   "t": 13.14,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 5,
+   "gain_db": -9.0
+  },
+  {
+   "t": 16.2,
+   "label": "swish x0.71",
+   "_g": 0.708,
+   "role": "whoosh",
+   "id": 17,
+   "gain_db": -7.0
+  },
+  {
+   "t": 17.36,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 10,
+   "gain_db": 0.0
+  },
+  {
+   "t": 20.64,
+   "label": "swish x0.63",
+   "_g": 0.631,
+   "role": "whoosh",
+   "id": 24,
+   "gain_db": -8.0
+  },
+  {
+   "t": 25.2,
+   "label": "swish x0.63",
+   "_g": 0.631,
+   "role": "whoosh",
+   "id": 21,
+   "gain_db": -8.0
+  },
+  {
+   "t": 25.9,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 15,
+   "gain_db": -9.0
+  },
+  {
+   "t": 28.99,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 20,
+   "gain_db": 0.0
+  },
+  {
+   "t": 29.09,
+   "label": "hit x0.40",
+   "_g": 0.4,
+   "role": "hit",
+   "id": 37,
+   "gain_db": -13.0,
+   "highpass": 140
+  },
+  {
+   "t": 30.04,
+   "label": "ding",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 38,
+   "gain_db": 0.0
+  },
+  {
+   "t": 30.56,
+   "label": "print x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 36,
+   "gain_db": -1.0
+  },
+  {
+   "t": 31.28,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 19,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 34.1,
+   "label": "tick x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 33,
+   "gain_db": -1.0
+  },
+  {
+   "t": 34.55,
+   "label": "tick x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 20,
+   "gain_db": -1.0
+  },
+  {
+   "t": 35.9,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 1,
+   "gain_db": -9.0
+  },
+  {
+   "t": 36.4,
+   "label": "rise x0.56",
+   "_g": 0.562,
+   "role": "riser",
+   "id": 12,
+   "gain_db": -5.0
+  },
+  {
+   "t": 38.48,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 22,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 42.2,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 19,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 42.25,
+   "label": "hit x0.40",
+   "_g": 0.4,
+   "role": "hit",
+   "id": 39,
+   "gain_db": -13.0,
+   "highpass": 140
+  },
+  {
+   "t": 46.381,
+   "label": "print x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 32,
+   "gain_db": -2.0
+  },
+  {
+   "t": 48.661,
+   "label": "pop x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 9,
+   "gain_db": -1.0
+  },
+  {
+   "t": 52.221,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 8,
+   "gain_db": 0.0
+  },
+  {
+   "t": 53.101,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 36,
+   "gain_db": 0.0
+  },
+  {
+   "t": 55.141,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 5,
+   "gain_db": -9.0
+  },
+  {
+   "t": 55.741,
+   "label": "pop x0.71",
+   "_g": 0.708,
+   "role": "paper",
+   "id": 10,
+   "gain_db": -3.0
+  },
+  {
+   "t": 55.991,
+   "label": "pop x0.71",
+   "_g": 0.708,
+   "role": "paper",
+   "id": 20,
+   "gain_db": -3.0
+  },
+  {
+   "t": 56.241,
+   "label": "pop x0.71",
+   "_g": 0.708,
+   "role": "paper",
+   "id": 9,
+   "gain_db": -3.0
+  },
+  {
+   "t": 60.221,
+   "label": "ding x0.89",
+   "_g": 0.891,
+   "role": "coin",
+   "id": 35,
+   "gain_db": -1.0
+  },
+  {
+   "t": 62.941,
+   "label": "pop x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 8,
+   "gain_db": -2.0
+  },
+  {
+   "t": 70.061,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 22,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 73.181,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 19,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 74.041,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 15,
+   "gain_db": -9.0
+  },
+  {
+   "t": 74.541,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 32,
+   "gain_db": 0.0
+  },
+  {
+   "t": 75.661,
+   "label": "tick x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 9,
+   "gain_db": -2.0
+  },
+  {
+   "t": 77.221,
+   "label": "tick x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 10,
+   "gain_db": -2.0
+  },
+  {
+   "t": 80.421,
+   "label": "tick x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 33,
+   "gain_db": -2.0
+  },
+  {
+   "t": 82.461,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 1,
+   "gain_db": -9.0
+  },
+  {
+   "t": 83.981,
+   "label": "pop x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 10,
+   "gain_db": -2.0
+  },
+  {
+   "t": 86.861,
+   "label": "pop x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 20,
+   "gain_db": -2.0
+  },
+  {
+   "t": 94.261,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 22,
+   "gain_db": -7.0,
+   "highpass": 140
+  },
+  {
+   "t": 96.221,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 19,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 102.288,
+   "label": "pop x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 9,
+   "gain_db": -1.0
+  },
+  {
+   "t": 106.368,
+   "label": "coin",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 7,
+   "gain_db": 0.0
+  },
+  {
+   "t": 110.403,
+   "label": "swish x0.66",
+   "_g": 0.661,
+   "role": "whoosh",
+   "id": 11,
+   "gain_db": -7.6
+  },
+  {
+   "t": 113.328,
+   "label": "tick x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 20,
+   "gain_db": -1.0
+  },
+  {
+   "t": 114.395,
+   "label": "tick x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 9,
+   "gain_db": -1.0
+  },
+  {
+   "t": 114.848,
+   "label": "tick x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 10,
+   "gain_db": -1.0
+  },
+  {
+   "t": 115.808,
+   "label": "tick x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 33,
+   "gain_db": -1.0
+  },
+  {
+   "t": 116.523,
+   "label": "swish x0.66",
+   "_g": 0.661,
+   "role": "whoosh",
+   "id": 17,
+   "gain_db": -7.6
+  },
+  {
+   "t": 117.168,
+   "label": "whoosh x0.63",
+   "_g": 0.631,
+   "role": "whoosh",
+   "id": 5,
+   "gain_db": -8.0
+  },
+  {
+   "t": 124.048,
+   "label": "coin",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 14,
+   "gain_db": 0.0
+  },
+  {
+   "t": 124.928,
+   "label": "coin",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 26,
+   "gain_db": 0.0
+  },
+  {
+   "t": 125.968,
+   "label": "tick x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 20,
+   "gain_db": -2.0
+  },
+  {
+   "t": 131.168,
+   "label": "tick x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 9,
+   "gain_db": -2.0
+  },
+  {
+   "t": 135.088,
+   "label": "pop x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 8,
+   "gain_db": -2.0
+  },
+  {
+   "t": 138.568,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 15,
+   "gain_db": -9.0
+  },
+  {
+   "t": 139.168,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 10,
+   "gain_db": 0.0
+  },
+  {
+   "t": 140.848,
+   "label": "print x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 36,
+   "gain_db": -1.0
+  },
+  {
+   "t": 148.728,
+   "label": "print x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 32,
+   "gain_db": -1.0
+  },
+  {
+   "t": 156.648,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 22,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 160.088,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 1,
+   "gain_db": -9.0
+  },
+  {
+   "t": 160.688,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 36,
+   "gain_db": 0.0
+  },
+  {
+   "t": 164.848,
+   "label": "buzz x0.56",
+   "_g": 0.562,
+   "role": "error",
+   "id": 27,
+   "gain_db": -13.0
+  },
+  {
+   "t": 170.528,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 32,
+   "gain_db": 0.0
+  },
+  {
+   "t": 175.808,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 20,
+   "gain_db": 0.0
+  },
+  {
+   "t": 181.342,
+   "label": "pop x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 9,
+   "gain_db": -2.0
+  },
+  {
+   "t": 182.942,
+   "label": "tick x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 10,
+   "gain_db": -2.0
+  },
+  {
+   "t": 184.622,
+   "label": "tick x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 33,
+   "gain_db": -2.0
+  },
+  {
+   "t": 187.382,
+   "label": "tick x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 20,
+   "gain_db": -2.0
+  },
+  {
+   "t": 188.182,
+   "label": "whoosh x0.63",
+   "_g": 0.631,
+   "role": "whoosh",
+   "id": 5,
+   "gain_db": -8.0
+  },
+  {
+   "t": 189.502,
+   "label": "tick x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 9,
+   "gain_db": -2.0
+  },
+  {
+   "t": 194.582,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 15,
+   "gain_db": -9.0
+  },
+  {
+   "t": 197.502,
+   "label": "print x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 36,
+   "gain_db": -1.0
+  },
+  {
+   "t": 201.622,
+   "label": "print x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 32,
+   "gain_db": -1.0
+  },
+  {
+   "t": 203.862,
+   "label": "tick x0.71",
+   "_g": 0.708,
+   "role": "paper",
+   "id": 10,
+   "gain_db": -3.0
+  },
+  {
+   "t": 204.822,
+   "label": "tick x0.71",
+   "_g": 0.708,
+   "role": "paper",
+   "id": 33,
+   "gain_db": -3.0
+  },
+  {
+   "t": 205.542,
+   "label": "tick x0.71",
+   "_g": 0.708,
+   "role": "paper",
+   "id": 20,
+   "gain_db": -3.0
+  },
+  {
+   "t": 206.102,
+   "label": "tick x0.71",
+   "_g": 0.708,
+   "role": "paper",
+   "id": 9,
+   "gain_db": -3.0
+  },
+  {
+   "t": 212.582,
+   "label": "whoosh x0.71",
+   "_g": 0.708,
+   "role": "whoosh",
+   "id": 1,
+   "gain_db": -7.0
+  },
+  {
+   "t": 217.782,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 19,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 220.722,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 5,
+   "gain_db": -9.0
+  },
+  {
+   "t": 220.822,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 22,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 222.382,
+   "label": "pop x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 8,
+   "gain_db": -1.0
+  },
+  {
+   "t": 223.902,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 19,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 226.502,
+   "label": "pop x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 10,
+   "gain_db": -1.0
+  },
+  {
+   "t": 227.382,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 22,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 233.302,
+   "label": "coin",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 7,
+   "gain_db": 0.0
+  },
+  {
+   "t": 237.742,
+   "label": "coin x0.89",
+   "_g": 0.891,
+   "role": "coin",
+   "id": 14,
+   "gain_db": -1.0
+  },
+  {
+   "t": 239.622,
+   "label": "coin",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 26,
+   "gain_db": 0.0
+  },
+  {
+   "t": 249.942,
+   "label": "print x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 36,
+   "gain_db": -1.0
+  },
+  {
+   "t": 253.502,
+   "label": "print x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 32,
+   "gain_db": -1.0
+  },
+  {
+   "t": 260.822,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 19,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 264.062,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 15,
+   "gain_db": -9.0
+  },
+  {
+   "t": 267.302,
+   "label": "rise x0.56",
+   "_g": 0.562,
+   "role": "riser",
+   "id": 30,
+   "gain_db": -5.0
+  },
+  {
+   "t": 269.382,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 22,
+   "gain_db": -7.0,
+   "highpass": 140
+  },
+  {
+   "t": 271.713,
+   "label": "print x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 36,
+   "gain_db": -1.0
+  },
+  {
+   "t": 277.093,
+   "label": "buzz x0.56",
+   "_g": 0.562,
+   "role": "error",
+   "id": 18,
+   "gain_db": -13.0
+  },
+  {
+   "t": 280.413,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 32,
+   "gain_db": 0.0
+  },
+  {
+   "t": 289.633,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 1,
+   "gain_db": -9.0
+  },
+  {
+   "t": 290.333,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 19,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 296.433,
+   "label": "print x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 36,
+   "gain_db": -1.0
+  },
+  {
+   "t": 296.533,
+   "label": "tick x0.71",
+   "_g": 0.708,
+   "role": "paper",
+   "id": 10,
+   "gain_db": -3.0
+  },
+  {
+   "t": 296.683,
+   "label": "tick x0.71",
+   "_g": 0.708,
+   "role": "paper",
+   "id": 33,
+   "gain_db": -3.0
+  },
+  {
+   "t": 296.933,
+   "label": "print x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 32,
+   "gain_db": -1.0
+  },
+  {
+   "t": 297.033,
+   "label": "tick x0.71",
+   "_g": 0.708,
+   "role": "paper",
+   "id": 20,
+   "gain_db": -3.0
+  },
+  {
+   "t": 297.183,
+   "label": "tick x0.71",
+   "_g": 0.708,
+   "role": "paper",
+   "id": 9,
+   "gain_db": -3.0
+  },
+  {
+   "t": 303.328,
+   "label": "swish x0.66",
+   "_g": 0.661,
+   "role": "whoosh",
+   "id": 24,
+   "gain_db": -7.6
+  },
+  {
+   "t": 304.093,
+   "label": "coin x0.71",
+   "_g": 0.708,
+   "role": "coin",
+   "id": 7,
+   "gain_db": -3.0
+  },
+  {
+   "t": 307.733,
+   "label": "tick x0.71",
+   "_g": 0.708,
+   "role": "paper",
+   "id": 10,
+   "gain_db": -3.0
+  },
+  {
+   "t": 311.613,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 22,
+   "gain_db": -11.0,
+   "highpass": 140
+  },
+  {
+   "t": 312.848,
+   "label": "swish x0.66",
+   "_g": 0.661,
+   "role": "whoosh",
+   "id": 21,
+   "gain_db": -7.6
+  },
+  {
+   "t": 313.613,
+   "label": "buzz x0.56",
+   "_g": 0.562,
+   "role": "error",
+   "id": 27,
+   "gain_db": -13.0
+  },
+  {
+   "t": 316.653,
+   "label": "tick x0.71",
+   "_g": 0.708,
+   "role": "paper",
+   "id": 33,
+   "gain_db": -3.0
+  },
+  {
+   "t": 321.373,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 19,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 326.493,
+   "label": "pop x0.71",
+   "_g": 0.708,
+   "role": "paper",
+   "id": 20,
+   "gain_db": -3.0
+  },
+  {
+   "t": 332.333,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 5,
+   "gain_db": -9.0
+  },
+  {
+   "t": 334.573,
+   "label": "coin",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 14,
+   "gain_db": 0.0
+  },
+  {
+   "t": 337.533,
+   "label": "tick x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 20,
+   "gain_db": -1.0
+  },
+  {
+   "t": 339.053,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 22,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 343.253,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 19,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 351.113,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 15,
+   "gain_db": -9.0
+  },
+  {
+   "t": 353.453,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 36,
+   "gain_db": 0.0
+  },
+  {
+   "t": 359.453,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 32,
+   "gain_db": 0.0
+  },
+  {
+   "t": 367.533,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 22,
+   "gain_db": -11.0,
+   "highpass": 140
+  },
+  {
+   "t": 370.253,
+   "label": "pop x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 9,
+   "gain_db": -2.0
+  },
+  {
+   "t": 377.784,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 36,
+   "gain_db": 0.0
+  },
+  {
+   "t": 385.584,
+   "label": "tick",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 9,
+   "gain_db": 0.0
+  },
+  {
+   "t": 385.984,
+   "label": "ding",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 38,
+   "gain_db": -7.0
+  },
+  {
+   "t": 388.984,
+   "label": "tick",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 10,
+   "gain_db": 0.0
+  },
+  {
+   "t": 389.384,
+   "label": "coin",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 26,
+   "gain_db": 0.0
+  },
+  {
+   "t": 391.784,
+   "label": "tick",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 33,
+   "gain_db": 0.0
+  },
+  {
+   "t": 392.184,
+   "label": "coin",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 7,
+   "gain_db": 0.0
+  },
+  {
+   "t": 396.624,
+   "label": "ding",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 35,
+   "gain_db": 0.0
+  },
+  {
+   "t": 401.064,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 1,
+   "gain_db": -9.0
+  },
+  {
+   "t": 401.864,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 8,
+   "gain_db": 0.0
+  },
+  {
+   "t": 409.144,
+   "label": "coin",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 14,
+   "gain_db": 0.0
+  },
+  {
+   "t": 410.724,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 5,
+   "gain_db": -9.0
+  },
+  {
+   "t": 411.424,
+   "label": "buzz x0.56",
+   "_g": 0.562,
+   "role": "error",
+   "id": 18,
+   "gain_db": -13.0
+  },
+  {
+   "t": 416.704,
+   "label": "buzz x0.56",
+   "_g": 0.562,
+   "role": "error",
+   "id": 27,
+   "gain_db": -13.0
+  },
+  {
+   "t": 418.984,
+   "label": "buzz x0.56",
+   "_g": 0.562,
+   "role": "error",
+   "id": 18,
+   "gain_db": -13.0
+  },
+  {
+   "t": 422.944,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 32,
+   "gain_db": 0.0
+  },
+  {
+   "t": 428.624,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 15,
+   "gain_db": -9.0
+  },
+  {
+   "t": 429.424,
+   "label": "tick x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 20,
+   "gain_db": -1.0
+  },
+  {
+   "t": 429.824,
+   "label": "tick x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 9,
+   "gain_db": -1.0
+  },
+  {
+   "t": 442.784,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 19,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 445.224,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 1,
+   "gain_db": -9.0
+  },
+  {
+   "t": 451.744,
+   "label": "whoosh x0.79",
+   "_g": 0.794,
+   "role": "whoosh",
+   "id": 5,
+   "gain_db": -6.0
+  },
+  {
+   "t": 452.784,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 22,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 458.673,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 10,
+   "gain_db": 0.0
+  },
+  {
+   "t": 460.673,
+   "label": "tick x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 10,
+   "gain_db": -2.0
+  },
+  {
+   "t": 461.913,
+   "label": "tick x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 33,
+   "gain_db": -2.0
+  },
+  {
+   "t": 465.873,
+   "label": "tick x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 20,
+   "gain_db": -2.0
+  },
+  {
+   "t": 467.633,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 19,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 467.683,
+   "label": "hit x0.40",
+   "_g": 0.4,
+   "role": "hit",
+   "id": 37,
+   "gain_db": -13.0,
+   "highpass": 140
+  },
+  {
+   "t": 470.873,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 15,
+   "gain_db": -9.0
+  },
+  {
+   "t": 475.713,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 22,
+   "gain_db": -13.0,
+   "highpass": 140
+  },
+  {
+   "t": 481.353,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 36,
+   "gain_db": 0.0
+  },
+  {
+   "t": 482.353,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 32,
+   "gain_db": 0.0
+  },
+  {
+   "t": 483.873,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 36,
+   "gain_db": 0.0
+  },
+  {
+   "t": 490.733,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 1,
+   "gain_db": -9.0
+  },
+  {
+   "t": 493.473,
+   "label": "whoosh x0.79",
+   "_g": 0.794,
+   "role": "whoosh",
+   "id": 5,
+   "gain_db": -6.0
+  },
+  {
+   "t": 496.553,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 32,
+   "gain_db": 0.0
+  },
+  {
+   "t": 500.233,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 15,
+   "gain_db": -9.0
+  },
+  {
+   "t": 503.473,
+   "label": "pop x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 20,
+   "gain_db": -1.0
+  },
+  {
+   "t": 504.833,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 19,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 509.793,
+   "label": "buzz x0.63",
+   "_g": 0.631,
+   "role": "error",
+   "id": 27,
+   "gain_db": -17.0
+  },
+  {
+   "t": 515.513,
+   "label": "tick x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 9,
+   "gain_db": -2.0
+  },
+  {
+   "t": 517.233,
+   "label": "tick x0.79",
+   "_g": 0.794,
+   "role": "paper",
+   "id": 10,
+   "gain_db": -2.0
+  },
+  {
+   "t": 519.353,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 1,
+   "gain_db": -9.0
+  },
+  {
+   "t": 519.953,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 36,
+   "gain_db": 0.0
+  },
+  {
+   "t": 531.273,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 5,
+   "gain_db": -9.0
+  },
+  {
+   "t": 533.393,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 22,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 536.353,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 32,
+   "gain_db": 0.0
+  },
+  {
+   "t": 537.913,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 36,
+   "gain_db": 0.0
+  },
+  {
+   "t": 543.273,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 32,
+   "gain_db": 0.0
+  },
+  {
+   "t": 549.224,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 9,
+   "gain_db": 0.0
+  },
+  {
+   "t": 551.864,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 19,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 551.914,
+   "label": "hit x0.40",
+   "_g": 0.4,
+   "role": "hit",
+   "id": 39,
+   "gain_db": -13.0,
+   "highpass": 140
+  },
+  {
+   "t": 556.264,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 8,
+   "gain_db": 0.0
+  },
+  {
+   "t": 558.104,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 10,
+   "gain_db": 0.0
+  },
+  {
+   "t": 559.424,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 15,
+   "gain_db": -9.0
+  },
+  {
+   "t": 566.664,
+   "label": "swish x0.71",
+   "_g": 0.708,
+   "role": "whoosh",
+   "id": 11,
+   "gain_db": -7.0
+  },
+  {
+   "t": 570.504,
+   "label": "whoosh",
+   "_g": 1.0,
+   "role": "whoosh",
+   "id": 1,
+   "gain_db": -4.0
+  },
+  {
+   "t": 574.864,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 5,
+   "gain_db": -9.0
+  },
+  {
+   "t": 575.464,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 36,
+   "gain_db": 0.0
+  },
+  {
+   "t": 577.304,
+   "label": "buzz x0.63",
+   "_g": 0.631,
+   "role": "error",
+   "id": 18,
+   "gain_db": -17.0
+  },
+  {
+   "t": 589.304,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 20,
+   "gain_db": 0.0
+  },
+  {
+   "t": 590.424,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 9,
+   "gain_db": 0.0
+  },
+  {
+   "t": 591.384,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 22,
+   "gain_db": -13.0,
+   "highpass": 140
+  },
+  {
+   "t": 591.984,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 15,
+   "gain_db": -18.0
+  },
+  {
+   "t": 592.584,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 32,
+   "gain_db": 0.0
+  },
+  {
+   "t": 594.104,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 36,
+   "gain_db": 0.0
+  },
+  {
+   "t": 598.064,
+   "label": "whoosh x0.56",
+   "_g": 0.562,
+   "role": "whoosh",
+   "id": 1,
+   "gain_db": -9.0
+  },
+  {
+   "t": 601.784,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 19,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 604.024,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 22,
+   "gain_db": -12.0,
+   "highpass": 140
+  },
+  {
+   "t": 605.624,
+   "label": "pop x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 8,
+   "gain_db": -1.0
+  },
+  {
+   "t": 609.904,
+   "label": "ding",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 38,
+   "gain_db": 0.0
+  }
+ ],
+ "_draft": {
+  "source": "/home/user/youtube/mcdonalds-explainer/audio/sfx_events.json",
+  "events": 205,
+  "thinned": 0,
+  "thinned_by_kind": {},
+  "fused": 0,
+  "routed": {
+   "whoosh": 35,
+   "pop": 29,
+   "print": 33,
+   "swish": 9,
+   "buzz": 9,
+   "stamp": 31,
+   "hit": 5,
+   "ding": 5,
+   "tick": 36,
+   "rise": 2,
+   "coin": 11
+  },
+  "unmapped": {},
+  "sync": {
+   "verdict": "ok",
+   "total": 5,
+   "matched": 5,
+   "median_offset_s": -0.047,
+   "within_tol": 1.0,
+   "within_after_shift": 1.0,
+   "quarters": [],
+   "drift": false
+  },
+  "stems": null,
+  "voice": null,
+  "retimed": null,
+  "baked": {
+   "share": 0.18,
+   "chance": 0.13,
+   "at_db": 10.43,
+   "shifted_db": 7.74,
+   "quiet": 0.02
+  },
+  "baked_strong": false,
+  "keep_audio_decision": null,
+  "declared": 205,
+  "voiced": 205,
+  "clamped_quiet": 0,
+  "layer_lufs": null,
+  "base_kind": null,
+  "screen_rec": false,
+  "music_ref": [
+   "/home/user/youtube/mcdonalds-explainer/output/stems/music.flac"
+  ],
+  "reference_layer": [],
+  "typing_runs": [],
+  "first_event_t": 0.9,
+  "time_map": null,
+  "unlisted_synth_onsets": [],
+  "kinds_user": {
+   "pop": {
+    "ids": [
+     8,
+     10,
+     20,
+     9
+    ],
+    "role": "paper"
+   },
+   "print": {
+    "ids": [
+     36,
+     32
+    ],
+    "role": "paper"
+   },
+   "hit": {
+    "ids": [
+     39,
+     37
+    ],
+    "role": "hit"
+   },
+   "tick": {
+    "ids": [
+     33,
+     20,
+     9,
+     10
+    ],
+    "role": "paper"
+   },
+   "swish": {
+    "ids": [
+     11,
+     17,
+     24,
+     21
+    ],
+    "role": "whoosh"
+   },
+   "whoosh": {
+    "ids": [
+     15,
+     1,
+     5
+    ],
+    "role": "whoosh"
+   },
+   "stamp": {
+    "ids": [
+     22,
+     19
+    ],
+    "role": "hit"
+   },
+   "coin": {
+    "ids": [
+     7,
+     14,
+     26
+    ],
+    "role": "coin"
+   },
+   "sparkle": {
+    "ids": [
+     29
+    ],
+    "role": "chime"
+   },
+   "buzz": {
+    "ids": [
+     18,
+     27
+    ],
+    "role": "error"
+   },
+   "rise": {
+    "ids": [
+     12,
+     30
+    ],
+    "role": "riser"
+   },
+   "boom": {
+    "ids": [
+     23,
+     34,
+     28,
+     6
+    ],
+    "role": "hit"
+   },
+   "ding": {
+    "ids": [
+     38,
+     35
+    ],
+    "role": "coin"
+   }
+  }
+ }
+}
