@@ -1,0 +1,1168 @@
+1
+00:00:00,800 --> 00:00:02,400
+You pull up to a McDonald’s,
+
+2
+00:00:02,400 --> 00:00:04,800
+order a burger, and get a receipt.
+
+3
+00:00:04,800 --> 00:00:07,640
+But there’s another bill attached to that restaurant.
+
+4
+00:00:07,640 --> 00:00:09,480
+You don’t see it at the drive-thru.
+
+5
+00:00:09,480 --> 00:00:11,840
+The person who runs the McDonald’s does.
+
+6
+00:00:11,840 --> 00:00:13,160
+It’s for rent.
+
+7
+00:00:13,160 --> 00:00:15,520
+And in a conventional McDonald’s franchise,
+
+8
+00:00:15,520 --> 00:00:17,960
+the company collecting that rent is McDonald’s
+
+9
+00:00:17,960 --> 00:00:18,880
+itself.
+
+10
+00:00:18,880 --> 00:00:21,200
+The same company that gives the operator permission
+
+11
+00:00:21,200 --> 00:00:23,520
+to put the Golden Arches on the building can
+
+12
+00:00:23,520 --> 00:00:26,400
+also be the company that lets them use the building.
+
+13
+00:00:26,400 --> 00:00:30,000
+In 2025, McDonald’s reported more than ten billion
+
+14
+00:00:30,000 --> 00:00:32,960
+dollars in rent revenue from franchised restaurants.
+
+15
+00:00:32,960 --> 00:00:34,960
+That was more than it reported in franchise
+
+16
+00:00:34,960 --> 00:00:36,080
+royalties.
+
+17
+00:00:36,080 --> 00:00:38,880
+So here’s the question: If McDonald’s can already
+
+18
+00:00:38,880 --> 00:00:41,440
+get paid for letting someone use its name,
+
+19
+00:00:41,440 --> 00:00:43,240
+why does it want to control the address,
+
+20
+00:00:43,240 --> 00:00:43,930
+too?
+
+21
+00:00:44,941 --> 00:00:47,581
+Last time, we followed a grocery purchase into
+
+22
+00:00:47,581 --> 00:00:49,901
+a deal between an airline and a credit card
+
+23
+00:00:49,901 --> 00:00:50,861
+company.
+
+24
+00:00:50,861 --> 00:00:53,381
+This time, we’re following a burger order into
+
+25
+00:00:53,381 --> 00:00:54,471
+a lease.
+
+26
+00:00:54,541 --> 00:00:57,021
+From the drive-thru, one McDonald’s looks a
+
+27
+00:00:57,021 --> 00:00:58,221
+lot like another.
+
+28
+00:00:58,221 --> 00:00:59,741
+You see the same arches.
+
+29
+00:00:59,741 --> 00:01:01,271
+You know what a Big Mac is.
+
+30
+00:01:01,421 --> 00:01:03,861
+You don’t usually stop to ask who runs that
+
+31
+00:01:03,861 --> 00:01:05,181
+particular restaurant.
+
+32
+00:01:05,181 --> 00:01:07,021
+But that’s the first thing you need to know
+
+33
+00:01:07,021 --> 00:01:08,551
+to make sense of the rent.
+
+34
+00:01:08,781 --> 00:01:11,181
+McDonald’s Corporation runs some restaurants
+
+35
+00:01:11,181 --> 00:01:11,991
+itself.
+
+36
+00:01:12,141 --> 00:01:14,541
+Most are run by franchisees.
+
+37
+00:01:14,541 --> 00:01:17,221
+A franchisee is an independent operator who
+
+38
+00:01:17,221 --> 00:01:19,101
+gets the right to run a restaurant under the
+
+39
+00:01:19,101 --> 00:01:21,981
+McDonald’s name, subject to the terms of a franchise
+
+40
+00:01:21,981 --> 00:01:22,861
+agreement.
+
+41
+00:01:22,861 --> 00:01:25,271
+The name above the door tells you the brand.
+
+42
+00:01:25,341 --> 00:01:27,461
+It doesn’t necessarily tell you who’s running
+
+43
+00:01:27,461 --> 00:01:28,941
+the business inside.
+
+44
+00:01:28,941 --> 00:01:31,221
+And for a conventional McDonald’s franchise,
+
+45
+00:01:31,221 --> 00:01:34,261
+there are two separate things the operator needs:
+
+46
+00:01:34,261 --> 00:01:35,821
+permission to run a McDonald’s,
+
+47
+00:01:35,821 --> 00:01:37,511
+and a place to run it.
+
+48
+00:01:37,741 --> 00:01:39,661
+Let’s start with what happens when you pay for
+
+49
+00:01:39,661 --> 00:01:40,551
+lunch.
+
+50
+00:01:41,568 --> 00:01:44,288
+Imagine you buy lunch from a conventional McDonald’s
+
+51
+00:01:44,288 --> 00:01:45,368
+franchise.
+
+52
+00:01:45,368 --> 00:01:48,208
+For the operator, that order is a sale.
+
+53
+00:01:48,208 --> 00:01:49,728
+Out of the restaurant’s sales,
+
+54
+00:01:49,728 --> 00:01:51,848
+the operator has to cover the costs of keeping
+
+55
+00:01:51,848 --> 00:01:53,008
+the place running.
+
+56
+00:01:53,008 --> 00:01:54,848
+Think ingredients, wages,
+
+57
+00:01:54,848 --> 00:01:56,528
+utilities, and equipment.
+
+58
+00:01:56,528 --> 00:01:58,928
+And then there’s what the operator owes McDonald’s
+
+59
+00:01:58,928 --> 00:02:00,608
+under the franchise agreement.
+
+60
+00:02:00,608 --> 00:02:03,408
+That agreement generally comes with two ongoing
+
+61
+00:02:03,408 --> 00:02:05,968
+payments: a royalty and rent.
+
+62
+00:02:05,968 --> 00:02:08,208
+The royalty is what the operator pays under
+
+63
+00:02:08,208 --> 00:02:11,168
+the license to run the business as a McDonald’s.
+
+64
+00:02:11,168 --> 00:02:13,488
+The rent is what the operator pays to use the
+
+65
+00:02:13,488 --> 00:02:14,808
+restaurant property.
+
+66
+00:02:14,808 --> 00:02:16,168
+They’re separate charges,
+
+67
+00:02:16,168 --> 00:02:18,128
+even though both can be tied to the restaurant’s
+
+68
+00:02:18,128 --> 00:02:19,168
+sales.
+
+69
+00:02:19,168 --> 00:02:21,168
+That distinction matters when you hear a number
+
+70
+00:02:21,168 --> 00:02:24,208
+like “McDonald’s sales.” If you buy lunch at
+
+71
+00:02:24,208 --> 00:02:26,128
+a restaurant the corporation runs,
+
+72
+00:02:26,128 --> 00:02:28,728
+the sale goes into the corporation’s revenue.
+
+73
+00:02:28,728 --> 00:02:30,368
+At a franchised restaurant,
+
+74
+00:02:30,368 --> 00:02:32,888
+your order is the franchisee’s sale.
+
+75
+00:02:32,888 --> 00:02:35,448
+McDonald’s Corporation records the fees it earns
+
+76
+00:02:35,448 --> 00:02:37,808
+from that business, not the entire price of
+
+77
+00:02:37,808 --> 00:02:40,408
+your lunch as its own restaurant sales.
+
+78
+00:02:40,408 --> 00:02:42,528
+So there’s no line on your receipt that says
+
+79
+00:02:42,528 --> 00:02:45,168
+“rent.” And McDonald’s isn’t collecting a second
+
+80
+00:02:45,168 --> 00:02:46,848
+charge from you at the window.
+
+81
+00:02:46,848 --> 00:02:49,168
+Your lunch goes into the restaurant’s sales,
+
+82
+00:02:49,168 --> 00:02:51,328
+and those sales matter to a separate agreement
+
+83
+00:02:51,328 --> 00:02:52,768
+you never see.
+
+84
+00:02:52,768 --> 00:02:55,808
+Now imagine you’re the one signing that agreement.
+
+85
+00:02:55,808 --> 00:02:58,298
+What, exactly, is McDonald’s giving you?
+
+86
+00:02:59,302 --> 00:03:01,542
+Say you want to open a restaurant on a busy
+
+87
+00:03:01,542 --> 00:03:02,742
+stretch of road.
+
+88
+00:03:02,742 --> 00:03:04,622
+You need a place people can get to,
+
+89
+00:03:04,622 --> 00:03:07,382
+room for a kitchen, and, if you want a drive-thru,
+
+90
+00:03:07,382 --> 00:03:09,742
+enough space for cars to line up without blocking
+
+91
+00:03:09,742 --> 00:03:10,902
+the entrance.
+
+92
+00:03:10,902 --> 00:03:13,302
+Finding the right spot is a different job from
+
+93
+00:03:13,302 --> 00:03:15,182
+selling burgers once you’re there.
+
+94
+00:03:15,182 --> 00:03:16,822
+In a conventional franchise,
+
+95
+00:03:16,822 --> 00:03:19,702
+McDonald’s generally owns or secures a long-term
+
+96
+00:03:19,702 --> 00:03:21,502
+lease on the restaurant property.
+
+97
+00:03:21,502 --> 00:03:23,862
+The franchisee typically pays for things like
+
+98
+00:03:23,862 --> 00:03:25,542
+kitchen equipment, signs,
+
+99
+00:03:25,542 --> 00:03:27,062
+seating, and décor.
+
+100
+00:03:27,062 --> 00:03:28,822
+One side secures the site.
+
+101
+00:03:28,822 --> 00:03:31,062
+The other invests in outfitting the restaurant
+
+102
+00:03:31,062 --> 00:03:32,462
+and runs the business.
+
+103
+00:03:32,462 --> 00:03:34,422
+But here’s the part that gets lost when people
+
+104
+00:03:34,422 --> 00:03:37,622
+say McDonald’s owns the land under its restaurants:
+
+105
+00:03:37,622 --> 00:03:40,822
+it doesn’t have to own the land to charge rent.
+
+106
+00:03:40,822 --> 00:03:42,382
+Picture two locations.
+
+107
+00:03:42,382 --> 00:03:44,902
+At the first, McDonald’s owns the property and
+
+108
+00:03:44,902 --> 00:03:46,502
+leases it to the operator.
+
+109
+00:03:46,502 --> 00:03:49,142
+At the second, someone else owns the land.
+
+110
+00:03:49,142 --> 00:03:51,982
+McDonald’s leases the site from that owner and,
+
+111
+00:03:51,982 --> 00:03:53,302
+under a separate agreement,
+
+112
+00:03:53,302 --> 00:03:56,022
+charges the franchisee rent for using the restaurant
+
+113
+00:03:56,022 --> 00:03:56,902
+property.
+
+114
+00:03:56,902 --> 00:03:59,622
+McDonald’s can be paying rent on a site and
+
+115
+00:03:59,622 --> 00:04:02,422
+earning rent from the operator at the same time.
+
+116
+00:04:02,422 --> 00:04:04,582
+From the parking lot, the two restaurants might
+
+117
+00:04:04,582 --> 00:04:05,595
+look identical.
+
+118
+00:04:05,595 --> 00:04:08,422
+But on paper, the property deals are different.
+
+119
+00:04:08,422 --> 00:04:11,062
+At one site, McDonald’s has money invested in
+
+120
+00:04:11,062 --> 00:04:12,289
+property it owns.
+
+121
+00:04:12,289 --> 00:04:14,742
+At the other, it has a lease obligation to someone
+
+122
+00:04:14,742 --> 00:04:15,542
+else.
+
+123
+00:04:15,542 --> 00:04:18,022
+In both cases, though, McDonald’s didn’t just
+
+124
+00:04:18,022 --> 00:04:20,529
+give an operator permission to use its name.
+
+125
+00:04:20,529 --> 00:04:23,072
+It secured the location where that name would
+
+126
+00:04:23,142 --> 00:04:23,569
+go.
+
+127
+00:04:23,569 --> 00:04:25,742
+And that brings us to the most interesting clause
+
+128
+00:04:25,742 --> 00:04:28,475
+on the bill: the rent can move with sales,
+
+129
+00:04:28,475 --> 00:04:30,592
+but it can also have a floor.
+
+130
+00:04:31,613 --> 00:04:33,623
+Think about rent on an apartment.
+
+131
+00:04:33,773 --> 00:04:36,013
+Your landlord generally doesn’t get more money
+
+132
+00:04:36,013 --> 00:04:38,493
+just because you had a great month at work.
+
+133
+00:04:38,493 --> 00:04:40,813
+A conventional McDonald’s franchise can work
+
+134
+00:04:40,813 --> 00:04:41,613
+differently.
+
+135
+00:04:41,613 --> 00:04:44,333
+McDonald’s says these agreements generally provide
+
+136
+00:04:44,333 --> 00:04:46,733
+for rent and royalties based on a percentage
+
+137
+00:04:46,733 --> 00:04:49,293
+of sales, with minimum rent payments.
+
+138
+00:04:49,293 --> 00:04:51,453
+Here’s an example with made-up numbers.
+
+139
+00:04:51,453 --> 00:04:53,893
+This is not a McDonald’s quote or an estimate
+
+140
+00:04:53,893 --> 00:04:56,333
+of what a franchisee actually pays.
+
+141
+00:04:56,333 --> 00:04:58,573
+Say a restaurant agreement calls for rent equal
+
+142
+00:04:58,573 --> 00:05:00,693
+to ten percent of monthly sales,
+
+143
+00:05:00,693 --> 00:05:03,053
+with a minimum of five thousand dollars.
+
+144
+00:05:03,053 --> 00:05:05,240
+If the restaurant sells eighty thousand dollars’
+
+145
+00:05:05,240 --> 00:05:06,653
+worth of food that month,
+
+146
+00:05:06,653 --> 00:05:09,133
+ten percent comes to eight thousand dollars.
+
+147
+00:05:09,133 --> 00:05:10,333
+That’s above the minimum,
+
+148
+00:05:10,333 --> 00:05:13,093
+so in our example the rent is eight thousand.
+
+149
+00:05:13,093 --> 00:05:16,013
+But suppose sales fall to forty thousand dollars.
+
+150
+00:05:16,013 --> 00:05:18,093
+Ten percent comes to four thousand.
+
+151
+00:05:18,093 --> 00:05:20,613
+The lease has a five-thousand-dollar floor,
+
+152
+00:05:20,613 --> 00:05:23,293
+so the operator still owes five thousand.
+
+153
+00:05:23,293 --> 00:05:25,693
+That’s one made-up rent bill in two different
+
+154
+00:05:25,693 --> 00:05:26,333
+months.
+
+155
+00:05:26,333 --> 00:05:28,040
+It doesn’t include royalties,
+
+156
+00:05:28,040 --> 00:05:30,733
+wages, food, or any of the other costs the operator
+
+157
+00:05:30,733 --> 00:05:31,653
+has to cover.
+
+158
+00:05:31,653 --> 00:05:34,333
+But it shows why the rent structure matters.
+
+159
+00:05:34,333 --> 00:05:36,453
+In the stronger month, the landlord can get
+
+160
+00:05:36,453 --> 00:05:37,333
+more rent.
+
+161
+00:05:37,333 --> 00:05:39,853
+In the weaker month, the minimum sets a limit
+
+162
+00:05:39,853 --> 00:05:41,893
+on how far that bill falls.
+
+163
+00:05:41,893 --> 00:05:44,533
+And because the calculation is based on sales,
+
+164
+00:05:44,533 --> 00:05:46,653
+not what’s left over after expenses,
+
+165
+00:05:46,653 --> 00:05:48,973
+a restaurant can owe rent even in a month when
+
+166
+00:05:48,973 --> 00:05:50,653
+it doesn’t make a profit.
+
+167
+00:05:50,653 --> 00:05:53,453
+That doesn’t make the deal risk-free for McDonald’s.
+
+168
+00:05:53,453 --> 00:05:56,173
+A minimum is an amount the operator owes,
+
+169
+00:05:56,173 --> 00:05:58,613
+not a guarantee that the operator can pay it.
+
+170
+00:05:58,613 --> 00:06:00,493
+And if McDonald’s is leasing the property from
+
+171
+00:06:00,493 --> 00:06:03,293
+somebody else, its own lease doesn’t disappear
+
+172
+00:06:03,293 --> 00:06:05,133
+just because fewer customers came through the
+
+173
+00:06:05,133 --> 00:06:06,173
+drive-thru.
+
+174
+00:06:06,173 --> 00:06:08,413
+The two sides want the same thing:
+
+175
+00:06:08,413 --> 00:06:09,733
+a busy restaurant.
+
+176
+00:06:09,733 --> 00:06:11,773
+They just have different bills to pay when it
+
+177
+00:06:11,773 --> 00:06:12,823
+isn’t busy.
+
+178
+00:06:13,824 --> 00:06:16,144
+Now let’s see what those individual arrangements
+
+179
+00:06:16,144 --> 00:06:17,034
+add up to.
+
+180
+00:06:17,344 --> 00:06:19,744
+In its 2025 annual report,
+
+181
+00:06:19,744 --> 00:06:21,824
+McDonald’s breaks out the revenue it earned
+
+182
+00:06:21,824 --> 00:06:23,464
+from franchised restaurants.
+
+183
+00:06:23,464 --> 00:06:25,434
+There are three lines worth looking at.
+
+184
+00:06:25,584 --> 00:06:28,984
+Rent: about ten point four billion dollars.
+
+185
+00:06:28,984 --> 00:06:31,784
+Royalties: about six billion dollars.
+
+186
+00:06:31,784 --> 00:06:34,864
+Initial fees: eighty-eight million dollars.
+
+187
+00:06:34,864 --> 00:06:37,104
+Add those together and you get roughly sixteen
+
+188
+00:06:37,104 --> 00:06:39,904
+and a half billion dollars in revenue from franchised
+
+189
+00:06:39,904 --> 00:06:40,864
+restaurants.
+
+190
+00:06:40,864 --> 00:06:44,024
+Rent was about sixty-three percent of that total.
+
+191
+00:06:44,024 --> 00:06:46,394
+In other words, for every dollar McDonald’s
+
+192
+00:06:46,424 --> 00:06:48,704
+reported in that franchise revenue category,
+
+193
+00:06:48,704 --> 00:06:51,424
+about sixty-three cents came from rent.
+
+194
+00:06:51,424 --> 00:06:53,744
+That’s not sixty-three cents out of every dollar
+
+195
+00:06:53,744 --> 00:06:54,984
+you spend on lunch.
+
+196
+00:06:54,984 --> 00:06:57,424
+It’s not sixty-three percent of all McDonald’s
+
+197
+00:06:57,424 --> 00:06:58,504
+corporate revenue.
+
+198
+00:06:58,504 --> 00:07:00,904
+And it’s definitely not ten billion dollars
+
+199
+00:07:00,904 --> 00:07:01,864
+of profit.
+
+200
+00:07:01,864 --> 00:07:04,384
+The rent line shows revenue before accounting
+
+201
+00:07:04,384 --> 00:07:06,384
+for the costs McDonald’s bears,
+
+202
+00:07:06,384 --> 00:07:08,784
+including its own rent at leased sites.
+
+203
+00:07:08,784 --> 00:07:11,104
+Still, look at those three lines again.
+
+204
+00:07:11,104 --> 00:07:13,424
+If you guessed that the biggest check a franchise
+
+205
+00:07:13,424 --> 00:07:15,824
+business gets must be for the right to use the
+
+206
+00:07:15,824 --> 00:07:18,224
+name, the annual report gives you a different
+
+207
+00:07:18,224 --> 00:07:18,944
+answer.
+
+208
+00:07:18,944 --> 00:07:22,304
+In 2025, the rent line was bigger than the royalty
+
+209
+00:07:22,304 --> 00:07:25,024
+line by more than four billion dollars.
+
+210
+00:07:25,024 --> 00:07:26,704
+But the rent number only tells you what the
+
+211
+00:07:26,704 --> 00:07:28,344
+company earned in a year.
+
+212
+00:07:28,344 --> 00:07:30,624
+To understand why McDonald’s wants the address
+
+213
+00:07:30,624 --> 00:07:33,131
+in the first place, skip ahead to the end of
+
+214
+00:07:33,131 --> 00:07:34,634
+the franchise agreement.
+
+215
+00:07:35,633 --> 00:07:38,393
+Imagine an operator has run the same McDonald’s
+
+216
+00:07:38,393 --> 00:07:39,833
+for twenty years.
+
+217
+00:07:39,833 --> 00:07:41,593
+The customers know the turnoff.
+
+218
+00:07:41,593 --> 00:07:43,473
+They know which lane to get into.
+
+219
+00:07:43,473 --> 00:07:45,483
+Some of them have been going to that particular
+
+220
+00:07:45,513 --> 00:07:47,313
+restaurant since they were kids.
+
+221
+00:07:47,313 --> 00:07:49,553
+Now the franchise term ends.
+
+222
+00:07:49,553 --> 00:07:51,193
+What happens to the restaurant?
+
+223
+00:07:51,193 --> 00:07:53,153
+Under the conventional arrangement McDonald’s
+
+224
+00:07:53,153 --> 00:07:55,153
+describes in its annual report,
+
+225
+00:07:55,153 --> 00:07:57,233
+the company keeps control of the underlying
+
+226
+00:07:57,233 --> 00:07:59,873
+property at the end of the twenty-year term.
+
+227
+00:07:59,873 --> 00:08:02,353
+It can make a new agreement with the same operator,
+
+228
+00:08:02,353 --> 00:08:03,593
+bring in a different one,
+
+229
+00:08:03,593 --> 00:08:05,233
+or close the restaurant.
+
+230
+00:08:05,233 --> 00:08:07,713
+That means a change in who runs the restaurant
+
+231
+00:08:07,713 --> 00:08:09,873
+doesn’t automatically have to mean a change
+
+232
+00:08:09,873 --> 00:08:11,233
+in where it is.
+
+233
+00:08:11,233 --> 00:08:13,473
+If the site still makes sense and McDonald’s
+
+234
+00:08:13,473 --> 00:08:14,993
+puts another operator there,
+
+235
+00:08:14,993 --> 00:08:17,553
+a customer can come back to the same drive-thru
+
+236
+00:08:17,553 --> 00:08:19,313
+even though the business behind the counter
+
+237
+00:08:19,313 --> 00:08:20,803
+has changed hands.
+
+238
+00:08:20,833 --> 00:08:22,283
+Now flip that around.
+
+239
+00:08:22,353 --> 00:08:24,833
+Imagine McDonald’s licensed the name but had
+
+240
+00:08:24,833 --> 00:08:26,593
+no control of the property.
+
+241
+00:08:26,593 --> 00:08:28,633
+If a franchise relationship ended,
+
+242
+00:08:28,633 --> 00:08:30,233
+getting a new operator wouldn’t,
+
+243
+00:08:30,233 --> 00:08:32,593
+by itself, give McDonald’s the right to keep
+
+244
+00:08:32,593 --> 00:08:34,763
+serving customers at the same address.
+
+245
+00:08:34,833 --> 00:08:36,913
+It would have to secure the site separately
+
+246
+00:08:36,913 --> 00:08:38,283
+or find another one.
+
+247
+00:08:38,433 --> 00:08:40,913
+That’s what the property arrangement buys McDonald’s
+
+248
+00:08:40,913 --> 00:08:44,193
+beyond rent: the option to keep a location even
+
+249
+00:08:44,193 --> 00:08:46,153
+when it doesn’t keep the operator.
+
+250
+00:08:46,153 --> 00:08:48,313
+And if the location no longer makes sense,
+
+251
+00:08:48,313 --> 00:08:50,513
+the company can decide not to keep a restaurant
+
+252
+00:08:50,513 --> 00:08:51,673
+there at all.
+
+253
+00:08:51,673 --> 00:08:53,393
+One important distinction:
+
+254
+00:08:53,393 --> 00:08:55,953
+not every McDonald’s is on this deal.
+
+255
+00:08:55,953 --> 00:08:58,113
+There are company-operated stores and other
+
+256
+00:08:58,113 --> 00:09:00,633
+kinds of franchise and licensing arrangements.
+
+257
+00:09:00,633 --> 00:09:02,913
+The lease-and-license setup we’ve been following
+
+258
+00:09:02,913 --> 00:09:05,193
+is the conventional franchise model,
+
+259
+00:09:05,193 --> 00:09:08,203
+not a description of every McDonald’s worldwide.
+
+260
+00:09:09,224 --> 00:09:11,634
+So, does McDonald’s charge rent?
+
+261
+00:09:11,864 --> 00:09:12,664
+Yes.
+
+262
+00:09:12,664 --> 00:09:14,704
+In its conventional franchise model,
+
+263
+00:09:14,704 --> 00:09:16,744
+McDonald’s can give an operator the right to
+
+264
+00:09:16,744 --> 00:09:18,984
+run the restaurant and lease them the place
+
+265
+00:09:18,984 --> 00:09:19,714
+to run it.
+
+266
+00:09:19,864 --> 00:09:21,984
+The next time you pull up to a drive-thru,
+
+267
+00:09:21,984 --> 00:09:23,784
+look past the menu for a second.
+
+268
+00:09:23,784 --> 00:09:25,394
+Look at where the entrance is.
+
+269
+00:09:25,544 --> 00:09:27,544
+Notice how you get from the main road to the
+
+270
+00:09:27,544 --> 00:09:28,424
+window.
+
+271
+00:09:28,424 --> 00:09:30,744
+Then ask yourself: if that McDonald’s moved
+
+272
+00:09:30,744 --> 00:09:33,714
+a mile away, would you still go to it as often?
+
+273
+00:09:33,944 --> 00:09:36,664
+That’s why “McDonald’s is secretly a real estate
+
+274
+00:09:36,664 --> 00:09:38,914
+company” doesn’t quite get it right.
+
+275
+00:09:39,064 --> 00:09:41,464
+The location is valuable because people come
+
+276
+00:09:41,464 --> 00:09:42,664
+there for lunch.
+
+277
+00:09:42,664 --> 00:09:45,064
+And if a location keeps bringing people in,
+
+278
+00:09:45,064 --> 00:09:47,224
+McDonald’s has a reason to hold on to it even
+
+279
+00:09:47,224 --> 00:09:48,994
+after one operator is done.
+
+280
+00:09:49,144 --> 00:09:51,624
+The burger business and the property deal work
+
+281
+00:09:51,624 --> 00:09:52,584
+together.
+
+282
+00:09:52,584 --> 00:09:53,944
+You paid for lunch.
+
+283
+00:09:53,944 --> 00:09:56,264
+The franchisee paid for the right to sell it
+
+284
+00:09:56,264 --> 00:09:58,664
+under those arches, at that address.
+
+285
+00:09:58,664 --> 00:10:00,344
+If you were opening a restaurant,
+
+286
+00:10:00,344 --> 00:10:01,784
+which would you rather have:
+
+287
+00:10:01,784 --> 00:10:03,704
+a name everyone recognizes,
+
+288
+00:10:03,704 --> 00:10:05,624
+or the best spot in town?
+
+289
+00:10:05,624 --> 00:10:07,984
+Tell me which one you’d pick and why.
+
+290
+00:10:07,984 --> 00:10:09,874
+This is The Business Receipt.
+
+291
+00:10:09,904 --> 00:10:12,144
+Subscribe for more stories about the deals you
+
+292
+00:10:12,144 --> 00:10:13,874
+don’t see on the receipt.
+

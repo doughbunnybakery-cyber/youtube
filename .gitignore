@@ -10,3 +10,8 @@ airlines-explainer/audio/*.wav
 airlines-explainer/output/.*
 airlines-explainer/output/airlines_draft.mp4
 airlines-explainer/output/shorts/.*
+# mcdonalds-explainer: regenerated locally (make_music.py, build_timeline.py, render.js, make_base.py)
+mcdonalds-explainer/audio/*.wav
+mcdonalds-explainer/audio/.*
+mcdonalds-explainer/output/.*
+mcdonalds-explainer/output/mcdonalds_draft.mp4

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Thumbnail — McDONALD’S EMPIRE</title>
+<link rel="stylesheet" href="kit16.css"><link rel="stylesheet" href="mcd.css">
+<!-- One idea: a plain, unbranded restaurant with a big RENT bill slapped on it, and the title. No logos, no arches,
+     no figures. Rendered at 1920x1080 and scaled to 1280x720. -->
+<style>
+  #mat { background-size: 400px 400px, 400px 400px, 80px 80px, 80px 80px, 100% 100%; }
+  .t1 { position: absolute; left: 70px; top: 500px; font: 900 160px/.9 "Fraunces", serif; color: #F7E8C6; letter-spacing: -7px;
+    text-shadow: 0 18px 36px rgba(0,0,0,.6); white-space: nowrap; }
+  .t1 span { color: #FFC24B; text-shadow: 0 0 70px rgba(255,194,75,.35), 0 18px 36px rgba(0,0,0,.6); }
+  .note { position: absolute; font: 700 112px/1 "Caveat", cursive; color: #F7E8C6; white-space: nowrap; text-shadow: 0 6px 16px rgba(0,0,0,.6); }
+  .note b { color: #FF5A4E; }
+</style></head>
+<body><div id="frame"><div id="mat"></div>
+  <div class="abs" style="left:900px;top:-100px;width:1200px;height:1000px;background:radial-gradient(closest-side,rgba(255,194,75,.2),transparent)"></div>
+  <div class="abs" id="bld" style="left:1110px;top:260px;filter:drop-shadow(0 30px 30px rgba(0,0,0,.5))"></div>
+  <!-- the bill, slapped across the building -->
+  <div class="abs" style="left:1300px;top:500px;transform:rotate(-8deg)">
+    <div class="rcpt" style="width:470px;padding:26px 36px"><div class="hd" style="text-align:center">BILL #2</div>
+      <div style="border-top:3px dashed #D9D0BE;margin:14px 0 6px"></div>
+      <div class="mono" style="font-size:34px;font-weight:800">TO: THE OPERATOR</div>
+      <div style="font:900 120px/1 Fraunces,serif;color:#C8372C;margin-top:10px;letter-spacing:-2px">RENT</div></div></div>
+  <div class="note" style="left:80px;top:250px;transform:rotate(-3deg)">they charge <b>rent?</b></div>
+  <div class="t1">McDONALD’S<br><span>EMPIRE</span></div>
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 45% 46%, transparent 52%, rgba(5,8,14,.62) 100%)"></div>
+</div>
+<script src="mcd_art.js"></script>
+<script>document.getElementById("bld").innerHTML = ART.building(800);</script>
+</body></html>

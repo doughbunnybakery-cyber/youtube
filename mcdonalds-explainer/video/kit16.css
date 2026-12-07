@@ -1,0 +1,40 @@
+/* 16:9 version of the Shorts' look, matching Short 01's receipt world (see kit.js):
+   dark grid mat, ivory receipt paper, Fraunces numbers, Caveat handwriting, JetBrains Mono receipts. */
+@font-face { font-family: "Fraunces"; font-weight: 900; src: url(fonts/fraunces-latin-900-normal.woff2) format("woff2"); }
+@font-face { font-family: "Fraunces"; font-weight: 600; src: url(fonts/fraunces-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: "Caveat"; font-weight: 700; src: url(fonts/caveat-latin-700-normal.woff2) format("woff2"); }
+:root {
+  --mat: #1F2B40; --mat-2: #2A3A55; --line: rgba(220, 232, 255, .07); --line-2: rgba(220, 232, 255, .14);
+  --paper: #FFFDF7; --ink: #23262D; --ink-soft: #7B7F88;
+  --cream: #F7E8C6; --green: #45C486; --red: #FF6A5C; --amber: #FFC24B; --stamp: #E0473F;
+}
+html, body { margin: 0; background: #0c1018; }
+#frame { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: var(--mat); }
+#world { position: absolute; left: 0; top: 0; width: 10px; height: 10px; transform-origin: 0 0; }
+#mat { position: absolute; inset: 0;
+  background-image:
+    linear-gradient(0deg, var(--line-2) 3px, transparent 3px),
+    linear-gradient(90deg, var(--line-2) 3px, transparent 3px),
+    linear-gradient(0deg, var(--line) 2px, transparent 2px),
+    linear-gradient(90deg, var(--line) 2px, transparent 2px),
+    radial-gradient(ellipse at 40% 35%, var(--mat-2), var(--mat) 70%); }
+#lamp, #grain, #vig { position: absolute; inset: 0; pointer-events: none; }
+#lamp { mix-blend-mode: soft-light; }
+#grain { opacity: .16; mix-blend-mode: overlay; }
+#vig { background: radial-gradient(ellipse at 50% 46%, transparent 55%, rgba(5, 8, 14, .55) 100%); }
+.abs { position: absolute; }
+/* shared type */
+.huge { font: 900 260px/1 "Fraunces", serif; color: var(--cream); letter-spacing: -6px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.big { font: 900 120px/1 "Fraunces", serif; color: var(--cream); letter-spacing: -2px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.hand { font: 700 76px/1.05 "Caveat", cursive; color: var(--cream); white-space: nowrap; }
+.mono { font: 500 40px "JetBrains Mono", monospace; color: var(--ink); white-space: nowrap; }
+.stamp { font: 900 140px/1 "Fraunces", serif; color: var(--stamp); letter-spacing: 2px; white-space: nowrap;
+  padding: 24px 46px 32px; border: 14px solid var(--stamp); border-radius: 28px; }
+.tag { display: flex; align-items: center; gap: 22px; padding: 26px 46px 30px; border-radius: 26px;
+  font: 900 96px/1 "Fraunces", serif; white-space: nowrap; box-shadow: 0 16px 30px rgba(0, 0, 0, .35); }
+.tag.yes { background: var(--green); color: #0F2E1F; } .tag.no { background: var(--red); color: #3A0E0A; }
+.paper { background: var(--paper); color: var(--ink); border-radius: 10px; box-shadow: 0 18px 28px rgba(0, 0, 0, .35); }
+.label { font: 700 30px "JetBrains Mono", monospace; letter-spacing: 3px; color: var(--ink-soft); white-space: nowrap; }
+.chip { font: 800 34px "JetBrains Mono", monospace; letter-spacing: 4px; color: #1F2B40; background: var(--amber); padding: 10px 22px; border-radius: 10px; white-space: nowrap; }
+.src { font: 600 32px "JetBrains Mono", monospace; color: rgba(247, 232, 198, .6); white-space: nowrap; }
+.green { color: var(--green); } .red { color: var(--red); } .amber { color: var(--amber); }
