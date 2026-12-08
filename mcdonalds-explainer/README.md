@@ -83,6 +83,28 @@ restaurants.
 - Levels: whooshes −4 dB, buzzers −8 dB, stamps/thuds −5 dB with a 140 Hz high-pass; 11 cues that sat on top of a word were lowered a further 2–9 dB after the critique pass.
 - Final mix: `--voice-safe`, −14.7 LUFS integrated, true peak −1.2 dBTP.
 
+## Shorts (vertical 1080×1920, 1×, original VO)
+
+Five Shorts cut from the long-form draft, each rebuilt as its own 9:16 page in the same receipt world. House Shorts style:
+the drama layer at full strength (`drama: 1`: whip pans, zoom punches, flashes, shakes, speed lines, whip-in opening),
+**no camera rotation**, and real recorded CC0 sound effects. **Not published.**
+
+| File (`output/shorts/`) | VO (long-form s) | Page |
+|---|---|---|
+| `01_mcdonalds_charges_rent.mp4` | 0.80–43.68 | `video/short01.html`: the hook. Bill #2 goes to the franchise operator, not the customer; it's rent, collected by McDonald's; $10.4B FY2025 rent revenue, stamped REVENUE ≠ PROFIT, with the source credit; rent > royalties; the question |
+| `02_your_lunch_is_their_sale.mp4` | 101.57–139.09 | `video/short02.html`: lunch → the operator's sales → costs; royalty (licence) and rent (property), separate charges |
+| `03_they_dont_have_to_own_the_land.mp4` | 212.46–263.52 | `video/short03.html`: the myth; "doesn't have to own the land to charge rent"; header **TWO EXAMPLE ARRANGEMENTS — NOT EVERY McDONALD'S** |
+| `04_the_rent_has_a_floor.mp4` | 289.29–350.57 | `video/short04.html`: **"HYPOTHETICAL TERMS — NOT McDONALD’S PRICING" pinned on every frame**; both month cards show 10% and the $5,000 minimum from the moment they appear, and both are in view together at the end of the example |
+| `05_10.4_billion_in_rent_isnt_profit.mp4` | 377.34–428.54 | `video/short05.html`: $10.442B / $6.018B / $88M, total labelled "FY2025 revenue from franchised restaurants", 63% labelled as rent's share of that category only, NOT $10B OF PROFIT; **source credit pinned on every frame** |
+
+- `output/shorts/descriptions.txt`: a title and description for each.
+- The picture and music start 0.5 s before the first word and run 1.4 s after the last one; the voice is never extended.
+  Music is ducked under the voice like the long form.
+- Pages use `video/kit9.js` / `kit9.css` / `shorts9.css` / `clip9.js` (the vertical kit from the airline Shorts), plus `video/mshorts.css` / `mshorts.js` and `mcd_art.js`.
+- Render: `node tools/render_short.js shortNN.html <name>` (picture + VO + music, and the page's cue list as `audio/shorts/<name>_events.json`),
+  then `python3 tools/short_sfx.py <name>` (real-sfx skill: same sound map and level tweaks as the long form, `--voice-safe`, −14 LUFS).
+  Cue sheets and critiques: `audio/shorts/`. Check frames first: `node tools/snap9.js shortNN.html out.png <t> <t> ...`.
+
 ## Known nit
 - In the rendered draft, the small "HYPOTHETICAL TERMS — NOT McDONALD’S PRICING" tag inside each month card is clipped by a few letters at the right edge (the full header above both cards is complete). Fixed in `video/s5.js`; it will be clean on the next render.
 

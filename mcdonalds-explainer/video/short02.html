@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Short 02 — Your lunch, their sale</title>
+<!-- Short 02 "Your lunch is their sale" = long-form 101.568–139.088, 1x, original VO. House Shorts style: drama 1, no camera roll.
+     The customer's purchase (green): lunch -> the operator's SALES -> the costs of running the place.
+     The franchisee's payments to McDonald's (red/amber): a royalty (the licence) and rent (the property), separate charges. -->
+<link rel="stylesheet" href="kit9.css"><link rel="stylesheet" href="shorts9.css"><link rel="stylesheet" href="mshorts.css">
+<style> #mat { height: 12000px; } </style>
+</head>
+<body>
+<div id="frame"></div>
+<script src="words.js"></script><script src="clip9.js"></script><script src="drama.js"></script><script src="kit9.js"></script>
+<script src="mcd_art.js"></script><script src="mshorts.js"></script>
+<script>
+(function () {
+  const C = Clip(101.568, 139.088, .5, 1.4), { T, Te } = C;
+  const K = Kit({ A: 101.568, drama: 1 });
+  const { el, anno, draw, count, loop, sfx, hit, beats, tick, clamp, out, io, punch, flash } = K;
+  const { speed, burst, xmark } = MS(K);
+  const arrowV = (x, y, h, col, at) => { const a = el(`<svg width="60" height="${h}" style="overflow:visible"><path d="M30 0 L30 ${h - 14}" stroke="${col}" stroke-width="12" stroke-linecap="round" fill="none"/>
+      <path d="M-4 ${h - 52} L30 ${h - 8} L64 ${h - 52}" fill="none" stroke="${col}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>`, x - 30, y);
+    draw(a.querySelector("path"), at, .45); K.animate(a.querySelectorAll("path")[1], at + .4, { kind: "fade", dur: .12 }); };
+
+  // ---- 1. the customer's purchase ----
+  anno(`<div class="chip" style="background:#45C486;font-size:40px">THE CUSTOMER’S PURCHASE</div>`, 540, 160, C.P0 + .2, { center: true, kind: "pop" });
+  anno(ART.person(200, "#5B8DEF"), 200, 320, T("imagine"), { kind: "pop" });
+  anno(`<div class="who">YOU</div>`, 300, 640, T("imagine") + .2, { center: true, kind: "fade" });
+  anno(ART.burger(220), 600, 400, T("buy lunch"), { kind: "pop" }); sfx(T("buy lunch"), "pop", -13); punch(T("buy lunch"), .04);
+  anno(`<div class="chip" style="font-size:32px">CONVENTIONAL FRANCHISE</div>`, 710, 620, T("conventional"), { center: true, kind: "fade" });
+  arrowV(540, 760, 380, "#45C486", T("conventional") + .3);
+  anno(`<div class="mlab" style="color:#45C486;font-size:44px">lunch $</div>`, 600, 880, T("conventional") + .6, { kind: "fade" });
+  sfx(T("conventional") + .3, "swish", -15);
+  anno(`<div class="node" style="width:720px;font-size:72px"><small>FRANCHISED RESTAURANT</small>the operator’s <span style="color:#1F8A57">SALES</span></div>`, 540, 1180, T("is a sale"), { center: true, kind: "slam", rot: -2 });
+  sfx(T("is a sale"), "coin", -11); sfx(T("is a sale") + .05, "stamp", -14); hit(T("is a sale") + .05, 14); punch(T("is a sale") + .02, .1, .14);
+  burst(540, 1260, T("is a sale") + .05, 16, "#45C486"); flash(T("is a sale"), "#45C486", .3, .1);
+
+  // ---- 2. out of sales: the costs ----
+  const CY = 1750;
+  anno(`<div class="hand" style="font-size:76px;white-space:normal;width:900px;text-align:center">out of sales: the costs of keeping the place running</div>`, 540, CY, T("costs of keeping"), { center: true });
+  sfx(T("costs of keeping"), "whoosh", -17);
+  ["ingredients", "wages", "utilities", "equipment"].forEach((w, i) => {
+    anno(`<div class="paper" style="padding:18px 34px;font:800 52px 'JetBrains Mono',monospace;white-space:nowrap">− ${w}</div>`, 70 + (i % 2) * 500, CY + 260 + Math.floor(i / 2) * 170, T(w), { kind: "drop", rot: (i % 2 ? 3 : -3) });
+    sfx(T(w), "pop", -15); punch(T(w), .03);
+  });
+
+  // ---- 3. what the operator owes McDonald's: royalty + rent ----
+  const PY = 3000;
+  anno(`<div class="chip" style="background:#FF6A5C;font-size:34px">THE FRANCHISEE’S PAYMENTS TO McDONALD’S</div>`, 540, PY - 200, T("what the operator owes"), { center: true, kind: "pop" });
+  sfx(T("what the operator owes") - .3, "swish", -14);
+  anno(`<div class="hand amber" style="font-size:80px">two ongoing payments</div>`, 540, PY - 60, T("two ongoing payments"), { center: true });
+  anno(`<div class="tag" style="background:#FFC24B;color:#3A2A05;font-size:80px">ROYALTY</div>`, 60, PY + 120, T("a royalty"), { kind: "slam", rot: -3 });
+  anno(`<div class="tag no" style="font-size:80px">RENT</div>`, 650, PY + 120, T("and rent"), { kind: "slam", rot: 3 });
+  sfx(T("a royalty"), "coin", -12); hit(T("a royalty") + .05, 10); punch(T("a royalty"), .06);
+  sfx(T("and rent"), "boom", -12); hit(T("and rent") + .05, 16); punch(T("and rent"), .1, .14); flash(T("and rent"), "#FF6A5C", .35, .1);
+  arrowV(250, PY + 300, 330, "#FFC24B", T("a royalty") + .3); arrowV(800, PY + 300, 330, "#FF6A5C", T("and rent") + .3);
+  anno(`<div class="node" style="width:560px"><small>THE COMPANY</small>McDonald’s<br>Corporation</div>`, 540, PY + 660, T("what the operator owes") + .6, { center: true, kind: "pop" });
+  sfx(T("what the operator owes") + .6, "pop", -15);
+
+  // ---- 4. two different things ----
+  const DY = 4400;
+  anno(`<div class="paper" style="width:940px;box-sizing:border-box;padding:30px 40px"><div class="label" style="color:#B7790B">ROYALTY = THE LICENCE</div>
+      <div style="font:900 60px/1.12 Fraunces,serif;color:#23262D;margin-top:14px">to run the business as a McDonald’s</div></div>`, 70, DY, T("the royalty is") + .5, { kind: "drop", rot: -2 });
+  anno(`<div class="paper" style="width:940px;box-sizing:border-box;padding:30px 40px"><div class="label" style="color:#C8372C">RENT = THE PROPERTY</div>
+      <div style="font:900 60px/1.12 Fraunces,serif;color:#23262D;margin-top:14px">to use the restaurant property</div></div>`, 70, DY + 380, T("the rent is"), { kind: "drop", rot: 2 });
+  sfx(T("the royalty is") + .5, "print", -14); sfx(T("the rent is"), "print", -14);
+  anno(`<div class="stamp" style="font-size:84px;border-width:11px;padding:8px 30px 16px">SEPARATE CHARGES</div>`, 540, DY + 760, T("separate charges"), { center: true, kind: "slam", rot: -4 });
+  sfx(T("separate charges"), "boom", -11); hit(T("separate charges") + .05, 20); flash(T("separate charges"), "#fff", .5, .1); punch(T("separate charges") + .02, .12, .15);
+  speed(540, DY + 840, T("separate charges"), "#FF6A5C", 30);
+  anno(`<div class="hand amber" style="font-size:72px">…even though both can be tied to sales</div>`, 540, DY + 1000, T("even though"), { center: true });
+  sfx(T("tied to"), "ding", -15);
+
+  C.shots(K, [[C.P0, 540, 700, .95, .8], [T("buy lunch") - .2, 540, 760, .92, .5], [T("is a sale") - .25, 540, 1150, .98, .35], [Te("is a sale") + .4, 540, 1100, .92, .6],
+    [T("costs of keeping") - .25, 540, 2050, 1.0, .35], [T("equipment") + .4, 540, 2100, .96, .6],
+    [T("what the operator owes") - .3, 540, 3150, .9, .35], [T("and rent") + .1, 540, 3250, .9, .6], [Te("and rent") + .8, 540, 3350, .86, .8],
+    [T("the royalty is") + .5, 540, 4650, .95, .45], [T("separate charges") - .2, 540, 5000, .92, .45], [C.P1, 540, 5050, .94, .8]], .8, 0);
+  beats([T("is a sale"), T("what the operator owes"), T("the royalty is"), T("separate charges")]);
+})();
+</script>
+</body>
+</html>

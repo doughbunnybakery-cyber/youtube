@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Short 04 — The rent floor</title>
+<!-- Short 04 "The rent has a floor" = long-form 289.293–350.573, 1x, original VO. House Shorts style: drama 1, no roll.
+     "Hypothetical terms — not McDonald's pricing" is pinned on EVERY frame. Two month cards stacked (both in view at the end), each showing
+     Rent rate 10% of sales and Minimum rent $5,000 from the moment it appears: Month 1 $80,000 -> $8,000 -> RENT $8,000;
+     Month 2 $40,000 -> $4,000 -> minimum applies -> RENT $5,000. Rent only. Stronger/weaker month with the floor. Based on sales, not profit. -->
+<link rel="stylesheet" href="kit9.css"><link rel="stylesheet" href="shorts9.css"><link rel="stylesheet" href="mshorts.css">
+<style> #mat { height: 12000px; } </style>
+</head>
+<body>
+<div id="frame"></div>
+<script src="words.js"></script><script src="clip9.js"></script><script src="drama.js"></script><script src="kit9.js"></script>
+<script src="mcd_art.js"></script><script src="mshorts.js"></script>
+<script>
+(function () {
+  const C = Clip(289.293, 350.573, .5, 1.4), { T, Te } = C;
+  const K = Kit({ A: 289.293, drama: 1 });
+  const { el, anno, draw, count, loop, sfx, hit, beats, tick, clamp, out, io, punch, flash } = K;
+  const { speed, burst, xmark, pin } = MS(K);
+  // pinned on every frame of this Short
+  pin(`<span>HYPOTHETICAL TERMS — NOT McDONALD’S PRICING</span>`, "pin");
+
+  // ---- 1. made-up numbers ----
+  anno(`<div class="hook" style="font-size:110px">an example with<br><em>made-up</em> numbers</div>`, 540, 420, T("made-up numbers") - .3, { center: true, kind: "slam", rot: -2 });
+  sfx(T("made-up numbers") - .3, "stamp", -11); hit(T("made-up numbers") - .25, 12); punch(T("made-up numbers") - .25, .07);
+  anno(`<div class="xline" style="font-size:66px">✗ not a McDonald’s quote</div>`, 540, 760, T("not a"), { center: true, kind: "left" });
+  anno(`<div class="xline" style="font-size:66px">✗ not an estimate of what a<br>&nbsp;&nbsp;&nbsp;franchisee actually pays</div>`, 540, 860, T("an estimate"), { center: true, kind: "left" });
+  sfx(T("not a"), "buzz", -18); sfx(T("an estimate"), "buzz", -19);
+
+  // ---- 2. the two months, stacked; terms visible on both cards from the start ----
+  const M1 = 1500, M2 = 2330, W = 960;
+  function card(y, title, at) {
+    anno(`<div class="paper" style="width:${W}px;height:790px;border-radius:18px"></div>`, 60, y, at, { kind: "drop" });
+    anno(`<div class="label" style="font-size:38px;color:#23262D">${title}</div>`, 100, y + 30, at + .1, { kind: "fade" });
+    anno(`<div class="hyp" style="font-size:22px;padding:8px 14px;background:#FFC24B;color:#1F2B40">HYPOTHETICAL</div>`, 820, y + 26, at + .1, { kind: "fade" });
+    row(y + 90, "Rent rate", "10% of sales", at + .2, { style: "color:#23262D" });
+    row(y + 190, "Minimum rent", "$5,000", at + .35, { style: "color:#B7790B" });
+    sfx(at + .1, "print", -14);
+  }
+  function row(y, k, v, at, o = {}) {
+    anno(`<div class="kv" style="width:${W - 100}px"><span class="k">${k}</span><span class="v" style="${o.style || ""}">${v}</span></div>`, 110, y, at, { kind: "left" });
+    sfx(at, o.sfx || "tick", o.db || -16);
+  }
+  const terms = T("say a restaurant");
+  card(M1, "MONTH 1", terms); card(M2, "MONTH 2", terms + .5);
+  loop(560, M1 + 90, 470, 110, "#FFC24B", T("ten percent of monthly sales")); loop(560, M1 + 190, 470, 110, "#FFC24B", T("minimum of five thousand"));
+  // month 1
+  row(M1 + 330, "Sales", "$80,000", T("eighty thousand"), { sfx: "coin", db: -13 });
+  row(M1 + 430, "10% of sales", "$8,000", T("eight thousand dollars"));
+  anno(`<div class="mlab" style="color:#1F8A57">above the minimum ✓</div>`, 110, M1 + 560, T("above the minimum"), { kind: "fade" });
+  anno(`<div class="tag yes" style="font-size:76px;padding:16px 34px">RENT: $8,000</div>`, 540, M1 + 630, T("rent is eight thousand"), { center: true, kind: "slam", rot: -2 });
+  sfx(T("rent is eight thousand"), "stamp", -11); hit(T("rent is eight thousand") + .05, 12); punch(T("rent is eight thousand") + .02, .08); burst(540, M1 + 700, T("rent is eight thousand") + .05, 12, "#45C486");
+  // month 2
+  row(M2 + 330, "Sales", "$40,000", T("sales fall to forty"), { sfx: "buzz", db: -17, style: "color:#C8372C" });
+  flash(T("sales fall to forty"), "#E0473F", .3, .1); punch(T("sales fall to forty"), .05);
+  row(M2 + 430, "10% of sales", "$4,000", T("comes to four thousand"));
+  anno(`<div class="mlab" style="color:#C8372C">below the minimum → minimum applies</div>`, 110, M2 + 560, T("five-thousand-dollar floor"), { kind: "fade" });
+  loop(560, M2 + 190, 470, 110, "#E0473F", T("five-thousand-dollar floor"));
+  anno(`<div class="tag no" style="font-size:76px;padding:16px 34px">RENT: $5,000</div>`, 540, M2 + 630, T("still owes five thousand"), { center: true, kind: "slam", rot: 2 });
+  sfx(T("still owes five thousand"), "boom", -10); hit(T("still owes five thousand") + .05, 20); flash(T("still owes five thousand"), "#fff", .5, .1);
+  punch(T("still owes five thousand") + .02, .12, .15); speed(540, M2 + 700, T("still owes five thousand"), "#FF6A5C", 30);
+  anno(`<div class="hand amber" style="font-size:66px">same made-up bill · two different months</div>`, 540, M2 + 840, T("one made-up rent bill"), { center: true });
+  sfx(T("one made-up rent bill"), "pop", -15);
+
+  // ---- 3. rent only; why the structure matters ----
+  const RY = 3700;
+  anno(`<div class="paper" style="width:960px;box-sizing:border-box;padding:24px 36px;text-align:center"><div class="label">THIS EXAMPLE IS RENT ONLY</div>
+      <div style="font:900 50px/1.15 Fraunces,serif;color:#C8372C;margin-top:10px">not royalties, wages, food or other costs</div></div>`, 60, RY, T("doesnt include royalties"), { kind: "drop", rot: -1 });
+  sfx(T("doesnt include royalties"), "print", -14);
+  const MY = RY + 420;
+  anno(`<div class="label" style="color:rgba(247,232,198,.8);font-size:32px">RENT IN OUR MADE-UP EXAMPLE</div>`, 540, MY, T("rent structure matters"), { center: true, kind: "fade" });
+  const ch = anno(`<svg width="960" height="700" viewBox="0 0 960 700" style="overflow:visible">
+      <line x1="0" y1="620" x2="960" y2="620" stroke="#F7E8C6" stroke-width="4" opacity=".5"/>
+      <rect class="b1" x="110" y="220" width="300" height="400" rx="14" fill="#45C486"/><rect class="b2" x="550" y="370" width="300" height="250" rx="14" fill="#FF6A5C"/>
+      <line x1="40" y1="370" x2="920" y2="370" stroke="#FFC24B" stroke-width="7" stroke-dasharray="24 14"/>
+      <text x="432" y="356" font-family="JetBrains Mono" font-weight="800" font-size="34" fill="#FFC24B">MINIMUM $5,000</text>
+      <text class="t1" x="260" y="196" font-family="Fraunces" font-weight="900" font-size="76" fill="#F7E8C6" text-anchor="middle">$8,000</text>
+      <text class="t2" x="700" y="346" font-family="Fraunces" font-weight="900" font-size="76" fill="#F7E8C6" text-anchor="middle" dy="-70">$5,000</text>
+      <text x="260" y="676" font-family="JetBrains Mono" font-weight="800" font-size="34" fill="#F7E8C6" text-anchor="middle">STRONGER MONTH</text>
+      <text x="700" y="676" font-family="JetBrains Mono" font-weight="800" font-size="34" fill="#F7E8C6" text-anchor="middle">WEAKER MONTH</text></svg>`, 60, MY + 80, T("rent structure matters"), { kind: "fade" });
+  const [b1, b2, t1, t2] = [".b1", ".b2", ".t1", ".t2"].map((q) => ch.querySelector(q));
+  b1.style.transformBox = b2.style.transformBox = "fill-box"; b1.style.transformOrigin = b2.style.transformOrigin = "50% 100%";
+  tick((t) => { b1.style.transform = `scaleY(${out((t - T("stronger month")) / .6)})`; b2.style.transform = `scaleY(${out((t - T("weaker month")) / .6)})`;
+    t1.style.opacity = clamp((t - T("stronger month") - .4) / .2); t2.style.opacity = clamp((t - T("weaker month") - .4) / .2); });
+  anno(`<div class="hand green" style="font-size:64px">landlord can get more</div>`, 60, MY + 800, T("get more rent"), { kind: "left" });
+  anno(`<div class="hand amber" style="font-size:64px">the floor limits how far it falls</div>`, 120, MY + 890, T("sets a limit"), { kind: "left" });
+  sfx(T("stronger month"), "coin", -13); sfx(T("weaker month"), "tick", -14); sfx(T("sets a limit"), "stamp", -13); hit(T("sets a limit") + .05, 8);
+  const SY = MY + 1100;
+  anno(`<div class="stamp" style="font-size:84px;border-width:11px;padding:8px 30px 16px;text-align:center;line-height:1.05">BASED ON SALES<br>— NOT PROFIT</div>`, 540, SY, T("based on sales"), { center: true, kind: "slam", rot: -3 });
+  sfx(T("based on sales"), "boom", -10); hit(T("based on sales") + .05, 22); flash(T("based on sales"), "#fff", .55, .1); punch(T("based on sales") + .02, .12, .16);
+  speed(540, SY + 120, T("based on sales"), "#FF6A5C", 32);
+  anno(`<div class="hand" style="font-size:70px;text-align:center">rent can be owed even in<br>a month with no profit</div>`, 540, SY + 300, T("doesnt make a profit") - .4, { center: true });
+  sfx(T("doesnt make a profit"), "pop", -15);
+
+  C.shots(K, [[C.P0, 540, 760, .95, .8], [T("not a") - .2, 540, 800, .95, .5],
+    [terms - .3, 540, 1950, .95, .4], [T("eighty thousand") - .3, 540, 1950, 1.05, .45], [T("sales fall to forty") - .3, 540, 2780, 1.05, .45],
+    [T("one made-up rent bill") - .3, 540, 2420, .82, .6], [Te("two different months") + .2, 540, 2440, .8, .6],
+    [T("doesnt include royalties") - .3, 540, 3950, .95, .4], [T("rent structure matters") - .2, 540, 4550, .95, .5], [T("sets a limit") + .6, 540, 4620, .92, .6],
+    [T("based on sales") - .3, 540, 5000, .95, .4], [C.P1, 540, 5100, 1.0, .8]], .8, 0);
+  beats([T("made-up numbers"), terms, T("rent structure matters"), T("based on sales")]);
+})();
+</script>
+</body>
+</html>

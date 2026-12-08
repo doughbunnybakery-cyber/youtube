@@ -15,3 +15,6 @@ mcdonalds-explainer/audio/*.wav
 mcdonalds-explainer/audio/.*
 mcdonalds-explainer/output/.*
 mcdonalds-explainer/output/mcdonalds_draft.mp4
+mcdonalds-explainer/output/shorts/.*
+mcdonalds-explainer/output/shorts/*.wav
+mcdonalds-explainer/output/shorts/_work/

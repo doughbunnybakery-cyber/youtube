@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Short 03 — They don't have to own the land</title>
+<!-- Short 03 "McDonald's doesn't have to own the land" = long-form 212.462–263.515, 1x, original VO. House Shorts style: drama 1, no roll.
+     The myth -> "doesn't have to own the land to charge rent" -> TWO EXAMPLE ARRANGEMENTS (NOT EVERY McDONALD'S):
+     A: McDonald's owns the property, leases it to the operator; B: someone else owns the land, McDonald's leases it and, under a separate
+     agreement, charges the franchisee rent (pays rent and earns rent at the same time) -> identical from the parking lot, different on paper
+     -> in both cases it secured the location where the name would go. -->
+<link rel="stylesheet" href="kit9.css"><link rel="stylesheet" href="shorts9.css"><link rel="stylesheet" href="mshorts.css">
+<style> #mat { height: 12000px; } </style>
+</head>
+<body>
+<div id="frame"></div>
+<script src="words.js"></script><script src="clip9.js"></script><script src="drama.js"></script><script src="kit9.js"></script>
+<script src="mcd_art.js"></script><script src="mshorts.js"></script>
+<script>
+(function () {
+  const C = Clip(212.462, 263.515, .5, 1.4), { T, Te } = C;
+  const K = Kit({ A: 212.462, drama: 1 });
+  const { el, anno, draw, count, loop, sfx, hit, beats, tick, clamp, out, io, punch, flash } = K;
+  const { speed, burst, xmark } = MS(K);
+  const line = (html, col) => `<div style="width:540px;font:800 36px/1.25 'JetBrains Mono',monospace;color:${col};white-space:normal">${html}</div>`;
+
+  // ---- 1. the myth ----
+  anno(`<div class="label" style="color:rgba(247,232,198,.75);font-size:34px">WHAT PEOPLE SAY</div>`, 540, 280, C.P0 + .2, { center: true, kind: "fade" });
+  anno(`<div class="hook" style="font-size:88px">“McDonald’s owns<br>the land under its<br>restaurants”</div>`, 540, 360, T("people say"), { center: true, kind: "blur" });
+  sfx(T("people say"), "whoosh", -16);
+  anno(ART.land(760), 160, 760, T("owns the land"), { kind: "pop" }); sfx(T("owns the land"), "pop", -15);
+  anno(`<div style="width:860px;height:10px;background:#E0473F;border-radius:5px;transform:rotate(-6deg)"></div>`, 110, 560, T("doesnt have to"), { kind: "left" });
+  anno(`<div class="stamp" style="font-size:70px;border-width:10px;padding:10px 30px 16px;text-align:center;line-height:1.1">DOESN’T HAVE TO<br>OWN THE LAND<br>TO CHARGE RENT</div>`, 540, 1020, T("doesnt have to"), { center: true, kind: "slam", rot: -4 });
+  sfx(T("doesnt have to"), "boom", -10); hit(T("doesnt have to") + .05, 22); flash(T("doesnt have to"), "#fff", .55, .1);
+  punch(T("doesnt have to") + .02, .12, .16); speed(540, 1150, T("doesnt have to"), "#FF6A5C", 32);
+  sfx(T("charge rent"), "coin", -15);
+
+  // ---- 2. two example arrangements ----
+  const HY = 1900;
+  anno(`<div class="hyp" style="font-size:28px;background:#E0473F;color:#fff">TWO EXAMPLE ARRANGEMENTS — NOT EVERY McDONALD’S</div>`, 540, HY - 120, T("picture two"), { center: true, kind: "pop" });
+  sfx(T("picture two"), "pop", -14); sfx(T("picture two") - .3, "swish", -14);
+  function panel(y, tag, at) {
+    anno(`<div class="paper" style="width:960px;height:${tag === "A" ? 470 : 640}px;border-radius:22px"></div>`, 60, y, at, { kind: "drop" });
+    anno(`<div class="chip" style="font-size:40px">LOCATION ${tag}</div>`, 100, y + 30, at + .15, { kind: "pop" });
+    anno(ART.building(330, { sign: "McDONALD'S" }), 90, y + 130, at + .25, { kind: "pop" });
+    sfx(at, "print", -14);
+  }
+  panel(HY, "A", T("at the first"));
+  anno(line("LAND: <span style='color:#1F8A57'>owned by McDonald’s</span>", "#23262D"), 450, HY + 130, T("owns the property"), { kind: "left" });
+  anno(line("OPERATOR → <span style='color:#C8372C'>rent</span> → McDonald’s", "#23262D"), 450, HY + 270, T("leases it"), { kind: "left" });
+  sfx(T("owns the property"), "tick", -15); sfx(T("leases it"), "coin", -14); punch(T("leases it"), .05);
+  const BY = HY + 640;
+  panel(BY, "B", T("at the second"));
+  anno(line("LAND: <span style='color:#7B7F88'>someone else owns it</span>", "#23262D"), 450, BY + 130, T("someone else"), { kind: "left" });
+  anno(line("McDonald’s → <span style='color:#B7790B'>rent</span> → landowner", "#23262D"), 450, BY + 260, T("leases the site"), { kind: "left" });
+  anno(line("OPERATOR → <span style='color:#C8372C'>rent</span> → McDonald’s", "#23262D"), 450, BY + 390, T("charges the franchisee"), { kind: "left" });
+  anno(`<div class="label" style="font-size:28px">(SEPARATE AGREEMENT)</div>`, 450, BY + 510, T("separate agreement"), { kind: "fade" });
+  sfx(T("someone else"), "pop", -15); sfx(T("leases the site"), "tick", -15); sfx(T("charges the franchisee"), "coin", -14); punch(T("charges the franchisee"), .05);
+  anno(`<div class="tag" style="background:#FFC24B;color:#3A2A05;font-size:60px;white-space:normal;text-align:center;line-height:1.1"><span>pays rent <u>and</u> earns rent<br>at the same time</span></div>`, 540, BY + 700, T("paying rent"), { center: true, kind: "slam", rot: -2 });
+  sfx(T("paying rent"), "boom", -11); hit(T("paying rent") + .05, 18); punch(T("paying rent") + .02, .1, .14); flash(T("paying rent"), "#FFC24B", .4, .1);
+  speed(540, BY + 790, T("paying rent"), "#FFC24B", 28); sfx(T("same time"), "ding", -15);
+
+  // ---- 3. same on the outside, different on paper ----
+  const PY = 4300;
+  anno(`<div class="hand" style="font-size:70px">from the parking lot…</div>`, 540, PY - 120, T("parking lot"), { center: true });
+  anno(ART.building(440), 60, PY, T("parking lot") + .1, { kind: "pop" }); anno(ART.building(440), 580, PY, T("parking lot") + .3, { kind: "pop" });
+  anno(`<div class="chip">A</div>`, 260, PY + 310, T("look identical"), { kind: "fade" }); anno(`<div class="chip">B</div>`, 780, PY + 310, T("look identical"), { kind: "fade" });
+  anno(`<div class="hand amber" style="font-size:70px">= identical</div>`, 540, PY + 380, T("look identical"), { center: true });
+  sfx(T("parking lot"), "pop", -15); sfx(T("look identical"), "tick", -15);
+  anno(`<div class="hand" style="font-size:70px">…but on paper</div>`, 540, PY + 520, T("on paper"), { center: true });
+  sfx(T("on paper") - .3, "swish", -14);
+  anno(`<div class="paper" style="width:460px;height:330px;box-sizing:border-box;padding:28px 30px"><div class="label">SITE A · OWNED</div>
+      <div style="font:900 52px/1.1 Fraunces,serif;color:#1F8A57;margin-top:16px">money invested in property it owns</div></div>`, 60, PY + 660, T("money invested"), { kind: "drop", rot: -3 });
+  anno(`<div class="paper" style="width:460px;height:330px;box-sizing:border-box;padding:28px 30px"><div class="label">SITE B · LEASED</div>
+      <div style="font:900 52px/1.1 Fraunces,serif;color:#C8372C;margin-top:16px">a lease obligation to someone else</div></div>`, 560, PY + 660, T("lease obligation"), { kind: "drop", rot: 3 });
+  sfx(T("money invested"), "print", -14); sfx(T("lease obligation"), "print", -14); punch(T("money invested"), .04); punch(T("lease obligation"), .04);
+
+  // ---- 4. in both cases ----
+  const QY = 6000;
+  anno(`<div class="label" style="color:rgba(247,232,198,.8);font-size:36px">IN BOTH CASES</div>`, 540, QY - 120, T("in both cases"), { center: true, kind: "fade" });
+  anno(`<div class="tag yes" style="font-size:62px">✓ permission to use the name</div>`, 540, QY, T("permission"), { center: true, kind: "drop" });
+  sfx(T("permission"), "pop", -14);
+  anno(`<div class="hand amber" style="font-size:80px">+ it secured</div>`, 540, QY + 230, T("secured the location"), { center: true, kind: "pop" });
+  anno(`<div class="hook" style="font-size:104px">the <em>location</em><br>where the name<br>would go</div>`, 540, QY + 360, T("the location"), { center: true, kind: "slam", rot: -2 });
+  sfx(T("the location"), "boom", -10); hit(T("the location") + .05, 22); flash(T("the location"), "#FFC24B", .45, .1); punch(T("the location") + .02, .12, .16);
+  speed(540, QY + 520, T("the location"), "#FFC24B", 34);
+
+  C.shots(K, [[C.P0, 540, 700, .95, .8], [T("people say") - .2, 540, 700, .95, .5], [T("doesnt have to") - .25, 540, 1000, .95, .35], [Te("charge rent") + .3, 540, 1050, .9, .6],
+    [T("picture two") - .3, 540, 2250, .98, .35], [T("at the second") - .3, 540, 2600, .92, .45], [T("paying rent") - .25, 540, 2950, .9, .45], [Te("same time") + .3, 540, 3000, .88, .6],
+    [T("parking lot") - .3, 540, 4420, .95, .35], [T("on paper") - .2, 540, 4800, .9, .5], [Te("someone else", 1) + .3, 540, 4850, .88, .6],
+    [T("in both cases") - .3, 540, 6150, .95, .35], [T("the location") - .2, 540, 6380, .95, .45], [C.P1, 540, 6400, .98, .8]], .8, 0);
+  beats([T("doesnt have to"), T("picture two"), T("parking lot"), T("in both cases")]);
+})();
+</script>
+</body>
+</html>

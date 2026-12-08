@@ -1,0 +1,375 @@
+{
+ "video": "/home/user/youtube/mcdonalds-explainer/output/shorts/.03_they_dont_have_to_own_the_land_nosfx.mov",
+ "keep_audio": "auto",
+ "cues": [
+  {
+   "t": 2.26,
+   "label": "whoosh x0.89",
+   "_g": 0.891,
+   "role": "whoosh",
+   "id": 15,
+   "gain_db": -5.0
+  },
+  {
+   "t": 3.5,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 8,
+   "gain_db": 0.0
+  },
+  {
+   "t": 5.82,
+   "label": "boom",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 23,
+   "gain_db": -11.0,
+   "highpass": 140
+  },
+  {
+   "t": 5.82,
+   "label": "hit x0.40",
+   "_g": 0.4,
+   "role": "hit",
+   "id": 39,
+   "gain_db": -19.0,
+   "highpass": 140
+  },
+  {
+   "t": 7.66,
+   "label": "coin",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 7,
+   "gain_db": 0.0
+  },
+  {
+   "t": 8.56,
+   "label": "swish",
+   "_g": 1.0,
+   "role": "whoosh",
+   "id": 11,
+   "gain_db": -4.0
+  },
+  {
+   "t": 8.86,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 10,
+   "gain_db": 0.0
+  },
+  {
+   "t": 10.42,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 36,
+   "gain_db": 0.0
+  },
+  {
+   "t": 11.94,
+   "label": "tick",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 33,
+   "gain_db": 0.0
+  },
+  {
+   "t": 12.94,
+   "label": "coin",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 14,
+   "gain_db": 0.0
+  },
+  {
+   "t": 13.903,
+   "label": "swish x0.79",
+   "_g": 0.794,
+   "role": "whoosh",
+   "id": 17,
+   "gain_db": -6.0
+  },
+  {
+   "t": 14.54,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 32,
+   "gain_db": 0.0
+  },
+  {
+   "t": 15.42,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 20,
+   "gain_db": 0.0
+  },
+  {
+   "t": 17.94,
+   "label": "tick",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 20,
+   "gain_db": 0.0
+  },
+  {
+   "t": 21.34,
+   "label": "coin",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 26,
+   "gain_db": 0.0
+  },
+  {
+   "t": 25.78,
+   "label": "boom",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 34,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 25.78,
+   "label": "hit x0.40",
+   "_g": 0.4,
+   "role": "hit",
+   "id": 37,
+   "gain_db": -13.0,
+   "highpass": 140
+  },
+  {
+   "t": 29.34,
+   "label": "ding",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 38,
+   "gain_db": 0.0
+  },
+  {
+   "t": 30.7,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 9,
+   "gain_db": 0.0
+  },
+  {
+   "t": 32.62,
+   "label": "tick",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 9,
+   "gain_db": 0.0
+  },
+  {
+   "t": 33.44,
+   "label": "swish",
+   "_g": 1.0,
+   "role": "whoosh",
+   "id": 24,
+   "gain_db": -4.0
+  },
+  {
+   "t": 37.98,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 36,
+   "gain_db": 0.0
+  },
+  {
+   "t": 41.54,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 32,
+   "gain_db": 0.0
+  },
+  {
+   "t": 47.02,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 8,
+   "gain_db": 0.0
+  },
+  {
+   "t": 49.18,
+   "label": "boom",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 28,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 49.18,
+   "label": "hit x0.40",
+   "_g": 0.4,
+   "role": "hit",
+   "id": 39,
+   "gain_db": -13.0,
+   "highpass": 140
+  }
+ ],
+ "_draft": {
+  "source": "/home/user/youtube/mcdonalds-explainer/audio/shorts/03_they_dont_have_to_own_the_land_events.json",
+  "events": 26,
+  "thinned": 0,
+  "thinned_by_kind": {},
+  "fused": 0,
+  "routed": {
+   "whoosh": 1,
+   "pop": 5,
+   "boom": 3,
+   "hit": 3,
+   "coin": 3,
+   "swish": 3,
+   "print": 4,
+   "tick": 3,
+   "ding": 1
+  },
+  "unmapped": {},
+  "sync": {
+   "verdict": "ok",
+   "total": 3,
+   "matched": 3,
+   "median_offset_s": 0.02,
+   "within_tol": 1.0,
+   "within_after_shift": 1.0,
+   "quarters": [],
+   "drift": false
+  },
+  "stems": null,
+  "voice": null,
+  "retimed": null,
+  "baked": {
+   "share": 0.09,
+   "chance": 0.07,
+   "at_db": 9.66,
+   "shifted_db": 6.95,
+   "quiet": 0.01
+  },
+  "baked_strong": false,
+  "keep_audio_decision": null,
+  "declared": 26,
+  "voiced": 26,
+  "clamped_quiet": 0,
+  "layer_lufs": null,
+  "base_kind": null,
+  "screen_rec": false,
+  "music_ref": [],
+  "reference_layer": [],
+  "typing_runs": [],
+  "first_event_t": 2.26,
+  "time_map": null,
+  "unlisted_synth_onsets": [],
+  "kinds_user": {
+   "pop": {
+    "ids": [
+     8,
+     10,
+     20,
+     9
+    ],
+    "role": "paper"
+   },
+   "print": {
+    "ids": [
+     36,
+     32
+    ],
+    "role": "paper"
+   },
+   "hit": {
+    "ids": [
+     39,
+     37
+    ],
+    "role": "hit"
+   },
+   "tick": {
+    "ids": [
+     33,
+     20,
+     9,
+     10
+    ],
+    "role": "paper"
+   },
+   "swish": {
+    "ids": [
+     11,
+     17,
+     24,
+     21
+    ],
+    "role": "whoosh"
+   },
+   "whoosh": {
+    "ids": [
+     15,
+     1,
+     5
+    ],
+    "role": "whoosh"
+   },
+   "stamp": {
+    "ids": [
+     22,
+     19
+    ],
+    "role": "hit"
+   },
+   "coin": {
+    "ids": [
+     7,
+     14,
+     26
+    ],
+    "role": "coin"
+   },
+   "sparkle": {
+    "ids": [
+     29
+    ],
+    "role": "chime"
+   },
+   "buzz": {
+    "ids": [
+     18,
+     27
+    ],
+    "role": "error"
+   },
+   "rise": {
+    "ids": [
+     12,
+     30
+    ],
+    "role": "riser"
+   },
+   "boom": {
+    "ids": [
+     23,
+     34,
+     28,
+     6
+    ],
+    "role": "hit"
+   },
+   "ding": {
+    "ids": [
+     38,
+     35
+    ],
+    "role": "coin"
+   }
+  }
+ }
+}

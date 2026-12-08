@@ -1,0 +1,327 @@
+{
+ "video": "/home/user/youtube/mcdonalds-explainer/output/shorts/.05_10.4_billion_in_rent_isnt_profit_nosfx.mov",
+ "keep_audio": "auto",
+ "cues": [
+  {
+   "t": 0.64,
+   "label": "swish",
+   "_g": 1.0,
+   "role": "whoosh",
+   "id": 11,
+   "gain_db": -4.0
+  },
+  {
+   "t": 0.94,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 8,
+   "gain_db": 0.0
+  },
+  {
+   "t": 3.46,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 36,
+   "gain_db": 0.0
+  },
+  {
+   "t": 8.74,
+   "label": "coin",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 7,
+   "gain_db": 0.0
+  },
+  {
+   "t": 8.74,
+   "label": "hit x0.40",
+   "_g": 0.4,
+   "role": "hit",
+   "id": 39,
+   "gain_db": -13.0,
+   "highpass": 140
+  },
+  {
+   "t": 12.14,
+   "label": "coin",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 14,
+   "gain_db": 0.0
+  },
+  {
+   "t": 14.94,
+   "label": "tick",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 33,
+   "gain_db": 0.0
+  },
+  {
+   "t": 19.78,
+   "label": "ding",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 38,
+   "gain_db": 0.0
+  },
+  {
+   "t": 24.457,
+   "label": "swish x0.79",
+   "_g": 0.794,
+   "role": "whoosh",
+   "id": 17,
+   "gain_db": -6.0
+  },
+  {
+   "t": 25.07,
+   "label": "rise x0.63",
+   "_g": 0.631,
+   "role": "riser",
+   "id": 12,
+   "gain_db": -4.0
+  },
+  {
+   "t": 25.89,
+   "label": "hit x0.40",
+   "_g": 0.4,
+   "role": "hit",
+   "id": 37,
+   "gain_db": -19.0,
+   "highpass": 140
+  },
+  {
+   "t": 25.92,
+   "label": "boom",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 23,
+   "gain_db": -11.0,
+   "highpass": 140
+  },
+  {
+   "t": 32.3,
+   "label": "coin",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 26,
+   "gain_db": 0.0
+  },
+  {
+   "t": 35.405,
+   "label": "swish x0.79",
+   "_g": 0.794,
+   "role": "whoosh",
+   "id": 24,
+   "gain_db": -6.0
+  },
+  {
+   "t": 35.98,
+   "label": "buzz x0.89",
+   "_g": 0.891,
+   "role": "error",
+   "id": 18,
+   "gain_db": -9.0
+  },
+  {
+   "t": 40.58,
+   "label": "buzz x0.89",
+   "_g": 0.891,
+   "role": "error",
+   "id": 27,
+   "gain_db": -9.0
+  },
+  {
+   "t": 43.86,
+   "label": "boom",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 34,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 43.86,
+   "label": "hit x0.40",
+   "_g": 0.4,
+   "role": "hit",
+   "id": 39,
+   "gain_db": -13.0,
+   "highpass": 140
+  },
+  {
+   "t": 45.02,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 32,
+   "gain_db": 0.0
+  },
+  {
+   "t": 50.74,
+   "label": "tick",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 20,
+   "gain_db": 0.0
+  }
+ ],
+ "_draft": {
+  "source": "/home/user/youtube/mcdonalds-explainer/audio/shorts/05_10.4_billion_in_rent_isnt_profit_events.json",
+  "events": 20,
+  "thinned": 0,
+  "thinned_by_kind": {},
+  "fused": 0,
+  "routed": {
+   "swish": 3,
+   "pop": 1,
+   "print": 2,
+   "coin": 3,
+   "hit": 3,
+   "tick": 2,
+   "ding": 1,
+   "rise": 1,
+   "boom": 2,
+   "buzz": 2
+  },
+  "unmapped": {},
+  "sync": {
+   "verdict": "ok",
+   "total": 3,
+   "matched": 3,
+   "median_offset_s": 0.01,
+   "within_tol": 1.0,
+   "within_after_shift": 1.0,
+   "quarters": [],
+   "drift": false
+  },
+  "stems": null,
+  "voice": null,
+  "retimed": null,
+  "baked": {
+   "share": 0.39,
+   "chance": 0.17,
+   "at_db": 8.98,
+   "shifted_db": 7.76,
+   "quiet": 0.02
+  },
+  "baked_strong": false,
+  "keep_audio_decision": null,
+  "declared": 20,
+  "voiced": 20,
+  "clamped_quiet": 0,
+  "layer_lufs": null,
+  "base_kind": null,
+  "screen_rec": false,
+  "music_ref": [],
+  "reference_layer": [],
+  "typing_runs": [],
+  "first_event_t": 0.64,
+  "time_map": null,
+  "unlisted_synth_onsets": [],
+  "kinds_user": {
+   "pop": {
+    "ids": [
+     8,
+     10,
+     20,
+     9
+    ],
+    "role": "paper"
+   },
+   "print": {
+    "ids": [
+     36,
+     32
+    ],
+    "role": "paper"
+   },
+   "hit": {
+    "ids": [
+     39,
+     37
+    ],
+    "role": "hit"
+   },
+   "tick": {
+    "ids": [
+     33,
+     20,
+     9,
+     10
+    ],
+    "role": "paper"
+   },
+   "swish": {
+    "ids": [
+     11,
+     17,
+     24,
+     21
+    ],
+    "role": "whoosh"
+   },
+   "whoosh": {
+    "ids": [
+     15,
+     1,
+     5
+    ],
+    "role": "whoosh"
+   },
+   "stamp": {
+    "ids": [
+     22,
+     19
+    ],
+    "role": "hit"
+   },
+   "coin": {
+    "ids": [
+     7,
+     14,
+     26
+    ],
+    "role": "coin"
+   },
+   "sparkle": {
+    "ids": [
+     29
+    ],
+    "role": "chime"
+   },
+   "buzz": {
+    "ids": [
+     18,
+     27
+    ],
+    "role": "error"
+   },
+   "rise": {
+    "ids": [
+     12,
+     30
+    ],
+    "role": "riser"
+   },
+   "boom": {
+    "ids": [
+     23,
+     34,
+     28,
+     6
+    ],
+    "role": "hit"
+   },
+   "ding": {
+    "ids": [
+     38,
+     35
+    ],
+    "role": "coin"
+   }
+  }
+ }
+}

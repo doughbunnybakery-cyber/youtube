@@ -1,0 +1,410 @@
+{
+ "video": "/home/user/youtube/mcdonalds-explainer/output/shorts/.04_the_rent_has_a_floor_nosfx.mov",
+ "keep_audio": "auto",
+ "cues": [
+  {
+   "t": 1.24,
+   "label": "hit x0.40",
+   "_g": 0.4,
+   "role": "hit",
+   "id": 39,
+   "gain_db": -18.0,
+   "highpass": 140
+  },
+  {
+   "t": 1.24,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 22,
+   "gain_db": -10.0,
+   "highpass": 140
+  },
+  {
+   "t": 3.1,
+   "label": "buzz x0.71",
+   "_g": 0.708,
+   "role": "error",
+   "id": 18,
+   "gain_db": -11.0
+  },
+  {
+   "t": 4.54,
+   "label": "buzz x0.63",
+   "_g": 0.631,
+   "role": "error",
+   "id": 27,
+   "gain_db": -12.0
+  },
+  {
+   "t": 6.94,
+   "label": "swish x0.79",
+   "_g": 0.794,
+   "role": "whoosh",
+   "id": 11,
+   "gain_db": -6.0
+  },
+  {
+   "t": 7.64,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 36,
+   "gain_db": 0.0
+  },
+  {
+   "t": 7.74,
+   "label": "tick x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 33,
+   "gain_db": -1.0
+  },
+  {
+   "t": 7.89,
+   "label": "tick x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 20,
+   "gain_db": -1.0
+  },
+  {
+   "t": 8.14,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 32,
+   "gain_db": 0.0
+  },
+  {
+   "t": 8.24,
+   "label": "tick x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 9,
+   "gain_db": -1.0
+  },
+  {
+   "t": 8.39,
+   "label": "tick x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 10,
+   "gain_db": -1.0
+  },
+  {
+   "t": 15.3,
+   "label": "coin",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 7,
+   "gain_db": 0.0
+  },
+  {
+   "t": 18.94,
+   "label": "tick x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 33,
+   "gain_db": -1.0
+  },
+  {
+   "t": 22.82,
+   "label": "hit x0.40",
+   "_g": 0.4,
+   "role": "hit",
+   "id": 37,
+   "gain_db": -13.0,
+   "highpass": 140
+  },
+  {
+   "t": 22.82,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 19,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 24.183,
+   "label": "swish x0.79",
+   "_g": 0.794,
+   "role": "whoosh",
+   "id": 17,
+   "gain_db": -6.0
+  },
+  {
+   "t": 24.82,
+   "label": "buzz x0.79",
+   "_g": 0.794,
+   "role": "error",
+   "id": 18,
+   "gain_db": -10.0
+  },
+  {
+   "t": 27.86,
+   "label": "tick x0.89",
+   "_g": 0.891,
+   "role": "paper",
+   "id": 20,
+   "gain_db": -1.0
+  },
+  {
+   "t": 32.58,
+   "label": "boom",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 23,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 32.58,
+   "label": "hit x0.40",
+   "_g": 0.4,
+   "role": "hit",
+   "id": 39,
+   "gain_db": -13.0,
+   "highpass": 140
+  },
+  {
+   "t": 34.07,
+   "label": "swish x0.79",
+   "_g": 0.794,
+   "role": "whoosh",
+   "id": 24,
+   "gain_db": -6.0
+  },
+  {
+   "t": 34.82,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 8,
+   "gain_db": 0.0
+  },
+  {
+   "t": 37.7,
+   "label": "print",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 36,
+   "gain_db": 0.0
+  },
+  {
+   "t": 43.365,
+   "label": "swish x0.79",
+   "_g": 0.794,
+   "role": "whoosh",
+   "id": 21,
+   "gain_db": -6.0
+  },
+  {
+   "t": 45.78,
+   "label": "coin",
+   "_g": 1.0,
+   "role": "coin",
+   "id": 14,
+   "gain_db": 0.0
+  },
+  {
+   "t": 48.74,
+   "label": "tick",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 9,
+   "gain_db": 0.0
+  },
+  {
+   "t": 50.26,
+   "label": "stamp",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 22,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 54.46,
+   "label": "boom",
+   "_g": 1.0,
+   "role": "hit",
+   "id": 34,
+   "gain_db": -5.0,
+   "highpass": 140
+  },
+  {
+   "t": 54.46,
+   "label": "hit x0.40",
+   "_g": 0.4,
+   "role": "hit",
+   "id": 37,
+   "gain_db": -13.0,
+   "highpass": 140
+  },
+  {
+   "t": 60.42,
+   "label": "pop",
+   "_g": 1.0,
+   "role": "paper",
+   "id": 10,
+   "gain_db": 0.0
+  }
+ ],
+ "_draft": {
+  "source": "/home/user/youtube/mcdonalds-explainer/audio/shorts/04_the_rent_has_a_floor_events.json",
+  "events": 30,
+  "thinned": 0,
+  "thinned_by_kind": {},
+  "fused": 0,
+  "routed": {
+   "stamp": 3,
+   "hit": 4,
+   "buzz": 3,
+   "swish": 4,
+   "print": 3,
+   "tick": 7,
+   "coin": 2,
+   "boom": 2,
+   "pop": 2
+  },
+  "unmapped": {},
+  "sync": {
+   "verdict": "ok",
+   "total": 4,
+   "matched": 4,
+   "median_offset_s": 0.02,
+   "within_tol": 1.0,
+   "within_after_shift": 1.0,
+   "quarters": [],
+   "drift": false
+  },
+  "stems": null,
+  "voice": null,
+  "retimed": null,
+  "baked": {
+   "share": 0.15,
+   "chance": 0.13,
+   "at_db": 11.88,
+   "shifted_db": 6.61,
+   "quiet": 0.01
+  },
+  "baked_strong": false,
+  "keep_audio_decision": null,
+  "declared": 30,
+  "voiced": 30,
+  "clamped_quiet": 0,
+  "layer_lufs": null,
+  "base_kind": null,
+  "screen_rec": false,
+  "music_ref": [],
+  "reference_layer": [],
+  "typing_runs": [],
+  "first_event_t": 1.24,
+  "time_map": null,
+  "unlisted_synth_onsets": [],
+  "kinds_user": {
+   "pop": {
+    "ids": [
+     8,
+     10,
+     20,
+     9
+    ],
+    "role": "paper"
+   },
+   "print": {
+    "ids": [
+     36,
+     32
+    ],
+    "role": "paper"
+   },
+   "hit": {
+    "ids": [
+     39,
+     37
+    ],
+    "role": "hit"
+   },
+   "tick": {
+    "ids": [
+     33,
+     20,
+     9,
+     10
+    ],
+    "role": "paper"
+   },
+   "swish": {
+    "ids": [
+     11,
+     17,
+     24,
+     21
+    ],
+    "role": "whoosh"
+   },
+   "whoosh": {
+    "ids": [
+     15,
+     1,
+     5
+    ],
+    "role": "whoosh"
+   },
+   "stamp": {
+    "ids": [
+     22,
+     19
+    ],
+    "role": "hit"
+   },
+   "coin": {
+    "ids": [
+     7,
+     14,
+     26
+    ],
+    "role": "coin"
+   },
+   "sparkle": {
+    "ids": [
+     29
+    ],
+    "role": "chime"
+   },
+   "buzz": {
+    "ids": [
+     18,
+     27
+    ],
+    "role": "error"
+   },
+   "rise": {
+    "ids": [
+     12,
+     30
+    ],
+    "role": "riser"
+   },
+   "boom": {
+    "ids": [
+     23,
+     34,
+     28,
+     6
+    ],
+    "role": "hit"
+   },
+   "ding": {
+    "ids": [
+     38,
+     35
+    ],
+    "role": "coin"
+   }
+  }
+ }
+}
