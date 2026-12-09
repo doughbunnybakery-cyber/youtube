@@ -1,4 +1,4 @@
-# Would You Sell a $100 Gift Card for $80? — review draft (not published)
+# You Should Sell a $100 Gift Card for $80 — review draft (not published)
 
 The Business Receipt · faceless 16:9 long form · a decision game: the viewer owns a fictional restaurant and decides
 whether to send a gift-card promotion, tested against three customers, ending on what the owner would approve.
