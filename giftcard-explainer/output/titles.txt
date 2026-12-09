@@ -1,0 +1,4 @@
+en	Would You Sell a $100 Gift Card for $80?
+es	¿Venderías una tarjeta de regalo de $100 por $80?
+pt	Você venderia um cartão-presente de $100 por $80?
+hi	क्या आप $100 का गिफ्ट कार्ड $80 में बेचेंगे?
