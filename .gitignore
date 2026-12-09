@@ -18,3 +18,8 @@ mcdonalds-explainer/output/mcdonalds_draft.mp4
 mcdonalds-explainer/output/shorts/.*
 mcdonalds-explainer/output/shorts/*.wav
 mcdonalds-explainer/output/shorts/_work/
+# giftcard-explainer: regenerated locally (make_music.py, build_timeline.py, render.js, make_base.py); master > 100 MB
+giftcard-explainer/audio/*.wav
+giftcard-explainer/audio/.*
+giftcard-explainer/output/.*
+giftcard-explainer/output/giftcard_master.mp4

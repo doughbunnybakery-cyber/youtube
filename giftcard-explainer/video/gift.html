@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Would You Sell a $100 Gift Card for $80? — draft</title>
+<!-- 16:9 long-form draft, The Business Receipt's receipt world (long-form drama level 0.6). A decision game: the viewer owns a
+     fictional restaurant and decides whether to send a gift-card promotion. Every visual is a pure function of t (window.seek);
+     cue times come from the real VO word timings (video/words.js), so each number appears when the narrator says it.
+     All dollar amounts are hypothetical: a "HYPOTHETICAL · ALL NUMBERS MADE UP" badge is pinned on every frame.
+     No real company names or logos. ?scenes=2,6 builds only those scenes. -->
+<link rel="stylesheet" href="kit16.css">
+<link rel="stylesheet" href="gift.css">
+</head>
+<body>
+<div id="frame"></div>
+<script src="drama.js"></script>
+<script src="kit16.js"></script>
+<script src="words.js"></script>
+<script src="common.js"></script>
+<script src="gift_art.js"></script>
+<script src="gift_ui.js"></script>
+<script>window.SCENES = {}; window.SX = (n) => (n - 1) * 4400;</script>
+<script src="s1.js"></script><script src="s2.js"></script><script src="s3.js"></script><script src="s4.js"></script>
+<script src="s5.js"></script><script src="s6.js"></script><script src="s7.js"></script><script src="s8.js"></script>
+<script>
+(function () {
+  const K = Kit({ A: 0, drama: .6 }), C = Common(K);
+  const only = new URLSearchParams(location.search).get("scenes");
+  const want = only ? only.split(",").map(Number) : [1, 2, 3, 4, 5, 6, 7, 8];
+  for (const n of want) if (SCENES[n]) SCENES[n](K, C);
+  C.finish();
+  // pinned on every frame: all dollar amounts in this video are hypothetical
+  const pin = document.createElement("div"); pin.className = "pinhyp"; pin.textContent = "HYPOTHETICAL · ALL NUMBERS MADE UP";
+  document.getElementById("frame").insertBefore(pin, document.getElementById("lamp"));
+})();
+</script>
+</body>
+</html>
