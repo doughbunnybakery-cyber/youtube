@@ -1,0 +1,133 @@
+0	Seu restaurante está prestes a vender um cartão-presente de 100 dólares por 80.
+1	A oferta já está escrita.
+2	O e-mail está pronto para sair.
+3	Só falta você clicar em enviar.
+4	Seu gerente acha que vai trazer clientes.
+5	Seu contador quer saber quais clientes.
+6	Você tem dez segundos para decidir.
+7	Enviar?
+8	Ou cancelar?
+9	Antes de escolher, o trato é este.
+10	Um cliente te dá 80 dólares hoje.
+11	Em troca, ele pode voltar e pedir 100 dólares em comida.
+12	Todos os números desta história são inventados.
+13	A pergunta é se você ainda aceitaria o trato sabendo quem está comprando.
+14	Vamos clicar em enviar e ver quem entra.
+15	O primeiro cliente chega na terça.
+16	Você o reconhece antes de ele chegar ao balcão.
+17	Ele pede com você o tempo todo.
+18	Na verdade, ele já planejava gastar 100 dólares num jantar em família esta semana.
+19	Aí chegou o seu e-mail.
+20	Ele comprou o cartão-presente.
+21	Hoje à noite, ele pede o mesmo jantar que ia pedir de qualquer jeito.
+22	Quando a conta chega, ele paga com o cartão.
+23	Não sobra nada nele.
+24	Pergunte a si mesmo o que a promoção mudou.
+25	Ela o trouxe até aqui?
+26	Não.
+27	Ele já viria.
+28	Fez ele pedir mais?
+29	Não.
+30	O mesmo jantar.
+31	Fez você receber mais cedo?
+32	Sim.
+33	Uns dois dias antes.
+34	Quanto isso te custou?
+35	Vinte dólares.
+36	Você poderia colocar um pedido de 100 dólares no seu relatório e se parabenizar pela promoção.
+37	Mas você não recebeu 100 dólares desse cliente.
+38	Recebeu 80.
+39	E sem a oferta, neste cenário, você teria recebido os 100 inteiros.
+40	É por isso que seu contador perguntou quais clientes, e não quantos.
+41	Uma promoção pode ter uma ótima resposta justamente das pessoas a quem você não precisava dar desconto.
+42	Se o seu primeiro instinto foi clicar em enviar, você ainda faria isso?
+43	Guarde essa resposta.
+44	O cliente número dois acabou de chegar.
+45	É quarta-feira.
+46	O salão está quase vazio.
+47	Uma mulher entra com três amigas.
+48	Ela nunca comeu aqui.
+49	Uma dessas amigas comprou seu cartão-presente e usou como desculpa para reunir todo mundo.
+50	Elas pedem 130 dólares em comida.
+51	Usam o cartão inteiro de 100 dólares e pagam mais 30.
+52	Quanto dinheiro o restaurante recebeu por essa refeição?
+53	Não foram 130.
+54	Você recebeu 80 quando o cartão foi vendido e 30 hoje à noite.
+55	São 110 dólares no total.
+56	Agora digamos que custe 55 dólares a mais atender essa mesa: a comida, os insumos e qualquer mão de obra extra que o pedido exigiu.
+57	Sobram 55 dólares depois desses custos adicionais.
+58	Isso não são 55 dólares de lucro líquido.
+59	Você ainda tem o aluguel, o seguro e as outras contas que paga para manter o restaurante aberto.
+60	Mas compare com o que teria acontecido sem a oferta.
+61	Neste exemplo, a mesa teria ficado vazia.
+62	Em vez disso, você recebeu 110 dólares e gastou 55 a mais para atendê-la.
+63	Essa é a versão de quarta-feira.
+64	Leve exatamente o mesmo grupo para sábado à noite.
+65	O mesmo pedido.
+66	O mesmo cartão-presente.
+67	Os mesmos 30 dólares a mais.
+68	Há uma diferença: agora você tem lista de espera.
+69	Suponha que acomodar esse grupo signifique recusar outro grupo que teria pedido a mesma refeição e pago os 130 dólares inteiros.
+70	Então a sua comparação não é 110 dólares contra uma mesa vazia.
+71	É 110 dólares contra 130.
+72	Você não mudou a oferta.
+73	Você não mudou o pedido.
+74	A única coisa que mudou foi a mesa que os clientes ocuparam: uma que teria ficado vazia, ou uma que você poderia ter vendido a preço cheio.
+75	Agora olhe o e-mail de novo.
+76	Ele diz quem pode comprar o cartão.
+77	Não diz quando essas pessoas vão aparecer.
+78	O cliente número três nem apareceu.
+79	Imagine abrir a conta bancária do restaurante na manhã seguinte à venda.
+80	Você vendeu cem cartões a 80 dólares cada.
+81	Há 8.000 dólares a mais na conta.
+82	Enquanto isso, esses cartões dão aos clientes 10.000 dólares em poder de compra no seu restaurante.
+83	E aí o freezer quebra.
+84	O conserto vai levar uma boa parte desse dinheiro.
+85	Você pode usá-lo?
+86	Nesta hipótese, sim.
+87	Está na sua conta.
+88	Mas consertar o freezer não cancela um único cartão-presente.
+89	Quando as pessoas vierem usá-los, você ainda vai ter que servir as refeições.
+90	Imagine uma sexta-feira em que vários grupos aparecem com cartões e pedem quase exatamente o valor deles.
+91	A cozinha está cheia.
+92	A comida está saindo.
+93	A equipe continua recebendo.
+94	Mas essas mesas podem trazer pouquíssimo dinheiro novo naquela noite, porque você recebeu a maior parte semanas atrás.
+95	Isso não quer dizer que a promoção fracassou.
+96	Quer dizer que o dinheiro entrou num dia e parte do trabalho veio em outro.
+97	Se você já gastou o dinheiro, um salão lotado não vai voltar o relógio.
+98	E sim, um cliente pode esquecer o cartão numa gaveta.
+99	Mas no momento em que você clica em enviar, não sabe em que gaveta ele vai parar nem quando alguém vai arrumá-la.
+100	Se a promoção só parece boa quando muitos clientes nunca usam o que compraram, não é uma aposta em que eu basearia meu plano.
+101	Então.
+102	De volta ao notebook.
+103	Você tem um cliente fiel que pagou menos pelo jantar que ele já ia comprar.
+104	Um grupo que ocupou uma mesa vazia na quarta, mas que no sábado teria tirado o lugar de uma mesa a preço cheio.
+105	E uma pilha de cartões que as pessoas ainda podem trazer depois que você gastou o dinheiro.
+106	Eu enviaria o e-mail?
+107	Este não.
+108	Se o meu problema é um salão vazio na quarta-feira, eu testaria uma oferta feita para a quarta.
+109	Esqueça vender 100 dólares de consumo futuro para qualquer um que abra o e-mail.
+110	Experimente, em vez disso, um pequeno especial de jantar de quarta, claramente identificado.
+111	Limite a poucas mesas, deixe o preço claro e veja quem realmente reserva.
+112	O teste não é se o especial esgota.
+113	Se esgotar porque seus clientes fiéis trocaram o preço cheio de quarta por pagar menos na quarta, você aprendeu algo, mas não o que esperava.
+114	Eu ia querer saber se esses lugares teriam ficado vazios de outra forma, quanto custou a mais atendê-los e se precisei recusar alguém para encaixá-los.
+115	Eu não saberia isso perfeitamente depois de uma noite.
+116	Mas saberia mais do que com um relatório de e-mail dizendo que cem pessoas clicaram em comprar.
+117	Agora, se o meu problema fosse precisar de dinheiro antes do vencimento de uma conta, eu faria outra pergunta.
+118	Não: “Consigo levantar 8.000 dólares neste fim de semana?” Neste exemplo, eu já sei a resposta.
+119	Eu perguntaria: “Depois de pagar essa conta, o que vou usar para cobrir comida e mão de obra quando os cartões voltarem?” A mesma promoção.
+120	Dois problemas diferentes.
+121	Uma boa resposta para um não é necessariamente uma boa resposta para o outro.
+122	Então, esta é a sua decisão final.
+123	Você é o dono.
+124	Você consegue vender cem cartões até hoje à noite.
+125	Você sabe que o dinheiro entra amanhã.
+126	Você não sabe se quem está comprando são clientes novos, clientes fiéis ou uma mistura dos dois.
+127	Você envia, muda a oferta ou fecha o notebook?
+128	Deixe sua decisão nos comentários.
+129	Me interessa mais o que faria você mudar de ideia do que qual botão você apertaria.
+130	Este é o The Business Receipt.
+131	Aquele cartão de 100 dólares não era um único trato.
+132	Era um trato diferente a cada vez que alguém passava pela porta.

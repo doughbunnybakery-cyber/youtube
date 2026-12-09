@@ -1,0 +1,133 @@
+0	Tu restaurante está a punto de vender una tarjeta de regalo de 100 dólares por 80.
+1	La oferta ya está escrita.
+2	El correo está listo para enviarse.
+3	Solo falta que pulses enviar.
+4	Tu gerente cree que atraerá clientes.
+5	Tu contador quiere saber qué clientes.
+6	Tienes diez segundos para decidir.
+7	¿La envías?
+8	¿O la cancelas?
+9	Antes de elegir, este es el trato.
+10	Un cliente te da 80 dólares hoy.
+11	A cambio, puede volver y pedir 100 dólares en comida.
+12	Todas las cifras de esta historia son inventadas.
+13	La pregunta es si aceptarías el trato una vez que sepas quién compra.
+14	Pulsemos enviar y veamos quién entra.
+15	El primer cliente llega el martes.
+16	Lo reconoces antes de que llegue al mostrador.
+17	Te pide todo el tiempo.
+18	De hecho, ya pensaba gastar 100 dólares en una cena familiar esta semana.
+19	Entonces llegó tu correo.
+20	Compró la tarjeta de regalo.
+21	Esta noche pide la misma cena que iba a pedir de todos modos.
+22	Cuando llega la cuenta, paga con la tarjeta.
+23	No le queda nada.
+24	Pregúntate qué cambió la promoción.
+25	¿Lo hizo venir?
+26	No.
+27	Ya iba a venir.
+28	¿Hizo que pidiera más?
+29	No.
+30	La misma cena.
+31	¿Hizo que te pagaran antes?
+32	Sí.
+33	Por un par de días.
+34	¿Cuánto te costó?
+35	Veinte dólares.
+36	Podrías poner un pedido de 100 dólares en tu informe y felicitarte por la promoción.
+37	Pero no recibiste 100 dólares de ese cliente.
+38	Recibiste 80.
+39	Y sin la oferta, en este escenario, habrías recibido los 100 completos.
+40	Por eso tu contador preguntó qué clientes, no cuántos.
+41	Una promoción puede tener una gran respuesta justo de las personas a las que no necesitabas darles un descuento.
+42	Si tu primer instinto fue pulsar enviar, ¿todavía lo harías?
+43	Guarda esa respuesta.
+44	Acaba de llegar el cliente número dos.
+45	Es miércoles.
+46	El comedor está casi vacío.
+47	Una mujer entra con tres amigas.
+48	Nunca ha comido aquí.
+49	Una de esas amigas compró tu tarjeta de regalo y la usó como excusa para reunir a todas.
+50	Piden 130 dólares en comida.
+51	Usan toda la tarjeta de 100 dólares y pagan 30 dólares más.
+52	¿Cuánto dinero recibió el restaurante por esa comida?
+53	No 130.
+54	Cobraste 80 cuando se vendió la tarjeta y 30 esta noche.
+55	Eso son 110 dólares en total.
+56	Ahora digamos que te cuesta 55 dólares extra atender esa mesa: la comida, los insumos y cualquier mano de obra extra que necesitaste para el pedido.
+57	Te quedan 55 dólares después de esos costos adicionales.
+58	Eso no son 55 dólares de ganancia neta.
+59	Todavía tienes el alquiler, el seguro y las demás cuentas que pagas para mantener abierto el restaurante.
+60	Pero compáralo con lo que habría pasado sin la oferta.
+61	En este ejemplo, la mesa habría seguido vacía.
+62	En cambio, cobraste 110 dólares y gastaste 55 extra para atenderla.
+63	Esa es la versión del miércoles.
+64	Mueve exactamente el mismo grupo al sábado por la noche.
+65	El mismo pedido.
+66	La misma tarjeta de regalo.
+67	Los mismos 30 dólares extra.
+68	Hay una diferencia: ahora tienes lista de espera.
+69	Supón que sentar a ese grupo significa rechazar a otro grupo que habría pedido la misma comida y pagado los 130 dólares completos.
+70	Entonces tu comparación no es 110 dólares contra una mesa vacía.
+71	Es 110 dólares contra 130.
+72	No cambiaste la oferta.
+73	No cambiaste el pedido.
+74	Lo único que cambió fue qué mesa ocuparon: una que habría quedado vacía, o una que podrías haber vendido a precio completo.
+75	Ahora mira el correo otra vez.
+76	Dice quién puede comprar la tarjeta.
+77	No te dice cuándo van a aparecer.
+78	El cliente número tres no ha aparecido en absoluto.
+79	Imagina que abres la cuenta bancaria del restaurante la mañana después de la venta.
+80	Vendiste cien tarjetas a 80 dólares cada una.
+81	Hay 8.000 dólares más en la cuenta.
+82	Mientras tanto, esas tarjetas les dan a los clientes 10.000 dólares de poder de compra en tu restaurante.
+83	Y entonces se rompe el congelador.
+84	La reparación se llevará una buena parte de ese dinero.
+85	¿Puedes usarlo?
+86	En este caso hipotético, sí.
+87	Está en tu cuenta.
+88	Pero arreglar el congelador no cancela ni una sola tarjeta de regalo.
+89	Cuando la gente venga a usarlas, igual tienes que servir las comidas.
+90	Imagina un viernes en que varios grupos llegan con tarjetas y piden casi exactamente lo que tienen en ellas.
+91	La cocina está a tope.
+92	La comida sale.
+93	Al personal igual hay que pagarle.
+94	Pero esas mesas podrían traer muy poco dinero nuevo esa noche, porque cobraste la mayor parte hace semanas.
+95	Eso no significa que la promoción fracasó.
+96	Significa que el dinero entró un día y parte del trabajo llegó otro.
+97	Si ya gastaste el dinero, un comedor lleno no va a retroceder el reloj.
+98	Y sí, un cliente podría olvidar la tarjeta en un cajón.
+99	Pero en el momento en que pulsas enviar, no sabes en qué cajón terminará ni cuándo alguien lo va a vaciar.
+100	Si la promoción solo se ve bien cuando muchos clientes nunca usan lo que compraron, no es una apuesta sobre la que yo construiría mi plan.
+101	Entonces.
+102	De vuelta a la laptop.
+103	Tienes un cliente habitual que pagó menos por la cena que ya iba a comprar.
+104	Un grupo que llenó una mesa vacía el miércoles, pero que el sábado habría desplazado a una mesa de precio completo.
+105	Y un montón de tarjetas que la gente todavía puede traer después de que gastaste el dinero.
+106	¿Enviaría yo el correo?
+107	Este no.
+108	Si mi problema es un comedor vacío los miércoles, probaría una oferta pensada para el miércoles.
+109	Olvídate de vender 100 dólares de consumo futuro a cualquiera que abra el correo.
+110	Prueba en cambio un pequeño especial de cena de miércoles, claramente identificado.
+111	Limítalo a unas pocas mesas, deja claro el precio y mira quién reserva de verdad.
+112	La prueba no es si el especial se agota.
+113	Si se agota porque tus clientes habituales pasaron de pagar precio completo el miércoles a pagar menos el miércoles, aprendiste algo, pero no es lo que esperabas.
+114	Yo querría saber si esos asientos habrían quedado vacíos de otra forma, cuánto costó de más atenderlos y si tuve que rechazar a alguien para hacerles lugar.
+115	No lo sabría a la perfección después de una noche.
+116	Pero sabría más que con un informe de correo que dijera que cien personas hicieron clic en comprar.
+117	Ahora, si mi problema fuera que necesitaba dinero antes de que venciera una cuenta, haría otra pregunta.
+118	No: «¿Puedo juntar 8.000 dólares este fin de semana?». En este ejemplo ya sé la respuesta.
+119	Preguntaría: «Después de pagar esa cuenta, ¿con qué voy a cubrir la comida y la mano de obra cuando vuelvan las tarjetas?». La misma promoción.
+120	Dos problemas distintos.
+121	Una buena respuesta a uno no es necesariamente una buena respuesta al otro.
+122	Así que esta es tu decisión final.
+123	Tú eres el dueño.
+124	Puedes vender cien tarjetas antes de esta noche.
+125	Sabes que el dinero entrará mañana.
+126	No sabes si quienes las compran son clientes nuevos, habituales o una mezcla de ambos.
+127	¿La envías, cambias la oferta o cierras la laptop?
+128	Deja tu decisión en los comentarios.
+129	Me interesa más qué te haría cambiar de opinión que qué botón presionarías.
+130	Esto es The Business Receipt.
+131	Esa tarjeta de 100 dólares no era un solo trato.
+132	Era un trato distinto cada vez que alguien cruzaba la puerta.

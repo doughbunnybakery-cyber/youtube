@@ -1,0 +1,883 @@
+1
+00:00:00,800 --> 00:00:03,280
+Seu restaurante está prestes
+a vender um cartão-presente
+
+2
+00:00:03,280 --> 00:00:05,240
+de 100 dólares por 80.
+
+3
+00:00:05,240 --> 00:00:06,960
+A oferta já está escrita.
+
+4
+00:00:06,960 --> 00:00:08,800
+O e-mail está pronto para sair.
+
+5
+00:00:08,800 --> 00:00:11,200
+Só falta você clicar em enviar.
+
+6
+00:00:11,200 --> 00:00:13,480
+Seu gerente acha que vai trazer clientes.
+
+7
+00:00:13,480 --> 00:00:16,200
+Seu contador quer saber quais clientes.
+
+8
+00:00:16,200 --> 00:00:18,520
+Você tem dez segundos para decidir.
+
+9
+00:00:18,520 --> 00:00:19,160
+Enviar?
+
+10
+00:00:19,160 --> 00:00:20,560
+Ou cancelar?
+
+11
+00:00:20,560 --> 00:00:22,520
+Antes de escolher, o trato é este.
+
+12
+00:00:22,520 --> 00:00:25,120
+Um cliente te dá 80 dólares hoje.
+
+13
+00:00:25,120 --> 00:00:27,520
+Em troca, ele pode voltar e pedir 100
+
+14
+00:00:27,520 --> 00:00:28,960
+dólares em comida.
+
+15
+00:00:28,960 --> 00:00:31,120
+Todos os números desta
+história são inventados.
+
+16
+00:00:31,120 --> 00:00:33,120
+A pergunta é se você
+ainda aceitaria o trato
+
+17
+00:00:33,120 --> 00:00:35,520
+sabendo quem está comprando.
+
+18
+00:00:35,520 --> 00:00:37,690
+Vamos clicar em enviar e ver quem entra.
+
+19
+00:00:38,698 --> 00:00:41,258
+O primeiro cliente chega na terça.
+
+20
+00:00:41,258 --> 00:00:43,658
+Você o reconhece antes
+de ele chegar ao balcão.
+
+21
+00:00:43,658 --> 00:00:45,658
+Ele pede com você o tempo todo.
+
+22
+00:00:45,658 --> 00:00:47,778
+Na verdade, ele já planejava gastar 100
+
+23
+00:00:47,778 --> 00:00:50,418
+dólares num jantar em família esta semana.
+
+24
+00:00:50,418 --> 00:00:52,298
+Aí chegou o seu e-mail.
+
+25
+00:00:52,298 --> 00:00:53,908
+Ele comprou o cartão-presente.
+
+26
+00:00:53,938 --> 00:00:55,978
+Hoje à noite, ele pede o
+mesmo jantar que ia pedir
+
+27
+00:00:55,978 --> 00:00:57,338
+de qualquer jeito.
+
+28
+00:00:57,338 --> 00:00:59,858
+Quando a conta chega,
+ele paga com o cartão.
+
+29
+00:00:59,858 --> 00:01:01,698
+Não sobra nada nele.
+
+30
+00:01:01,698 --> 00:01:04,218
+Pergunte a si mesmo o
+que a promoção mudou.
+
+31
+00:01:04,218 --> 00:01:05,418
+Ela o trouxe até aqui?
+
+32
+00:01:05,418 --> 00:01:05,978
+Não.
+
+33
+00:01:05,978 --> 00:01:07,338
+Ele já viria.
+
+34
+00:01:07,338 --> 00:01:09,018
+Fez ele pedir mais?
+
+35
+00:01:09,018 --> 00:01:09,658
+Não.
+
+36
+00:01:09,658 --> 00:01:10,538
+O mesmo jantar.
+
+37
+00:01:10,538 --> 00:01:12,458
+Fez você receber mais cedo?
+
+38
+00:01:12,458 --> 00:01:13,018
+Sim.
+
+39
+00:01:13,018 --> 00:01:14,458
+Uns dois dias antes.
+
+40
+00:01:14,458 --> 00:01:15,818
+Quanto isso te custou?
+
+41
+00:01:15,818 --> 00:01:17,178
+Vinte dólares.
+
+42
+00:01:17,178 --> 00:01:19,018
+Você poderia colocar um
+pedido de 100 dólares
+
+43
+00:01:19,018 --> 00:01:21,738
+no seu relatório e se
+parabenizar pela promoção.
+
+44
+00:01:21,738 --> 00:01:23,578
+Mas você não recebeu 100 dólares desse
+
+45
+00:01:23,578 --> 00:01:24,338
+cliente.
+
+46
+00:01:24,338 --> 00:01:25,498
+Recebeu 80.
+
+47
+00:01:25,498 --> 00:01:27,658
+E sem a oferta, neste cenário,
+
+48
+00:01:27,658 --> 00:01:29,658
+você teria recebido os 100 inteiros.
+
+49
+00:01:29,658 --> 00:01:32,418
+É por isso que seu contador
+perguntou quais clientes,
+
+50
+00:01:32,418 --> 00:01:33,578
+e não quantos.
+
+51
+00:01:33,578 --> 00:01:36,298
+Uma promoção pode ter uma
+ótima resposta justamente
+
+52
+00:01:36,298 --> 00:01:38,458
+das pessoas a quem você não precisava dar
+
+53
+00:01:38,458 --> 00:01:39,058
+desconto.
+
+54
+00:01:39,058 --> 00:01:41,338
+Se o seu primeiro instinto
+foi clicar em enviar,
+
+55
+00:01:41,338 --> 00:01:42,538
+você ainda faria isso?
+
+56
+00:01:42,538 --> 00:01:43,578
+Guarde essa resposta.
+
+57
+00:01:43,578 --> 00:01:45,188
+O cliente número dois acabou de chegar.
+
+58
+00:01:46,192 --> 00:01:47,322
+É quarta-feira.
+
+59
+00:01:47,392 --> 00:01:49,402
+O salão está quase vazio.
+
+60
+00:01:49,552 --> 00:01:51,712
+Uma mulher entra com três amigas.
+
+61
+00:01:51,712 --> 00:01:53,162
+Ela nunca comeu aqui.
+
+62
+00:01:53,392 --> 00:01:55,392
+Uma dessas amigas comprou
+seu cartão-presente
+
+63
+00:01:55,392 --> 00:01:57,802
+e usou como desculpa
+para reunir todo mundo.
+
+64
+00:01:58,032 --> 00:02:00,192
+Elas pedem 130 dólares em
+
+65
+00:02:00,192 --> 00:02:00,922
+comida.
+
+66
+00:02:01,072 --> 00:02:03,312
+Usam o cartão inteiro de 100 dólares
+
+67
+00:02:03,312 --> 00:02:04,842
+e pagam mais 30.
+
+68
+00:02:05,072 --> 00:02:07,152
+Quanto dinheiro o
+restaurante recebeu por essa
+
+69
+00:02:07,152 --> 00:02:08,002
+refeição?
+
+70
+00:02:08,112 --> 00:02:09,632
+Não foram 130.
+
+71
+00:02:09,632 --> 00:02:11,952
+Você recebeu 80 quando
+o cartão foi vendido e
+
+72
+00:02:11,952 --> 00:02:13,072
+30 hoje à noite.
+
+73
+00:02:13,072 --> 00:02:15,632
+São 110 dólares no total.
+
+74
+00:02:15,632 --> 00:02:17,792
+Agora digamos que custe 55 dólares a mais
+
+75
+00:02:17,792 --> 00:02:19,472
+atender essa mesa: a comida,
+
+76
+00:02:19,472 --> 00:02:21,872
+os insumos e qualquer mão de obra extra
+
+77
+00:02:21,872 --> 00:02:23,202
+que o pedido exigiu.
+
+78
+00:02:23,232 --> 00:02:25,832
+Sobram 55 dólares depois desses custos
+
+79
+00:02:25,832 --> 00:02:27,072
+adicionais.
+
+80
+00:02:27,072 --> 00:02:29,562
+Isso não são 55 dólares de lucro líquido.
+
+81
+00:02:29,632 --> 00:02:31,339
+Você ainda tem o aluguel, o seguro e as
+
+82
+00:02:31,339 --> 00:02:33,072
+outras contas que paga
+para manter o restaurante
+
+83
+00:02:33,072 --> 00:02:33,642
+aberto.
+
+84
+00:02:33,952 --> 00:02:35,792
+Mas compare com o que teria acontecido
+
+85
+00:02:35,792 --> 00:02:37,002
+sem a oferta.
+
+86
+00:02:37,152 --> 00:02:39,232
+Neste exemplo, a mesa teria ficado
+
+87
+00:02:39,232 --> 00:02:40,032
+vazia.
+
+88
+00:02:40,032 --> 00:02:42,752
+Em vez disso, você recebeu 110 dólares e
+
+89
+00:02:42,752 --> 00:02:45,242
+gastou 55 a mais para atendê-la.
+
+90
+00:02:45,472 --> 00:02:47,402
+Essa é a versão de quarta-feira.
+
+91
+00:02:48,409 --> 00:02:51,209
+Leve exatamente o mesmo
+grupo para sábado à noite.
+
+92
+00:02:51,209 --> 00:02:52,089
+O mesmo pedido.
+
+93
+00:02:52,089 --> 00:02:53,209
+O mesmo cartão-presente.
+
+94
+00:02:53,209 --> 00:02:54,979
+Os mesmos 30 dólares a mais.
+
+95
+00:02:55,209 --> 00:02:58,649
+Há uma diferença: agora
+você tem lista de espera.
+
+96
+00:02:58,649 --> 00:03:00,969
+Suponha que acomodar esse grupo signifique
+
+97
+00:03:00,969 --> 00:03:03,129
+recusar outro grupo que teria pedido a
+
+98
+00:03:03,129 --> 00:03:06,089
+mesma refeição e pago
+os 130 dólares inteiros.
+
+99
+00:03:06,089 --> 00:03:08,089
+Então a sua comparação não é 110 dólares
+
+100
+00:03:08,089 --> 00:03:09,969
+contra uma mesa vazia.
+
+101
+00:03:09,969 --> 00:03:12,169
+É 110 dólares contra
+
+102
+00:03:12,169 --> 00:03:13,169
+130.
+
+103
+00:03:13,169 --> 00:03:14,529
+Você não mudou a oferta.
+
+104
+00:03:14,529 --> 00:03:16,049
+Você não mudou o pedido.
+
+105
+00:03:16,049 --> 00:03:18,969
+A única coisa que mudou foi a
+mesa que os clientes ocuparam:
+
+106
+00:03:18,969 --> 00:03:20,449
+uma que teria ficado vazia,
+
+107
+00:03:20,449 --> 00:03:22,969
+ou uma que você poderia
+ter vendido a preço cheio.
+
+108
+00:03:22,969 --> 00:03:24,729
+Agora olhe o e-mail de novo.
+
+109
+00:03:24,729 --> 00:03:26,649
+Ele diz quem pode comprar o cartão.
+
+110
+00:03:26,649 --> 00:03:28,899
+Não diz quando essas pessoas vão aparecer.
+
+111
+00:03:29,912 --> 00:03:32,642
+O cliente número três nem apareceu.
+
+112
+00:03:32,712 --> 00:03:34,752
+Imagine abrir a conta
+bancária do restaurante
+
+113
+00:03:34,752 --> 00:03:36,392
+na manhã seguinte à venda.
+
+114
+00:03:36,392 --> 00:03:39,312
+Você vendeu cem cartões a 80 dólares cada.
+
+115
+00:03:39,312 --> 00:03:42,152
+Há 8.000 dólares a mais na conta.
+
+116
+00:03:42,152 --> 00:03:44,912
+Enquanto isso, esses cartões
+dão aos clientes 10.000
+
+117
+00:03:44,912 --> 00:03:47,379
+dólares em poder de
+compra no seu restaurante.
+
+118
+00:03:47,379 --> 00:03:49,392
+E aí o freezer quebra.
+
+119
+00:03:49,392 --> 00:03:52,152
+O conserto vai levar uma
+boa parte desse dinheiro.
+
+120
+00:03:52,152 --> 00:03:53,192
+Você pode usá-lo?
+
+121
+00:03:53,192 --> 00:03:55,072
+Nesta hipótese, sim.
+
+122
+00:03:55,072 --> 00:03:56,232
+Está na sua conta.
+
+123
+00:03:56,232 --> 00:03:58,872
+Mas consertar o freezer
+não cancela um único
+
+124
+00:03:58,872 --> 00:03:59,752
+cartão-presente.
+
+125
+00:03:59,752 --> 00:04:01,272
+Quando as pessoas vierem usá-los,
+
+126
+00:04:01,272 --> 00:04:03,392
+você ainda vai ter que
+servir as refeições.
+
+127
+00:04:03,392 --> 00:04:05,592
+Imagine uma sexta-feira
+em que vários grupos
+
+128
+00:04:05,592 --> 00:04:08,072
+aparecem com cartões e pedem
+quase exatamente o valor
+
+129
+00:04:08,072 --> 00:04:08,552
+deles.
+
+130
+00:04:08,552 --> 00:04:09,952
+A cozinha está cheia.
+
+131
+00:04:09,952 --> 00:04:11,152
+A comida está saindo.
+
+132
+00:04:11,152 --> 00:04:12,765
+A equipe continua recebendo.
+
+133
+00:04:12,765 --> 00:04:14,992
+Mas essas mesas podem
+trazer pouquíssimo dinheiro
+
+134
+00:04:14,992 --> 00:04:17,192
+novo naquela noite, porque
+você recebeu a maior
+
+135
+00:04:17,192 --> 00:04:18,579
+parte semanas atrás.
+
+136
+00:04:18,579 --> 00:04:20,525
+Isso não quer dizer que
+a promoção fracassou.
+
+137
+00:04:20,525 --> 00:04:22,912
+Quer dizer que o dinheiro
+entrou num dia e parte
+
+138
+00:04:22,912 --> 00:04:24,605
+do trabalho veio em outro.
+
+139
+00:04:24,605 --> 00:04:26,232
+Se você já gastou o dinheiro,
+
+140
+00:04:26,232 --> 00:04:29,042
+um salão lotado não vai voltar o relógio.
+
+141
+00:04:30,040 --> 00:04:32,840
+E sim, um cliente pode
+esquecer o cartão numa
+
+142
+00:04:32,840 --> 00:04:33,760
+gaveta.
+
+143
+00:04:33,760 --> 00:04:35,440
+Mas no momento em que você clica
+
+144
+00:04:35,440 --> 00:04:37,560
+em enviar, não sabe em que gaveta ele vai
+
+145
+00:04:37,560 --> 00:04:39,440
+parar nem quando alguém vai arrumá-la.
+
+146
+00:04:39,440 --> 00:04:41,560
+Se a promoção só parece boa quando muitos
+
+147
+00:04:41,560 --> 00:04:43,960
+clientes nunca usam o que compraram,
+
+148
+00:04:43,960 --> 00:04:46,560
+não é uma aposta em que
+eu basearia meu plano.
+
+149
+00:04:46,560 --> 00:04:47,080
+Então.
+
+150
+00:04:47,080 --> 00:04:48,320
+De volta ao notebook.
+
+151
+00:04:48,320 --> 00:04:50,440
+Você tem um cliente fiel
+que pagou menos pelo
+
+152
+00:04:50,440 --> 00:04:52,280
+jantar que ele já ia comprar.
+
+153
+00:04:52,280 --> 00:04:54,840
+Um grupo que ocupou uma mesa
+vazia na quarta, mas que
+
+154
+00:04:54,840 --> 00:04:56,760
+no sábado teria tirado
+o lugar de uma mesa a
+
+155
+00:04:56,760 --> 00:04:57,600
+preço cheio.
+
+156
+00:04:57,600 --> 00:04:59,720
+E uma pilha de cartões
+que as pessoas ainda podem
+
+157
+00:04:59,720 --> 00:05:01,880
+trazer depois que você gastou o dinheiro.
+
+158
+00:05:01,880 --> 00:05:03,320
+Eu enviaria o e-mail?
+
+159
+00:05:03,320 --> 00:05:04,530
+Este não.
+
+160
+00:05:05,534 --> 00:05:08,614
+Se o meu problema é um
+salão vazio na quarta-feira,
+
+161
+00:05:08,614 --> 00:05:11,054
+eu testaria uma oferta
+feita para a quarta.
+
+162
+00:05:11,054 --> 00:05:13,654
+Esqueça vender 100 dólares
+de consumo futuro para
+
+163
+00:05:13,654 --> 00:05:15,694
+qualquer um que abra o e-mail.
+
+164
+00:05:15,694 --> 00:05:18,654
+Experimente, em vez disso, um
+pequeno especial de jantar de quarta,
+
+165
+00:05:18,654 --> 00:05:20,014
+claramente identificado.
+
+166
+00:05:20,014 --> 00:05:21,534
+Limite a poucas mesas,
+
+167
+00:05:21,534 --> 00:05:24,544
+deixe o preço claro e veja
+quem realmente reserva.
+
+168
+00:05:24,574 --> 00:05:27,144
+O teste não é se o especial esgota.
+
+169
+00:05:27,214 --> 00:05:29,214
+Se esgotar porque seus clientes fiéis
+
+170
+00:05:29,214 --> 00:05:31,534
+trocaram o preço cheio de quarta por
+
+171
+00:05:31,534 --> 00:05:33,894
+pagar menos na quarta, você aprendeu algo,
+
+172
+00:05:33,894 --> 00:05:35,784
+mas não o que esperava.
+
+173
+00:05:35,934 --> 00:05:37,734
+Eu ia querer saber se esses lugares teriam
+
+174
+00:05:37,734 --> 00:05:40,334
+ficado vazios de outra
+forma, quanto custou
+
+175
+00:05:40,334 --> 00:05:42,694
+a mais atendê-los e se
+precisei recusar alguém
+
+176
+00:05:42,694 --> 00:05:44,054
+para encaixá-los.
+
+177
+00:05:44,054 --> 00:05:46,494
+Eu não saberia isso perfeitamente
+depois de uma noite.
+
+178
+00:05:46,494 --> 00:05:48,414
+Mas saberia mais do
+que com um relatório de
+
+179
+00:05:48,414 --> 00:05:51,384
+e-mail dizendo que cem
+pessoas clicaram em comprar.
+
+180
+00:05:52,391 --> 00:05:55,071
+Agora, se o meu problema fosse
+precisar de dinheiro antes
+
+181
+00:05:55,071 --> 00:05:57,841
+do vencimento de uma conta,
+eu faria outra pergunta.
+
+182
+00:05:57,991 --> 00:06:00,311
+Não: “Consigo levantar 8.000 dólares neste
+
+183
+00:06:00,311 --> 00:06:02,471
+fim de semana?” Neste exemplo, eu já sei a
+
+184
+00:06:02,471 --> 00:06:03,201
+resposta.
+
+185
+00:06:03,431 --> 00:06:06,031
+Eu perguntaria: “Depois
+de pagar essa conta,
+
+186
+00:06:06,031 --> 00:06:08,311
+o que vou usar para cobrir comida e mão de
+
+187
+00:06:08,311 --> 00:06:11,111
+obra quando os cartões
+voltarem?” A mesma promoção.
+
+188
+00:06:11,111 --> 00:06:12,711
+Dois problemas diferentes.
+
+189
+00:06:12,711 --> 00:06:15,191
+Uma boa resposta para um não
+é necessariamente uma boa
+
+190
+00:06:15,191 --> 00:06:16,601
+resposta para o outro.
+
+191
+00:06:16,711 --> 00:06:18,311
+Então, esta é a sua decisão final.
+
+192
+00:06:18,311 --> 00:06:19,191
+Você é o dono.
+
+193
+00:06:19,191 --> 00:06:21,431
+Você consegue vender cem
+cartões até hoje à noite.
+
+194
+00:06:21,431 --> 00:06:23,441
+Você sabe que o dinheiro entra amanhã.
+
+195
+00:06:23,511 --> 00:06:25,431
+Você não sabe se quem está
+comprando são clientes
+
+196
+00:06:25,431 --> 00:06:27,271
+novos, clientes fiéis ou uma
+
+197
+00:06:27,271 --> 00:06:28,481
+mistura dos dois.
+
+198
+00:06:28,631 --> 00:06:30,671
+Você envia, muda a oferta ou
+
+199
+00:06:30,671 --> 00:06:32,081
+fecha o notebook?
+
+200
+00:06:32,231 --> 00:06:33,761
+Deixe sua decisão nos comentários.
+
+201
+00:06:33,831 --> 00:06:35,791
+Me interessa mais o
+que faria você mudar de
+
+202
+00:06:35,791 --> 00:06:37,841
+ideia do que qual botão você apertaria.
+
+203
+00:06:37,911 --> 00:06:39,751
+Este é o The Business Receipt.
+
+204
+00:06:39,751 --> 00:06:42,191
+Aquele cartão de 100 dólares
+não era um único trato.
+
+205
+00:06:42,191 --> 00:06:44,711
+Era um trato diferente
+a cada vez que alguém
+
+206
+00:06:44,711 --> 00:06:45,761
+passava pela porta.

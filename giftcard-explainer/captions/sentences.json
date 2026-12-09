@@ -1,0 +1,2096 @@
+[
+ {
+  "id": 0,
+  "start": "00:00:00,800",
+  "end": "00:00:05,240",
+  "cues": [
+   [
+    "00:00:00,800",
+    "00:00:03,280",
+    "Your restaurant is about to sell a hundred-dollar"
+   ],
+   [
+    "00:00:03,280",
+    "00:00:05,240",
+    "gift card for eighty bucks."
+   ]
+  ],
+  "text": "Your restaurant is about to sell a hundred-dollar gift card for eighty bucks."
+ },
+ {
+  "id": 1,
+  "start": "00:00:05,240",
+  "end": "00:00:06,960",
+  "cues": [
+   [
+    "00:00:05,240",
+    "00:00:06,960",
+    "The offer is already written."
+   ]
+  ],
+  "text": "The offer is already written."
+ },
+ {
+  "id": 2,
+  "start": "00:00:06,960",
+  "end": "00:00:08,800",
+  "cues": [
+   [
+    "00:00:06,960",
+    "00:00:08,800",
+    "The email is ready to go."
+   ]
+  ],
+  "text": "The email is ready to go."
+ },
+ {
+  "id": 3,
+  "start": "00:00:08,800",
+  "end": "00:00:11,200",
+  "cues": [
+   [
+    "00:00:08,800",
+    "00:00:11,200",
+    "All that’s left is for you to hit send."
+   ]
+  ],
+  "text": "All that’s left is for you to hit send."
+ },
+ {
+  "id": 4,
+  "start": "00:00:11,200",
+  "end": "00:00:13,480",
+  "cues": [
+   [
+    "00:00:11,200",
+    "00:00:13,480",
+    "Your manager thinks it’ll bring in customers."
+   ]
+  ],
+  "text": "Your manager thinks it’ll bring in customers."
+ },
+ {
+  "id": 5,
+  "start": "00:00:13,480",
+  "end": "00:00:16,200",
+  "cues": [
+   [
+    "00:00:13,480",
+    "00:00:16,200",
+    "Your accountant wants to know which customers."
+   ]
+  ],
+  "text": "Your accountant wants to know which customers."
+ },
+ {
+  "id": 6,
+  "start": "00:00:16,200",
+  "end": "00:00:18,520",
+  "cues": [
+   [
+    "00:00:16,200",
+    "00:00:18,520",
+    "You have ten seconds to decide."
+   ]
+  ],
+  "text": "You have ten seconds to decide."
+ },
+ {
+  "id": 7,
+  "start": "00:00:18,520",
+  "end": "00:00:19,160",
+  "cues": [
+   [
+    "00:00:18,520",
+    "00:00:19,160",
+    "Send it?"
+   ]
+  ],
+  "text": "Send it?"
+ },
+ {
+  "id": 8,
+  "start": "00:00:19,160",
+  "end": "00:00:20,560",
+  "cues": [
+   [
+    "00:00:19,160",
+    "00:00:20,560",
+    "Or shut it down?"
+   ]
+  ],
+  "text": "Or shut it down?"
+ },
+ {
+  "id": 9,
+  "start": "00:00:20,560",
+  "end": "00:00:22,520",
+  "cues": [
+   [
+    "00:00:20,560",
+    "00:00:22,520",
+    "Before you pick, here’s the deal."
+   ]
+  ],
+  "text": "Before you pick, here’s the deal."
+ },
+ {
+  "id": 10,
+  "start": "00:00:22,520",
+  "end": "00:00:25,120",
+  "cues": [
+   [
+    "00:00:22,520",
+    "00:00:25,120",
+    "A customer gives you eighty dollars today."
+   ]
+  ],
+  "text": "A customer gives you eighty dollars today."
+ },
+ {
+  "id": 11,
+  "start": "00:00:25,120",
+  "end": "00:00:28,960",
+  "cues": [
+   [
+    "00:00:25,120",
+    "00:00:27,520",
+    "In return, they can come back and order a hundred"
+   ],
+   [
+    "00:00:27,520",
+    "00:00:28,960",
+    "dollars’ worth of food."
+   ]
+  ],
+  "text": "In return, they can come back and order a hundred dollars’ worth of food."
+ },
+ {
+  "id": 12,
+  "start": "00:00:28,960",
+  "end": "00:00:31,120",
+  "cues": [
+   [
+    "00:00:28,960",
+    "00:00:31,120",
+    "All the numbers in this story are made up."
+   ]
+  ],
+  "text": "All the numbers in this story are made up."
+ },
+ {
+  "id": 13,
+  "start": "00:00:31,120",
+  "end": "00:00:35,520",
+  "cues": [
+   [
+    "00:00:31,120",
+    "00:00:33,120",
+    "The question is whether you’d still take the"
+   ],
+   [
+    "00:00:33,120",
+    "00:00:35,520",
+    "deal once you know who’s buying."
+   ]
+  ],
+  "text": "The question is whether you’d still take the deal once you know who’s buying."
+ },
+ {
+  "id": 14,
+  "start": "00:00:35,520",
+  "end": "00:00:37,690",
+  "cues": [
+   [
+    "00:00:35,520",
+    "00:00:37,690",
+    "Let’s hit send and see who walks in."
+   ]
+  ],
+  "text": "Let’s hit send and see who walks in."
+ },
+ {
+  "id": 15,
+  "start": "00:00:38,698",
+  "end": "00:00:41,258",
+  "cues": [
+   [
+    "00:00:38,698",
+    "00:00:41,258",
+    "The first customer comes in on Tuesday."
+   ]
+  ],
+  "text": "The first customer comes in on Tuesday."
+ },
+ {
+  "id": 16,
+  "start": "00:00:41,258",
+  "end": "00:00:43,658",
+  "cues": [
+   [
+    "00:00:41,258",
+    "00:00:43,658",
+    "You recognize him before he reaches the counter."
+   ]
+  ],
+  "text": "You recognize him before he reaches the counter."
+ },
+ {
+  "id": 17,
+  "start": "00:00:43,658",
+  "end": "00:00:45,658",
+  "cues": [
+   [
+    "00:00:43,658",
+    "00:00:45,658",
+    "He orders from you all the time."
+   ]
+  ],
+  "text": "He orders from you all the time."
+ },
+ {
+  "id": 18,
+  "start": "00:00:45,658",
+  "end": "00:00:50,418",
+  "cues": [
+   [
+    "00:00:45,658",
+    "00:00:47,778",
+    "In fact, he was already planning to spend a"
+   ],
+   [
+    "00:00:47,778",
+    "00:00:50,418",
+    "hundred dollars on a family dinner this week."
+   ]
+  ],
+  "text": "In fact, he was already planning to spend a hundred dollars on a family dinner this week."
+ },
+ {
+  "id": 19,
+  "start": "00:00:50,418",
+  "end": "00:00:52,298",
+  "cues": [
+   [
+    "00:00:50,418",
+    "00:00:52,298",
+    "Then your email showed up."
+   ]
+  ],
+  "text": "Then your email showed up."
+ },
+ {
+  "id": 20,
+  "start": "00:00:52,298",
+  "end": "00:00:53,908",
+  "cues": [
+   [
+    "00:00:52,298",
+    "00:00:53,908",
+    "He bought the gift card."
+   ]
+  ],
+  "text": "He bought the gift card."
+ },
+ {
+  "id": 21,
+  "start": "00:00:53,938",
+  "end": "00:00:57,338",
+  "cues": [
+   [
+    "00:00:53,938",
+    "00:00:55,978",
+    "Tonight, he orders the same dinner he was going"
+   ],
+   [
+    "00:00:55,978",
+    "00:00:57,338",
+    "to order anyway."
+   ]
+  ],
+  "text": "Tonight, he orders the same dinner he was going to order anyway."
+ },
+ {
+  "id": 22,
+  "start": "00:00:57,338",
+  "end": "00:00:59,858",
+  "cues": [
+   [
+    "00:00:57,338",
+    "00:00:59,858",
+    "When the check comes, he pays with the card."
+   ]
+  ],
+  "text": "When the check comes, he pays with the card."
+ },
+ {
+  "id": 23,
+  "start": "00:00:59,858",
+  "end": "00:01:01,698",
+  "cues": [
+   [
+    "00:00:59,858",
+    "00:01:01,698",
+    "There’s nothing left on it."
+   ]
+  ],
+  "text": "There’s nothing left on it."
+ },
+ {
+  "id": 24,
+  "start": "00:01:01,698",
+  "end": "00:01:04,218",
+  "cues": [
+   [
+    "00:01:01,698",
+    "00:01:04,218",
+    "Ask yourself what the promotion changed."
+   ]
+  ],
+  "text": "Ask yourself what the promotion changed."
+ },
+ {
+  "id": 25,
+  "start": "00:01:04,218",
+  "end": "00:01:05,418",
+  "cues": [
+   [
+    "00:01:04,218",
+    "00:01:05,418",
+    "Did it bring him in?"
+   ]
+  ],
+  "text": "Did it bring him in?"
+ },
+ {
+  "id": 26,
+  "start": "00:01:05,418",
+  "end": "00:01:05,978",
+  "cues": [
+   [
+    "00:01:05,418",
+    "00:01:05,978",
+    "No."
+   ]
+  ],
+  "text": "No."
+ },
+ {
+  "id": 27,
+  "start": "00:01:05,978",
+  "end": "00:01:07,338",
+  "cues": [
+   [
+    "00:01:05,978",
+    "00:01:07,338",
+    "He was already coming."
+   ]
+  ],
+  "text": "He was already coming."
+ },
+ {
+  "id": 28,
+  "start": "00:01:07,338",
+  "end": "00:01:09,018",
+  "cues": [
+   [
+    "00:01:07,338",
+    "00:01:09,018",
+    "Did it get him to order more?"
+   ]
+  ],
+  "text": "Did it get him to order more?"
+ },
+ {
+  "id": 29,
+  "start": "00:01:09,018",
+  "end": "00:01:09,658",
+  "cues": [
+   [
+    "00:01:09,018",
+    "00:01:09,658",
+    "No."
+   ]
+  ],
+  "text": "No."
+ },
+ {
+  "id": 30,
+  "start": "00:01:09,658",
+  "end": "00:01:10,538",
+  "cues": [
+   [
+    "00:01:09,658",
+    "00:01:10,538",
+    "Same dinner."
+   ]
+  ],
+  "text": "Same dinner."
+ },
+ {
+  "id": 31,
+  "start": "00:01:10,538",
+  "end": "00:01:12,458",
+  "cues": [
+   [
+    "00:01:10,538",
+    "00:01:12,458",
+    "Did it get you paid earlier?"
+   ]
+  ],
+  "text": "Did it get you paid earlier?"
+ },
+ {
+  "id": 32,
+  "start": "00:01:12,458",
+  "end": "00:01:13,018",
+  "cues": [
+   [
+    "00:01:12,458",
+    "00:01:13,018",
+    "Yes."
+   ]
+  ],
+  "text": "Yes."
+ },
+ {
+  "id": 33,
+  "start": "00:01:13,018",
+  "end": "00:01:14,458",
+  "cues": [
+   [
+    "00:01:13,018",
+    "00:01:14,458",
+    "By a couple of days."
+   ]
+  ],
+  "text": "By a couple of days."
+ },
+ {
+  "id": 34,
+  "start": "00:01:14,458",
+  "end": "00:01:15,818",
+  "cues": [
+   [
+    "00:01:14,458",
+    "00:01:15,818",
+    "What did that cost you?"
+   ]
+  ],
+  "text": "What did that cost you?"
+ },
+ {
+  "id": 35,
+  "start": "00:01:15,818",
+  "end": "00:01:17,178",
+  "cues": [
+   [
+    "00:01:15,818",
+    "00:01:17,178",
+    "Twenty dollars."
+   ]
+  ],
+  "text": "Twenty dollars."
+ },
+ {
+  "id": 36,
+  "start": "00:01:17,178",
+  "end": "00:01:21,738",
+  "cues": [
+   [
+    "00:01:17,178",
+    "00:01:19,018",
+    "You could put a hundred-dollar order in your"
+   ],
+   [
+    "00:01:19,018",
+    "00:01:21,738",
+    "report and congratulate yourself on the promotion."
+   ]
+  ],
+  "text": "You could put a hundred-dollar order in your report and congratulate yourself on the promotion."
+ },
+ {
+  "id": 37,
+  "start": "00:01:21,738",
+  "end": "00:01:24,338",
+  "cues": [
+   [
+    "00:01:21,738",
+    "00:01:23,578",
+    "But you didn’t get a hundred dollars from that"
+   ],
+   [
+    "00:01:23,578",
+    "00:01:24,338",
+    "customer."
+   ]
+  ],
+  "text": "But you didn’t get a hundred dollars from that customer."
+ },
+ {
+  "id": 38,
+  "start": "00:01:24,338",
+  "end": "00:01:25,498",
+  "cues": [
+   [
+    "00:01:24,338",
+    "00:01:25,498",
+    "You got eighty."
+   ]
+  ],
+  "text": "You got eighty."
+ },
+ {
+  "id": 39,
+  "start": "00:01:25,498",
+  "end": "00:01:29,658",
+  "cues": [
+   [
+    "00:01:25,498",
+    "00:01:27,658",
+    "And without the offer, in this scenario,"
+   ],
+   [
+    "00:01:27,658",
+    "00:01:29,658",
+    "you would have gotten the full hundred."
+   ]
+  ],
+  "text": "And without the offer, in this scenario, you would have gotten the full hundred."
+ },
+ {
+  "id": 40,
+  "start": "00:01:29,658",
+  "end": "00:01:33,578",
+  "cues": [
+   [
+    "00:01:29,658",
+    "00:01:32,418",
+    "This is why your accountant asked which customers,"
+   ],
+   [
+    "00:01:32,418",
+    "00:01:33,578",
+    "not how many."
+   ]
+  ],
+  "text": "This is why your accountant asked which customers, not how many."
+ },
+ {
+  "id": 41,
+  "start": "00:01:33,578",
+  "end": "00:01:39,058",
+  "cues": [
+   [
+    "00:01:33,578",
+    "00:01:36,298",
+    "A promotion can get a great response from exactly"
+   ],
+   [
+    "00:01:36,298",
+    "00:01:38,458",
+    "the people you didn’t need to give a discount"
+   ],
+   [
+    "00:01:38,458",
+    "00:01:39,058",
+    "to."
+   ]
+  ],
+  "text": "A promotion can get a great response from exactly the people you didn’t need to give a discount to."
+ },
+ {
+  "id": 42,
+  "start": "00:01:39,058",
+  "end": "00:01:42,538",
+  "cues": [
+   [
+    "00:01:39,058",
+    "00:01:41,338",
+    "If your first instinct was to hit send,"
+   ],
+   [
+    "00:01:41,338",
+    "00:01:42,538",
+    "would you still do it?"
+   ]
+  ],
+  "text": "If your first instinct was to hit send, would you still do it?"
+ },
+ {
+  "id": 43,
+  "start": "00:01:42,538",
+  "end": "00:01:43,578",
+  "cues": [
+   [
+    "00:01:42,538",
+    "00:01:43,578",
+    "Hold that answer."
+   ]
+  ],
+  "text": "Hold that answer."
+ },
+ {
+  "id": 44,
+  "start": "00:01:43,578",
+  "end": "00:01:45,188",
+  "cues": [
+   [
+    "00:01:43,578",
+    "00:01:45,188",
+    "Customer two just got here."
+   ]
+  ],
+  "text": "Customer two just got here."
+ },
+ {
+  "id": 45,
+  "start": "00:01:46,192",
+  "end": "00:01:47,322",
+  "cues": [
+   [
+    "00:01:46,192",
+    "00:01:47,322",
+    "It’s Wednesday."
+   ]
+  ],
+  "text": "It’s Wednesday."
+ },
+ {
+  "id": 46,
+  "start": "00:01:47,392",
+  "end": "00:01:49,402",
+  "cues": [
+   [
+    "00:01:47,392",
+    "00:01:49,402",
+    "The dining room is mostly empty."
+   ]
+  ],
+  "text": "The dining room is mostly empty."
+ },
+ {
+  "id": 47,
+  "start": "00:01:49,552",
+  "end": "00:01:51,712",
+  "cues": [
+   [
+    "00:01:49,552",
+    "00:01:51,712",
+    "A woman walks in with three friends."
+   ]
+  ],
+  "text": "A woman walks in with three friends."
+ },
+ {
+  "id": 48,
+  "start": "00:01:51,712",
+  "end": "00:01:53,162",
+  "cues": [
+   [
+    "00:01:51,712",
+    "00:01:53,162",
+    "She hasn’t eaten here before."
+   ]
+  ],
+  "text": "She hasn’t eaten here before."
+ },
+ {
+  "id": 49,
+  "start": "00:01:53,392",
+  "end": "00:01:57,802",
+  "cues": [
+   [
+    "00:01:53,392",
+    "00:01:55,392",
+    "One of those friends bought your gift card and"
+   ],
+   [
+    "00:01:55,392",
+    "00:01:57,802",
+    "used it as an excuse to get everyone together."
+   ]
+  ],
+  "text": "One of those friends bought your gift card and used it as an excuse to get everyone together."
+ },
+ {
+  "id": 50,
+  "start": "00:01:58,032",
+  "end": "00:02:00,922",
+  "cues": [
+   [
+    "00:01:58,032",
+    "00:02:00,192",
+    "They order a hundred and thirty dollars’ worth"
+   ],
+   [
+    "00:02:00,192",
+    "00:02:00,922",
+    "of food."
+   ]
+  ],
+  "text": "They order a hundred and thirty dollars’ worth of food."
+ },
+ {
+  "id": 51,
+  "start": "00:02:01,072",
+  "end": "00:02:04,842",
+  "cues": [
+   [
+    "00:02:01,072",
+    "00:02:03,312",
+    "They use the full hundred-dollar gift card and"
+   ],
+   [
+    "00:02:03,312",
+    "00:02:04,842",
+    "pay thirty dollars more."
+   ]
+  ],
+  "text": "They use the full hundred-dollar gift card and pay thirty dollars more."
+ },
+ {
+  "id": 52,
+  "start": "00:02:05,072",
+  "end": "00:02:08,002",
+  "cues": [
+   [
+    "00:02:05,072",
+    "00:02:07,152",
+    "How much cash did the restaurant get for that"
+   ],
+   [
+    "00:02:07,152",
+    "00:02:08,002",
+    "meal?"
+   ]
+  ],
+  "text": "How much cash did the restaurant get for that meal?"
+ },
+ {
+  "id": 53,
+  "start": "00:02:08,112",
+  "end": "00:02:09,632",
+  "cues": [
+   [
+    "00:02:08,112",
+    "00:02:09,632",
+    "Not a hundred and thirty."
+   ]
+  ],
+  "text": "Not a hundred and thirty."
+ },
+ {
+  "id": 54,
+  "start": "00:02:09,632",
+  "end": "00:02:13,072",
+  "cues": [
+   [
+    "00:02:09,632",
+    "00:02:11,952",
+    "You collected eighty when the card sold and"
+   ],
+   [
+    "00:02:11,952",
+    "00:02:13,072",
+    "thirty tonight."
+   ]
+  ],
+  "text": "You collected eighty when the card sold and thirty tonight."
+ },
+ {
+  "id": 55,
+  "start": "00:02:13,072",
+  "end": "00:02:15,632",
+  "cues": [
+   [
+    "00:02:13,072",
+    "00:02:15,632",
+    "That’s a hundred and ten dollars altogether."
+   ]
+  ],
+  "text": "That’s a hundred and ten dollars altogether."
+ },
+ {
+  "id": 56,
+  "start": "00:02:15,632",
+  "end": "00:02:23,202",
+  "cues": [
+   [
+    "00:02:15,632",
+    "00:02:17,792",
+    "Now let’s say it costs you fifty-five dollars"
+   ],
+   [
+    "00:02:17,792",
+    "00:02:19,472",
+    "extra to serve that table:"
+   ],
+   [
+    "00:02:19,472",
+    "00:02:21,872",
+    "the food, supplies, and any extra labor you"
+   ],
+   [
+    "00:02:21,872",
+    "00:02:23,202",
+    "needed for the order."
+   ]
+  ],
+  "text": "Now let’s say it costs you fifty-five dollars extra to serve that table: the food, supplies, and any extra labor you needed for the order."
+ },
+ {
+  "id": 57,
+  "start": "00:02:23,232",
+  "end": "00:02:27,072",
+  "cues": [
+   [
+    "00:02:23,232",
+    "00:02:25,832",
+    "You have fifty-five dollars left after those"
+   ],
+   [
+    "00:02:25,832",
+    "00:02:27,072",
+    "additional costs."
+   ]
+  ],
+  "text": "You have fifty-five dollars left after those additional costs."
+ },
+ {
+  "id": 58,
+  "start": "00:02:27,072",
+  "end": "00:02:29,562",
+  "cues": [
+   [
+    "00:02:27,072",
+    "00:02:29,562",
+    "That’s not fifty-five dollars of net profit."
+   ]
+  ],
+  "text": "That’s not fifty-five dollars of net profit."
+ },
+ {
+  "id": 59,
+  "start": "00:02:29,632",
+  "end": "00:02:33,642",
+  "cues": [
+   [
+    "00:02:29,632",
+    "00:02:31,339",
+    "You still have the rent, insurance,"
+   ],
+   [
+    "00:02:31,339",
+    "00:02:33,072",
+    "and other bills you pay to keep the restaurant"
+   ],
+   [
+    "00:02:33,072",
+    "00:02:33,642",
+    "open."
+   ]
+  ],
+  "text": "You still have the rent, insurance, and other bills you pay to keep the restaurant open."
+ },
+ {
+  "id": 60,
+  "start": "00:02:33,952",
+  "end": "00:02:37,002",
+  "cues": [
+   [
+    "00:02:33,952",
+    "00:02:35,792",
+    "But compare it with what would have happened"
+   ],
+   [
+    "00:02:35,792",
+    "00:02:37,002",
+    "without the offer."
+   ]
+  ],
+  "text": "But compare it with what would have happened without the offer."
+ },
+ {
+  "id": 61,
+  "start": "00:02:37,152",
+  "end": "00:02:40,032",
+  "cues": [
+   [
+    "00:02:37,152",
+    "00:02:39,232",
+    "In this example, the table would have stayed"
+   ],
+   [
+    "00:02:39,232",
+    "00:02:40,032",
+    "empty."
+   ]
+  ],
+  "text": "In this example, the table would have stayed empty."
+ },
+ {
+  "id": 62,
+  "start": "00:02:40,032",
+  "end": "00:02:45,242",
+  "cues": [
+   [
+    "00:02:40,032",
+    "00:02:42,752",
+    "Instead, you collected a hundred and ten dollars"
+   ],
+   [
+    "00:02:42,752",
+    "00:02:45,242",
+    "and spent fifty-five extra to serve it."
+   ]
+  ],
+  "text": "Instead, you collected a hundred and ten dollars and spent fifty-five extra to serve it."
+ },
+ {
+  "id": 63,
+  "start": "00:02:45,472",
+  "end": "00:02:47,402",
+  "cues": [
+   [
+    "00:02:45,472",
+    "00:02:47,402",
+    "That’s the Wednesday version."
+   ]
+  ],
+  "text": "That’s the Wednesday version."
+ },
+ {
+  "id": 64,
+  "start": "00:02:48,409",
+  "end": "00:02:51,209",
+  "cues": [
+   [
+    "00:02:48,409",
+    "00:02:51,209",
+    "Move the exact same group to Saturday night."
+   ]
+  ],
+  "text": "Move the exact same group to Saturday night."
+ },
+ {
+  "id": 65,
+  "start": "00:02:51,209",
+  "end": "00:02:52,089",
+  "cues": [
+   [
+    "00:02:51,209",
+    "00:02:52,089",
+    "Same order."
+   ]
+  ],
+  "text": "Same order."
+ },
+ {
+  "id": 66,
+  "start": "00:02:52,089",
+  "end": "00:02:53,209",
+  "cues": [
+   [
+    "00:02:52,089",
+    "00:02:53,209",
+    "Same gift card."
+   ]
+  ],
+  "text": "Same gift card."
+ },
+ {
+  "id": 67,
+  "start": "00:02:53,209",
+  "end": "00:02:54,979",
+  "cues": [
+   [
+    "00:02:53,209",
+    "00:02:54,979",
+    "Same thirty dollars extra."
+   ]
+  ],
+  "text": "Same thirty dollars extra."
+ },
+ {
+  "id": 68,
+  "start": "00:02:55,209",
+  "end": "00:02:58,649",
+  "cues": [
+   [
+    "00:02:55,209",
+    "00:02:58,649",
+    "There’s one difference: now you have a waitlist."
+   ]
+  ],
+  "text": "There’s one difference: now you have a waitlist."
+ },
+ {
+  "id": 69,
+  "start": "00:02:58,649",
+  "end": "00:03:06,089",
+  "cues": [
+   [
+    "00:02:58,649",
+    "00:03:00,969",
+    "Suppose seating that group means turning away"
+   ],
+   [
+    "00:03:00,969",
+    "00:03:03,129",
+    "another party that would have ordered the same"
+   ],
+   [
+    "00:03:03,129",
+    "00:03:06,089",
+    "meal and paid the full hundred and thirty dollars."
+   ]
+  ],
+  "text": "Suppose seating that group means turning away another party that would have ordered the same meal and paid the full hundred and thirty dollars."
+ },
+ {
+  "id": 70,
+  "start": "00:03:06,089",
+  "end": "00:03:09,969",
+  "cues": [
+   [
+    "00:03:06,089",
+    "00:03:08,089",
+    "Then your comparison isn’t a hundred and ten"
+   ],
+   [
+    "00:03:08,089",
+    "00:03:09,969",
+    "dollars versus an empty table."
+   ]
+  ],
+  "text": "Then your comparison isn’t a hundred and ten dollars versus an empty table."
+ },
+ {
+  "id": 71,
+  "start": "00:03:09,969",
+  "end": "00:03:13,169",
+  "cues": [
+   [
+    "00:03:09,969",
+    "00:03:12,169",
+    "It’s a hundred and ten dollars versus a hundred"
+   ],
+   [
+    "00:03:12,169",
+    "00:03:13,169",
+    "and thirty."
+   ]
+  ],
+  "text": "It’s a hundred and ten dollars versus a hundred and thirty."
+ },
+ {
+  "id": 72,
+  "start": "00:03:13,169",
+  "end": "00:03:14,529",
+  "cues": [
+   [
+    "00:03:13,169",
+    "00:03:14,529",
+    "You didn’t change the offer."
+   ]
+  ],
+  "text": "You didn’t change the offer."
+ },
+ {
+  "id": 73,
+  "start": "00:03:14,529",
+  "end": "00:03:16,049",
+  "cues": [
+   [
+    "00:03:14,529",
+    "00:03:16,049",
+    "You didn’t change the order."
+   ]
+  ],
+  "text": "You didn’t change the order."
+ },
+ {
+  "id": 74,
+  "start": "00:03:16,049",
+  "end": "00:03:22,969",
+  "cues": [
+   [
+    "00:03:16,049",
+    "00:03:18,969",
+    "All you changed was which table the diners took:"
+   ],
+   [
+    "00:03:18,969",
+    "00:03:20,449",
+    "one that would’ve sat empty,"
+   ],
+   [
+    "00:03:20,449",
+    "00:03:22,969",
+    "or one you could have sold at full price."
+   ]
+  ],
+  "text": "All you changed was which table the diners took: one that would’ve sat empty, or one you could have sold at full price."
+ },
+ {
+  "id": 75,
+  "start": "00:03:22,969",
+  "end": "00:03:24,729",
+  "cues": [
+   [
+    "00:03:22,969",
+    "00:03:24,729",
+    "Now look at the email again."
+   ]
+  ],
+  "text": "Now look at the email again."
+ },
+ {
+  "id": 76,
+  "start": "00:03:24,729",
+  "end": "00:03:26,649",
+  "cues": [
+   [
+    "00:03:24,729",
+    "00:03:26,649",
+    "It says who can buy the card."
+   ]
+  ],
+  "text": "It says who can buy the card."
+ },
+ {
+  "id": 77,
+  "start": "00:03:26,649",
+  "end": "00:03:28,899",
+  "cues": [
+   [
+    "00:03:26,649",
+    "00:03:28,899",
+    "It doesn’t tell you when they’ll show up."
+   ]
+  ],
+  "text": "It doesn’t tell you when they’ll show up."
+ },
+ {
+  "id": 78,
+  "start": "00:03:29,912",
+  "end": "00:03:32,642",
+  "cues": [
+   [
+    "00:03:29,912",
+    "00:03:32,642",
+    "Customer three hasn’t shown up at all."
+   ]
+  ],
+  "text": "Customer three hasn’t shown up at all."
+ },
+ {
+  "id": 79,
+  "start": "00:03:32,712",
+  "end": "00:03:36,392",
+  "cues": [
+   [
+    "00:03:32,712",
+    "00:03:34,752",
+    "Picture opening the restaurant’s bank account"
+   ],
+   [
+    "00:03:34,752",
+    "00:03:36,392",
+    "the morning after the sale."
+   ]
+  ],
+  "text": "Picture opening the restaurant’s bank account the morning after the sale."
+ },
+ {
+  "id": 80,
+  "start": "00:03:36,392",
+  "end": "00:03:39,312",
+  "cues": [
+   [
+    "00:03:36,392",
+    "00:03:39,312",
+    "You sold a hundred cards at eighty dollars each."
+   ]
+  ],
+  "text": "You sold a hundred cards at eighty dollars each."
+ },
+ {
+  "id": 81,
+  "start": "00:03:39,312",
+  "end": "00:03:42,152",
+  "cues": [
+   [
+    "00:03:39,312",
+    "00:03:42,152",
+    "There’s eight thousand dollars more in the account."
+   ]
+  ],
+  "text": "There’s eight thousand dollars more in the account."
+ },
+ {
+  "id": 82,
+  "start": "00:03:42,152",
+  "end": "00:03:47,379",
+  "cues": [
+   [
+    "00:03:42,152",
+    "00:03:44,912",
+    "Meanwhile, those cards give customers ten thousand"
+   ],
+   [
+    "00:03:44,912",
+    "00:03:47,379",
+    "dollars in spending power at your restaurant."
+   ]
+  ],
+  "text": "Meanwhile, those cards give customers ten thousand dollars in spending power at your restaurant."
+ },
+ {
+  "id": 83,
+  "start": "00:03:47,379",
+  "end": "00:03:49,392",
+  "cues": [
+   [
+    "00:03:47,379",
+    "00:03:49,392",
+    "And then the freezer breaks."
+   ]
+  ],
+  "text": "And then the freezer breaks."
+ },
+ {
+  "id": 84,
+  "start": "00:03:49,392",
+  "end": "00:03:52,152",
+  "cues": [
+   [
+    "00:03:49,392",
+    "00:03:52,152",
+    "The repair will take a big chunk of that cash."
+   ]
+  ],
+  "text": "The repair will take a big chunk of that cash."
+ },
+ {
+  "id": 85,
+  "start": "00:03:52,152",
+  "end": "00:03:53,192",
+  "cues": [
+   [
+    "00:03:52,152",
+    "00:03:53,192",
+    "Can you use it?"
+   ]
+  ],
+  "text": "Can you use it?"
+ },
+ {
+  "id": 86,
+  "start": "00:03:53,192",
+  "end": "00:03:55,072",
+  "cues": [
+   [
+    "00:03:53,192",
+    "00:03:55,072",
+    "In this hypothetical, yes."
+   ]
+  ],
+  "text": "In this hypothetical, yes."
+ },
+ {
+  "id": 87,
+  "start": "00:03:55,072",
+  "end": "00:03:56,232",
+  "cues": [
+   [
+    "00:03:55,072",
+    "00:03:56,232",
+    "It’s in your account."
+   ]
+  ],
+  "text": "It’s in your account."
+ },
+ {
+  "id": 88,
+  "start": "00:03:56,232",
+  "end": "00:03:59,752",
+  "cues": [
+   [
+    "00:03:56,232",
+    "00:03:58,872",
+    "But fixing the freezer doesn’t cancel a single"
+   ],
+   [
+    "00:03:58,872",
+    "00:03:59,752",
+    "gift card."
+   ]
+  ],
+  "text": "But fixing the freezer doesn’t cancel a single gift card."
+ },
+ {
+  "id": 89,
+  "start": "00:03:59,752",
+  "end": "00:04:03,392",
+  "cues": [
+   [
+    "00:03:59,752",
+    "00:04:01,272",
+    "When people come in to use them,"
+   ],
+   [
+    "00:04:01,272",
+    "00:04:03,392",
+    "you still have to serve the meals."
+   ]
+  ],
+  "text": "When people come in to use them, you still have to serve the meals."
+ },
+ {
+  "id": 90,
+  "start": "00:04:03,392",
+  "end": "00:04:08,552",
+  "cues": [
+   [
+    "00:04:03,392",
+    "00:04:05,592",
+    "Imagine a Friday when several groups show up"
+   ],
+   [
+    "00:04:05,592",
+    "00:04:08,072",
+    "with cards and order almost exactly what’s on"
+   ],
+   [
+    "00:04:08,072",
+    "00:04:08,552",
+    "them."
+   ]
+  ],
+  "text": "Imagine a Friday when several groups show up with cards and order almost exactly what’s on them."
+ },
+ {
+  "id": 91,
+  "start": "00:04:08,552",
+  "end": "00:04:09,952",
+  "cues": [
+   [
+    "00:04:08,552",
+    "00:04:09,952",
+    "The kitchen is busy."
+   ]
+  ],
+  "text": "The kitchen is busy."
+ },
+ {
+  "id": 92,
+  "start": "00:04:09,952",
+  "end": "00:04:11,152",
+  "cues": [
+   [
+    "00:04:09,952",
+    "00:04:11,152",
+    "Food is going out."
+   ]
+  ],
+  "text": "Food is going out."
+ },
+ {
+  "id": 93,
+  "start": "00:04:11,152",
+  "end": "00:04:12,765",
+  "cues": [
+   [
+    "00:04:11,152",
+    "00:04:12,765",
+    "The staff still get paid."
+   ]
+  ],
+  "text": "The staff still get paid."
+ },
+ {
+  "id": 94,
+  "start": "00:04:12,765",
+  "end": "00:04:18,579",
+  "cues": [
+   [
+    "00:04:12,765",
+    "00:04:14,992",
+    "But those tables might bring in very little"
+   ],
+   [
+    "00:04:14,992",
+    "00:04:17,192",
+    "new cash that night, because you collected most"
+   ],
+   [
+    "00:04:17,192",
+    "00:04:18,579",
+    "of it weeks ago."
+   ]
+  ],
+  "text": "But those tables might bring in very little new cash that night, because you collected most of it weeks ago."
+ },
+ {
+  "id": 95,
+  "start": "00:04:18,579",
+  "end": "00:04:20,525",
+  "cues": [
+   [
+    "00:04:18,579",
+    "00:04:20,525",
+    "That doesn’t mean the promotion failed."
+   ]
+  ],
+  "text": "That doesn’t mean the promotion failed."
+ },
+ {
+  "id": 96,
+  "start": "00:04:20,525",
+  "end": "00:04:24,605",
+  "cues": [
+   [
+    "00:04:20,525",
+    "00:04:22,912",
+    "It means the cash came in on one day and some"
+   ],
+   [
+    "00:04:22,912",
+    "00:04:24,605",
+    "of the work came on another."
+   ]
+  ],
+  "text": "It means the cash came in on one day and some of the work came on another."
+ },
+ {
+  "id": 97,
+  "start": "00:04:24,605",
+  "end": "00:04:29,042",
+  "cues": [
+   [
+    "00:04:24,605",
+    "00:04:26,232",
+    "If you already spent the cash,"
+   ],
+   [
+    "00:04:26,232",
+    "00:04:29,042",
+    "a packed dining room won’t rewind the clock."
+   ]
+  ],
+  "text": "If you already spent the cash, a packed dining room won’t rewind the clock."
+ },
+ {
+  "id": 98,
+  "start": "00:04:30,040",
+  "end": "00:04:33,760",
+  "cues": [
+   [
+    "00:04:30,040",
+    "00:04:32,840",
+    "And yes, a customer might forget the card in"
+   ],
+   [
+    "00:04:32,840",
+    "00:04:33,760",
+    "a drawer."
+   ]
+  ],
+  "text": "And yes, a customer might forget the card in a drawer."
+ },
+ {
+  "id": 99,
+  "start": "00:04:33,760",
+  "end": "00:04:39,440",
+  "cues": [
+   [
+    "00:04:33,760",
+    "00:04:35,440",
+    "But at the moment you hit send,"
+   ],
+   [
+    "00:04:35,440",
+    "00:04:37,560",
+    "you don’t know which drawer it’ll end up in"
+   ],
+   [
+    "00:04:37,560",
+    "00:04:39,440",
+    "or when someone will clean it out."
+   ]
+  ],
+  "text": "But at the moment you hit send, you don’t know which drawer it’ll end up in or when someone will clean it out."
+ },
+ {
+  "id": 100,
+  "start": "00:04:39,440",
+  "end": "00:04:46,560",
+  "cues": [
+   [
+    "00:04:39,440",
+    "00:04:41,560",
+    "If the promotion only looks good when a lot"
+   ],
+   [
+    "00:04:41,560",
+    "00:04:43,960",
+    "of customers never use what they bought,"
+   ],
+   [
+    "00:04:43,960",
+    "00:04:46,560",
+    "that’s not a bet I’d build my plan around."
+   ]
+  ],
+  "text": "If the promotion only looks good when a lot of customers never use what they bought, that’s not a bet I’d build my plan around."
+ },
+ {
+  "id": 101,
+  "start": "00:04:46,560",
+  "end": "00:04:47,080",
+  "cues": [
+   [
+    "00:04:46,560",
+    "00:04:47,080",
+    "So."
+   ]
+  ],
+  "text": "So."
+ },
+ {
+  "id": 102,
+  "start": "00:04:47,080",
+  "end": "00:04:48,320",
+  "cues": [
+   [
+    "00:04:47,080",
+    "00:04:48,320",
+    "Back to the laptop."
+   ]
+  ],
+  "text": "Back to the laptop."
+ },
+ {
+  "id": 103,
+  "start": "00:04:48,320",
+  "end": "00:04:52,280",
+  "cues": [
+   [
+    "00:04:48,320",
+    "00:04:50,440",
+    "You’ve got one regular who paid less for the"
+   ],
+   [
+    "00:04:50,440",
+    "00:04:52,280",
+    "dinner he was already buying."
+   ]
+  ],
+  "text": "You’ve got one regular who paid less for the dinner he was already buying."
+ },
+ {
+  "id": 104,
+  "start": "00:04:52,280",
+  "end": "00:04:57,600",
+  "cues": [
+   [
+    "00:04:52,280",
+    "00:04:54,840",
+    "One group that filled an empty table on Wednesday"
+   ],
+   [
+    "00:04:54,840",
+    "00:04:56,760",
+    "but would have bumped a full-price table on"
+   ],
+   [
+    "00:04:56,760",
+    "00:04:57,600",
+    "Saturday."
+   ]
+  ],
+  "text": "One group that filled an empty table on Wednesday but would have bumped a full-price table on Saturday."
+ },
+ {
+  "id": 105,
+  "start": "00:04:57,600",
+  "end": "00:05:01,880",
+  "cues": [
+   [
+    "00:04:57,600",
+    "00:04:59,720",
+    "And a stack of cards people can still bring"
+   ],
+   [
+    "00:04:59,720",
+    "00:05:01,880",
+    "in after you’ve spent the cash."
+   ]
+  ],
+  "text": "And a stack of cards people can still bring in after you’ve spent the cash."
+ },
+ {
+  "id": 106,
+  "start": "00:05:01,880",
+  "end": "00:05:03,320",
+  "cues": [
+   [
+    "00:05:01,880",
+    "00:05:03,320",
+    "Would I send the email?"
+   ]
+  ],
+  "text": "Would I send the email?"
+ },
+ {
+  "id": 107,
+  "start": "00:05:03,320",
+  "end": "00:05:04,530",
+  "cues": [
+   [
+    "00:05:03,320",
+    "00:05:04,530",
+    "Not this one."
+   ]
+  ],
+  "text": "Not this one."
+ },
+ {
+  "id": 108,
+  "start": "00:05:05,534",
+  "end": "00:05:11,054",
+  "cues": [
+   [
+    "00:05:05,534",
+    "00:05:08,614",
+    "If my problem is an empty dining room on Wednesday,"
+   ],
+   [
+    "00:05:08,614",
+    "00:05:11,054",
+    "I’d test an offer built for Wednesday."
+   ]
+  ],
+  "text": "If my problem is an empty dining room on Wednesday, I’d test an offer built for Wednesday."
+ },
+ {
+  "id": 109,
+  "start": "00:05:11,054",
+  "end": "00:05:15,694",
+  "cues": [
+   [
+    "00:05:11,054",
+    "00:05:13,654",
+    "Forget selling a hundred dollars of future spending"
+   ],
+   [
+    "00:05:13,654",
+    "00:05:15,694",
+    "to anyone who opens the email."
+   ]
+  ],
+  "text": "Forget selling a hundred dollars of future spending to anyone who opens the email."
+ },
+ {
+  "id": 110,
+  "start": "00:05:15,694",
+  "end": "00:05:20,014",
+  "cues": [
+   [
+    "00:05:15,694",
+    "00:05:18,654",
+    "Try a small, clearly labeled Wednesday dinner"
+   ],
+   [
+    "00:05:18,654",
+    "00:05:20,014",
+    "special instead."
+   ]
+  ],
+  "text": "Try a small, clearly labeled Wednesday dinner special instead."
+ },
+ {
+  "id": 111,
+  "start": "00:05:20,014",
+  "end": "00:05:24,544",
+  "cues": [
+   [
+    "00:05:20,014",
+    "00:05:21,534",
+    "Limit it to a few tables,"
+   ],
+   [
+    "00:05:21,534",
+    "00:05:24,544",
+    "make the price clear, and see who actually books."
+   ]
+  ],
+  "text": "Limit it to a few tables, make the price clear, and see who actually books."
+ },
+ {
+  "id": 112,
+  "start": "00:05:24,574",
+  "end": "00:05:27,144",
+  "cues": [
+   [
+    "00:05:24,574",
+    "00:05:27,144",
+    "The test isn’t whether the special sells out."
+   ]
+  ],
+  "text": "The test isn’t whether the special sells out."
+ },
+ {
+  "id": 113,
+  "start": "00:05:27,214",
+  "end": "00:05:35,784",
+  "cues": [
+   [
+    "00:05:27,214",
+    "00:05:29,214",
+    "If it sells out because your regulars switched"
+   ],
+   [
+    "00:05:29,214",
+    "00:05:31,534",
+    "from paying full price on Wednesday to paying"
+   ],
+   [
+    "00:05:31,534",
+    "00:05:33,894",
+    "less on Wednesday, you learned something,"
+   ],
+   [
+    "00:05:33,894",
+    "00:05:35,784",
+    "but it’s not what you were hoping for."
+   ]
+  ],
+  "text": "If it sells out because your regulars switched from paying full price on Wednesday to paying less on Wednesday, you learned something, but it’s not what you were hoping for."
+ },
+ {
+  "id": 114,
+  "start": "00:05:35,934",
+  "end": "00:05:44,054",
+  "cues": [
+   [
+    "00:05:35,934",
+    "00:05:37,734",
+    "I’d want to know whether those seats would have"
+   ],
+   [
+    "00:05:37,734",
+    "00:05:40,334",
+    "sat empty otherwise, how much extra it cost"
+   ],
+   [
+    "00:05:40,334",
+    "00:05:42,694",
+    "to serve them, and whether I had to turn anyone"
+   ],
+   [
+    "00:05:42,694",
+    "00:05:44,054",
+    "away to fit them in."
+   ]
+  ],
+  "text": "I’d want to know whether those seats would have sat empty otherwise, how much extra it cost to serve them, and whether I had to turn anyone away to fit them in."
+ },
+ {
+  "id": 115,
+  "start": "00:05:44,054",
+  "end": "00:05:46,494",
+  "cues": [
+   [
+    "00:05:44,054",
+    "00:05:46,494",
+    "I wouldn’t know that perfectly after one night."
+   ]
+  ],
+  "text": "I wouldn’t know that perfectly after one night."
+ },
+ {
+  "id": 116,
+  "start": "00:05:46,494",
+  "end": "00:05:51,384",
+  "cues": [
+   [
+    "00:05:46,494",
+    "00:05:48,414",
+    "But I’d know more than I would from an email"
+   ],
+   [
+    "00:05:48,414",
+    "00:05:51,384",
+    "report that said a hundred people clicked buy."
+   ]
+  ],
+  "text": "But I’d know more than I would from an email report that said a hundred people clicked buy."
+ },
+ {
+  "id": 117,
+  "start": "00:05:52,391",
+  "end": "00:05:57,841",
+  "cues": [
+   [
+    "00:05:52,391",
+    "00:05:55,071",
+    "Now, if my problem was that I needed cash before"
+   ],
+   [
+    "00:05:55,071",
+    "00:05:57,841",
+    "a bill came due, I’d ask a different question."
+   ]
+  ],
+  "text": "Now, if my problem was that I needed cash before a bill came due, I’d ask a different question."
+ },
+ {
+  "id": 118,
+  "start": "00:05:57,991",
+  "end": "00:06:03,201",
+  "cues": [
+   [
+    "00:05:57,991",
+    "00:06:00,311",
+    "Not, “Can I raise eight thousand dollars this"
+   ],
+   [
+    "00:06:00,311",
+    "00:06:02,471",
+    "weekend?” I already know the answer in this"
+   ],
+   [
+    "00:06:02,471",
+    "00:06:03,201",
+    "example."
+   ]
+  ],
+  "text": "Not, “Can I raise eight thousand dollars this weekend?” I already know the answer in this example."
+ },
+ {
+  "id": 119,
+  "start": "00:06:03,431",
+  "end": "00:06:11,111",
+  "cues": [
+   [
+    "00:06:03,431",
+    "00:06:06,031",
+    "I’d ask, “After I pay that bill,"
+   ],
+   [
+    "00:06:06,031",
+    "00:06:08,311",
+    "what am I going to use to cover food and labor"
+   ],
+   [
+    "00:06:08,311",
+    "00:06:11,111",
+    "when the cards come back?” Same promotion."
+   ]
+  ],
+  "text": "I’d ask, “After I pay that bill, what am I going to use to cover food and labor when the cards come back?” Same promotion."
+ },
+ {
+  "id": 120,
+  "start": "00:06:11,111",
+  "end": "00:06:12,711",
+  "cues": [
+   [
+    "00:06:11,111",
+    "00:06:12,711",
+    "Two different problems."
+   ]
+  ],
+  "text": "Two different problems."
+ },
+ {
+  "id": 121,
+  "start": "00:06:12,711",
+  "end": "00:06:16,601",
+  "cues": [
+   [
+    "00:06:12,711",
+    "00:06:15,191",
+    "A good answer to one isn’t necessarily a good"
+   ],
+   [
+    "00:06:15,191",
+    "00:06:16,601",
+    "answer to the other."
+   ]
+  ],
+  "text": "A good answer to one isn’t necessarily a good answer to the other."
+ },
+ {
+  "id": 122,
+  "start": "00:06:16,711",
+  "end": "00:06:18,311",
+  "cues": [
+   [
+    "00:06:16,711",
+    "00:06:18,311",
+    "So here’s your final call."
+   ]
+  ],
+  "text": "So here’s your final call."
+ },
+ {
+  "id": 123,
+  "start": "00:06:18,311",
+  "end": "00:06:19,191",
+  "cues": [
+   [
+    "00:06:18,311",
+    "00:06:19,191",
+    "You’re the owner."
+   ]
+  ],
+  "text": "You’re the owner."
+ },
+ {
+  "id": 124,
+  "start": "00:06:19,191",
+  "end": "00:06:21,431",
+  "cues": [
+   [
+    "00:06:19,191",
+    "00:06:21,431",
+    "You can sell a hundred cards by tonight."
+   ]
+  ],
+  "text": "You can sell a hundred cards by tonight."
+ },
+ {
+  "id": 125,
+  "start": "00:06:21,431",
+  "end": "00:06:23,441",
+  "cues": [
+   [
+    "00:06:21,431",
+    "00:06:23,441",
+    "You know the cash will come in tomorrow."
+   ]
+  ],
+  "text": "You know the cash will come in tomorrow."
+ },
+ {
+  "id": 126,
+  "start": "00:06:23,511",
+  "end": "00:06:28,481",
+  "cues": [
+   [
+    "00:06:23,511",
+    "00:06:25,431",
+    "You don’t know whether the people buying them"
+   ],
+   [
+    "00:06:25,431",
+    "00:06:27,271",
+    "are new customers, regulars,"
+   ],
+   [
+    "00:06:27,271",
+    "00:06:28,481",
+    "or a mix of both."
+   ]
+  ],
+  "text": "You don’t know whether the people buying them are new customers, regulars, or a mix of both."
+ },
+ {
+  "id": 127,
+  "start": "00:06:28,631",
+  "end": "00:06:32,081",
+  "cues": [
+   [
+    "00:06:28,631",
+    "00:06:30,671",
+    "Do you send it, change the offer,"
+   ],
+   [
+    "00:06:30,671",
+    "00:06:32,081",
+    "or close the laptop?"
+   ]
+  ],
+  "text": "Do you send it, change the offer, or close the laptop?"
+ },
+ {
+  "id": 128,
+  "start": "00:06:32,231",
+  "end": "00:06:33,761",
+  "cues": [
+   [
+    "00:06:32,231",
+    "00:06:33,761",
+    "Put your call in the comments."
+   ]
+  ],
+  "text": "Put your call in the comments."
+ },
+ {
+  "id": 129,
+  "start": "00:06:33,831",
+  "end": "00:06:37,841",
+  "cues": [
+   [
+    "00:06:33,831",
+    "00:06:35,791",
+    "I’m more interested in what would change your"
+   ],
+   [
+    "00:06:35,791",
+    "00:06:37,841",
+    "mind than which button you’d press."
+   ]
+  ],
+  "text": "I’m more interested in what would change your mind than which button you’d press."
+ },
+ {
+  "id": 130,
+  "start": "00:06:37,911",
+  "end": "00:06:39,751",
+  "cues": [
+   [
+    "00:06:37,911",
+    "00:06:39,751",
+    "This is The Business Receipt."
+   ]
+  ],
+  "text": "This is The Business Receipt."
+ },
+ {
+  "id": 131,
+  "start": "00:06:39,751",
+  "end": "00:06:42,191",
+  "cues": [
+   [
+    "00:06:39,751",
+    "00:06:42,191",
+    "That hundred-dollar card wasn’t one deal."
+   ]
+  ],
+  "text": "That hundred-dollar card wasn’t one deal."
+ },
+ {
+  "id": 132,
+  "start": "00:06:42,191",
+  "end": "00:06:45,761",
+  "cues": [
+   [
+    "00:06:42,191",
+    "00:06:44,711",
+    "It was a different deal every time someone walked"
+   ],
+   [
+    "00:06:44,711",
+    "00:06:45,761",
+    "through the door."
+   ]
+  ],
+  "text": "It was a different deal every time someone walked through the door."
+ }
+]

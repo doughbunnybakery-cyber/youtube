@@ -1,0 +1,133 @@
+0	Your restaurant is about to sell a hundred-dollar gift card for eighty bucks.
+1	The offer is already written.
+2	The email is ready to go.
+3	All that’s left is for you to hit send.
+4	Your manager thinks it’ll bring in customers.
+5	Your accountant wants to know which customers.
+6	You have ten seconds to decide.
+7	Send it?
+8	Or shut it down?
+9	Before you pick, here’s the deal.
+10	A customer gives you eighty dollars today.
+11	In return, they can come back and order a hundred dollars’ worth of food.
+12	All the numbers in this story are made up.
+13	The question is whether you’d still take the deal once you know who’s buying.
+14	Let’s hit send and see who walks in.
+15	The first customer comes in on Tuesday.
+16	You recognize him before he reaches the counter.
+17	He orders from you all the time.
+18	In fact, he was already planning to spend a hundred dollars on a family dinner this week.
+19	Then your email showed up.
+20	He bought the gift card.
+21	Tonight, he orders the same dinner he was going to order anyway.
+22	When the check comes, he pays with the card.
+23	There’s nothing left on it.
+24	Ask yourself what the promotion changed.
+25	Did it bring him in?
+26	No.
+27	He was already coming.
+28	Did it get him to order more?
+29	No.
+30	Same dinner.
+31	Did it get you paid earlier?
+32	Yes.
+33	By a couple of days.
+34	What did that cost you?
+35	Twenty dollars.
+36	You could put a hundred-dollar order in your report and congratulate yourself on the promotion.
+37	But you didn’t get a hundred dollars from that customer.
+38	You got eighty.
+39	And without the offer, in this scenario, you would have gotten the full hundred.
+40	This is why your accountant asked which customers, not how many.
+41	A promotion can get a great response from exactly the people you didn’t need to give a discount to.
+42	If your first instinct was to hit send, would you still do it?
+43	Hold that answer.
+44	Customer two just got here.
+45	It’s Wednesday.
+46	The dining room is mostly empty.
+47	A woman walks in with three friends.
+48	She hasn’t eaten here before.
+49	One of those friends bought your gift card and used it as an excuse to get everyone together.
+50	They order a hundred and thirty dollars’ worth of food.
+51	They use the full hundred-dollar gift card and pay thirty dollars more.
+52	How much cash did the restaurant get for that meal?
+53	Not a hundred and thirty.
+54	You collected eighty when the card sold and thirty tonight.
+55	That’s a hundred and ten dollars altogether.
+56	Now let’s say it costs you fifty-five dollars extra to serve that table: the food, supplies, and any extra labor you needed for the order.
+57	You have fifty-five dollars left after those additional costs.
+58	That’s not fifty-five dollars of net profit.
+59	You still have the rent, insurance, and other bills you pay to keep the restaurant open.
+60	But compare it with what would have happened without the offer.
+61	In this example, the table would have stayed empty.
+62	Instead, you collected a hundred and ten dollars and spent fifty-five extra to serve it.
+63	That’s the Wednesday version.
+64	Move the exact same group to Saturday night.
+65	Same order.
+66	Same gift card.
+67	Same thirty dollars extra.
+68	There’s one difference: now you have a waitlist.
+69	Suppose seating that group means turning away another party that would have ordered the same meal and paid the full hundred and thirty dollars.
+70	Then your comparison isn’t a hundred and ten dollars versus an empty table.
+71	It’s a hundred and ten dollars versus a hundred and thirty.
+72	You didn’t change the offer.
+73	You didn’t change the order.
+74	All you changed was which table the diners took: one that would’ve sat empty, or one you could have sold at full price.
+75	Now look at the email again.
+76	It says who can buy the card.
+77	It doesn’t tell you when they’ll show up.
+78	Customer three hasn’t shown up at all.
+79	Picture opening the restaurant’s bank account the morning after the sale.
+80	You sold a hundred cards at eighty dollars each.
+81	There’s eight thousand dollars more in the account.
+82	Meanwhile, those cards give customers ten thousand dollars in spending power at your restaurant.
+83	And then the freezer breaks.
+84	The repair will take a big chunk of that cash.
+85	Can you use it?
+86	In this hypothetical, yes.
+87	It’s in your account.
+88	But fixing the freezer doesn’t cancel a single gift card.
+89	When people come in to use them, you still have to serve the meals.
+90	Imagine a Friday when several groups show up with cards and order almost exactly what’s on them.
+91	The kitchen is busy.
+92	Food is going out.
+93	The staff still get paid.
+94	But those tables might bring in very little new cash that night, because you collected most of it weeks ago.
+95	That doesn’t mean the promotion failed.
+96	It means the cash came in on one day and some of the work came on another.
+97	If you already spent the cash, a packed dining room won’t rewind the clock.
+98	And yes, a customer might forget the card in a drawer.
+99	But at the moment you hit send, you don’t know which drawer it’ll end up in or when someone will clean it out.
+100	If the promotion only looks good when a lot of customers never use what they bought, that’s not a bet I’d build my plan around.
+101	So.
+102	Back to the laptop.
+103	You’ve got one regular who paid less for the dinner he was already buying.
+104	One group that filled an empty table on Wednesday but would have bumped a full-price table on Saturday.
+105	And a stack of cards people can still bring in after you’ve spent the cash.
+106	Would I send the email?
+107	Not this one.
+108	If my problem is an empty dining room on Wednesday, I’d test an offer built for Wednesday.
+109	Forget selling a hundred dollars of future spending to anyone who opens the email.
+110	Try a small, clearly labeled Wednesday dinner special instead.
+111	Limit it to a few tables, make the price clear, and see who actually books.
+112	The test isn’t whether the special sells out.
+113	If it sells out because your regulars switched from paying full price on Wednesday to paying less on Wednesday, you learned something, but it’s not what you were hoping for.
+114	I’d want to know whether those seats would have sat empty otherwise, how much extra it cost to serve them, and whether I had to turn anyone away to fit them in.
+115	I wouldn’t know that perfectly after one night.
+116	But I’d know more than I would from an email report that said a hundred people clicked buy.
+117	Now, if my problem was that I needed cash before a bill came due, I’d ask a different question.
+118	Not, “Can I raise eight thousand dollars this weekend?” I already know the answer in this example.
+119	I’d ask, “After I pay that bill, what am I going to use to cover food and labor when the cards come back?” Same promotion.
+120	Two different problems.
+121	A good answer to one isn’t necessarily a good answer to the other.
+122	So here’s your final call.
+123	You’re the owner.
+124	You can sell a hundred cards by tonight.
+125	You know the cash will come in tomorrow.
+126	You don’t know whether the people buying them are new customers, regulars, or a mix of both.
+127	Do you send it, change the offer, or close the laptop?
+128	Put your call in the comments.
+129	I’m more interested in what would change your mind than which button you’d press.
+130	This is The Business Receipt.
+131	That hundred-dollar card wasn’t one deal.
+132	It was a different deal every time someone walked through the door.
