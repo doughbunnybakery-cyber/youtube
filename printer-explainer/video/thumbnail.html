@@ -1,0 +1,29 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>printer thumbnail</title>
+<link rel="stylesheet" href="printer.css">
+<style>
+  #frame { width: 1280px; height: 720px; }
+  .bg { position:absolute; inset:0; background: radial-gradient(ellipse at 72% 40%, #22365C, #101C30 70%); }
+  .h1 { position:absolute; left:56px; top:118px; font:900 196px/0.9 Inter; letter-spacing:-8px; color:#FFBC6B; }
+  .h2 { position:absolute; left:60px; top:318px; font:900 150px/0.92 Inter; letter-spacing:-6px; color:#FFF4DF; }
+</style></head>
+<body><div id="frame"><div class="bg"></div></div>
+<script src="cast.js"></script><script src="props.js"></script>
+<script>
+  window.CAST_SCALE = 1.75;
+  const K = { tick: (f) => f(0), sfx: () => {}, clamp: (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)), io: (x) => x, out: (x) => x };
+  const CA = CAST(K), P = PROPS(K), F = document.getElementById("frame");
+  const put = (html, x, y, css = "") => { const d = document.createElement("div"); d.className = "abs"; d.style.cssText = `left:${x}px;top:${y}px;${css}`; if (typeof html === "string") d.innerHTML = html; else d.appendChild(html); F.appendChild(d); return d; };
+  // the oversized cartridge, looming behind
+  put(P.cart42(560, ""), 700, -40, "transform:rotate(9deg);filter:brightness(.82) drop-shadow(0 30px 40px rgba(0,0,0,.55))");
+  // YOU, frozen smile, phone in the other hand
+  const you = CA.you({ ex: [[0, "frozen_smile"]], sweat: [[0, true]] }); put(you, 850, 250);
+  // arm (behind the receipt) from the shoulder to the hand that holds the receipt up
+  put(`<svg width="10" height="10" style="overflow:visible"><path d="M0 0 Q-120 -30 -210 -196" fill="none" stroke="#101C30" stroke-width="52" stroke-linecap="round"/><path d="M0 0 Q-120 -30 -210 -196" fill="none" stroke="#67E8BB" stroke-width="38" stroke-linecap="round"/></svg>`, 940, 640);
+  // the very long receipt: held up, it runs down out of the frame
+  const lines = ["PRINTER       $49.00"].concat(Array(10).fill("INK SET       $42.00"));
+  put(`<div class="rcpt" style="width:236px;font-size:20px;line-height:1.42;padding:14px 16px 24px">${lines.join("\n")}</div>`, 560, 430, "transform:rotate(-5deg);transform-origin:50% 0");
+  put(`<div style="width:54px;height:54px;border-radius:50%;background:#FFF4DF;box-shadow:0 0 0 7px #101C30"></div>`, 700, 418);
+  // the text, on the left
+  put(`<div class="h1">$49</div>`, 0, 0); put(`<div class="h2">WAS<br>BAIT</div>`, 0, 0);
+</script></body></html>

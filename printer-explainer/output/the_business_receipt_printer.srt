@@ -1,0 +1,928 @@
+1
+00:00:00,390 --> 00:00:03,090
+If you are hoping for a cheerful story about
+
+2
+00:00:03,110 --> 00:00:06,615
+a printer, you have opened the wrong receipt.
+
+3
+00:00:06,635 --> 00:00:08,305
+This is You.
+
+4
+00:00:08,325 --> 00:00:10,705
+You are a product manager at a printer company
+
+5
+00:00:10,725 --> 00:00:13,185
+that does not exist, which is the only reason
+
+6
+00:00:13,205 --> 00:00:15,785
+it has not yet been investigated by you.
+
+7
+00:00:15,805 --> 00:00:18,425
+Your printer costs forty-nine dollars.
+
+8
+00:00:18,445 --> 00:00:21,150
+Its replacement ink costs forty-two.
+
+9
+00:00:21,170 --> 00:00:23,070
+You are about to be congratulated for the
+
+10
+00:00:23,090 --> 00:00:24,150
+first number.
+
+11
+00:00:24,170 --> 00:00:26,390
+The second number will be waiting outside,
+
+12
+00:00:26,410 --> 00:00:28,620
+like a relative you forgot to invite.
+
+13
+00:00:28,640 --> 00:00:29,980
+By the end of this story,
+
+14
+00:00:30,000 --> 00:00:31,420
+you will sell a printer,
+
+15
+00:00:31,440 --> 00:00:33,580
+discover where the money goes after checkout,
+
+16
+00:00:33,600 --> 00:00:35,580
+and lose an argument with a calculator that
+
+17
+00:00:35,600 --> 00:00:37,665
+lives inside a cracked phone.
+
+18
+00:00:37,685 --> 00:00:39,545
+Let us begin with the part where you feel
+
+19
+00:00:39,565 --> 00:00:40,365
+proud.
+
+20
+00:00:40,830 --> 00:00:43,170
+Your company has a printer.
+
+21
+00:00:43,310 --> 00:00:46,150
+It costs a hundred and nineteen dollars.
+
+22
+00:00:46,170 --> 00:00:48,160
+Nobody wants it.
+
+23
+00:00:48,180 --> 00:00:50,080
+This is not a tragedy.
+
+24
+00:00:50,100 --> 00:00:52,400
+In a tragedy, someone at least looks at
+
+25
+00:00:52,420 --> 00:00:53,655
+the product.
+
+26
+00:00:53,675 --> 00:00:55,695
+So you do what many people do when a price
+
+27
+00:00:55,715 --> 00:00:56,855
+is a problem.
+
+28
+00:00:56,875 --> 00:00:58,455
+You change the price.
+
+29
+00:00:58,475 --> 00:01:00,020
+Forty-nine dollars.
+
+30
+00:01:00,040 --> 00:01:01,700
+Observe the result.
+
+31
+00:01:01,720 --> 00:01:03,940
+The printer is in a cart before the customer
+
+32
+00:01:03,960 --> 00:01:05,660
+has finished reading the second line of
+
+33
+00:01:05,680 --> 00:01:06,673
+the sign.
+
+34
+00:01:06,693 --> 00:01:08,247
+You have made a sale.
+
+35
+00:01:08,267 --> 00:01:09,767
+You are, for the moment,
+
+36
+00:01:09,787 --> 00:01:11,225
+a genius.
+
+37
+00:01:11,245 --> 00:01:13,305
+The word “genius,” in a business,
+
+38
+00:01:13,325 --> 00:01:15,145
+usually means someone whose mistake has
+
+39
+00:01:15,165 --> 00:01:16,505
+not yet arrived.
+
+40
+00:01:16,525 --> 00:01:19,065
+Yours is already walking toward the register,
+
+41
+00:01:19,085 --> 00:01:20,810
+holding a receipt.
+
+42
+00:01:20,830 --> 00:01:22,370
+Your boss would like to know how you plan
+
+43
+00:01:22,390 --> 00:01:24,010
+to make a second sale.
+
+44
+00:01:24,030 --> 00:01:25,825
+You point at the printer.
+
+45
+00:01:25,845 --> 00:01:26,385
+No.
+
+46
+00:01:26,405 --> 00:01:27,785
+They already have that one.
+
+47
+00:01:28,095 --> 00:01:30,475
+Here is the problem you did not know you
+
+48
+00:01:30,495 --> 00:01:31,625
+had.
+
+49
+00:01:31,645 --> 00:01:35,080
+A printer is something a customer buys once.
+
+50
+00:01:35,100 --> 00:01:38,135
+Ink is something a customer might buy again.
+
+51
+00:01:38,155 --> 00:01:40,495
+A company can sell the machine for less
+
+52
+00:01:40,515 --> 00:01:43,247
+because it hopes to sell the supplies later.
+
+53
+00:01:43,267 --> 00:01:45,860
+This is called the razor-and-blades model.
+
+54
+00:01:45,880 --> 00:01:47,620
+The printer is the handle.
+
+55
+00:01:47,640 --> 00:01:49,460
+The ink is the blade.
+
+56
+00:01:49,480 --> 00:01:51,820
+Please do not shave with either.
+
+57
+00:01:51,840 --> 00:01:54,180
+The customer now owns a forty-nine-dollar
+
+58
+00:01:54,200 --> 00:01:55,155
+printer.
+
+59
+00:01:55,175 --> 00:01:57,890
+A few weeks later, the customer returns.
+
+60
+00:01:57,910 --> 00:02:00,050
+This time, the customer wants a replacement
+
+61
+00:02:00,070 --> 00:02:01,170
+set of ink.
+
+62
+00:02:01,190 --> 00:02:03,370
+It costs forty-two dollars.
+
+63
+00:02:03,390 --> 00:02:05,810
+That is not a second sale because the customer
+
+64
+00:02:05,830 --> 00:02:06,970
+is foolish.
+
+65
+00:02:06,990 --> 00:02:08,970
+It is a second sale because the printer
+
+66
+00:02:08,990 --> 00:02:10,615
+needs something to do.
+
+67
+00:02:10,635 --> 00:02:12,543
+In this made-up example,
+
+68
+00:02:12,563 --> 00:02:14,410
+buy three replacement sets and you have
+
+69
+00:02:14,430 --> 00:02:16,490
+spent a hundred and twenty-six dollars on
+
+70
+00:02:16,510 --> 00:02:18,860
+ink, before counting the printer.
+
+71
+00:02:18,880 --> 00:02:20,220
+Look at the sign.
+
+72
+00:02:20,240 --> 00:02:22,020
+Which of those numbers was written in the
+
+73
+00:02:22,040 --> 00:02:22,915
+large type?
+
+74
+00:02:23,195 --> 00:02:26,495
+You write “forty-two dollars profit” on
+
+75
+00:02:26,515 --> 00:02:29,595
+the whiteboard and underline it twice.
+
+76
+00:02:29,615 --> 00:02:32,355
+Underlining is how people express certainty
+
+77
+00:02:32,375 --> 00:02:33,730
+without evidence.
+
+78
+00:02:33,750 --> 00:02:35,810
+Your boss, with the expression of someone
+
+79
+00:02:35,830 --> 00:02:38,810
+returning a library book fifteen years late,
+
+80
+00:02:38,830 --> 00:02:41,790
+crosses out “profit” and writes “revenue.”
+
+81
+00:02:41,810 --> 00:02:44,750
+Revenue is the money a customer pays you.
+
+82
+00:02:44,770 --> 00:02:46,790
+Profit is what remains after you have paid
+
+83
+00:02:46,810 --> 00:02:48,190
+for the other things:
+
+84
+00:02:48,210 --> 00:02:50,189
+making the ink, packing it,
+
+85
+00:02:50,209 --> 00:02:51,669
+shipping it, selling it,
+
+86
+00:02:51,689 --> 00:02:53,389
+and the rest of the building’s expensive
+
+87
+00:02:53,409 --> 00:02:54,474
+opinions.
+
+88
+00:02:54,494 --> 00:02:56,434
+Ink can be a good business.
+
+89
+00:02:56,454 --> 00:02:58,474
+It does not follow that every dollar spent
+
+90
+00:02:58,494 --> 00:03:01,034
+on ink arrives in the company’s pocket.
+
+91
+00:03:01,054 --> 00:03:02,954
+Some of it is spent before it ever reaches
+
+92
+00:03:02,974 --> 00:03:04,034
+the customer.
+
+93
+00:03:04,054 --> 00:03:06,194
+You erase the word “profit.”
+
+94
+00:03:06,214 --> 00:03:08,514
+This is the first useful maintenance anyone
+
+95
+00:03:08,534 --> 00:03:10,404
+has done in the office all week.
+
+96
+00:03:10,609 --> 00:03:10,644
+The customer wants to print one form.
+
+97
+00:03:10,664 --> 00:03:13,129
+The printer has been sitting for a while.
+
+98
+00:03:13,149 --> 00:03:15,234
+It has things to say about this.
+
+99
+00:03:15,639 --> 00:03:19,394
+Some inkjet printers use ink for cleaning.
+
+100
+00:03:19,414 --> 00:03:21,874
+The printhead, the part that places tiny
+
+101
+00:03:21,894 --> 00:03:24,764
+droplets on a page, can clog.
+
+102
+00:03:24,784 --> 00:03:26,904
+Cleaning helps keep it working.
+
+103
+00:03:26,924 --> 00:03:29,584
+So the printer sometimes uses ink to remain
+
+104
+00:03:29,604 --> 00:03:31,229
+good at using ink.
+
+105
+00:03:31,249 --> 00:03:33,349
+It is the sort of arrangement that sounds
+
+106
+00:03:33,369 --> 00:03:35,929
+sensible and feels expensive.
+
+107
+00:03:35,949 --> 00:03:38,169
+Consumer Reports tested what happens when
+
+108
+00:03:38,189 --> 00:03:39,289
+people print a little,
+
+109
+00:03:39,309 --> 00:03:41,289
+then leave the printer alone.
+
+110
+00:03:41,309 --> 00:03:44,009
+In those tests, many models put half or
+
+111
+00:03:44,029 --> 00:03:46,329
+less of their ink onto the page.
+
+112
+00:03:46,349 --> 00:03:49,114
+How much went to maintenance varied by model.
+
+113
+00:03:49,134 --> 00:03:50,659
+Be careful here.
+
+114
+00:03:50,679 --> 00:03:53,259
+“This ink did not print my page” is not
+
+115
+00:03:53,279 --> 00:03:56,044
+the same as “this ink did nothing.”
+
+116
+00:03:56,064 --> 00:03:57,564
+Cleaning has a job.
+
+117
+00:03:57,584 --> 00:03:59,794
+You may still care what it costs you.
+
+118
+00:03:59,814 --> 00:04:02,034
+For a business, this matters for a plain
+
+119
+00:04:02,054 --> 00:04:02,874
+reason.
+
+120
+00:04:02,894 --> 00:04:05,274
+If cartridges run out sooner than a customer
+
+121
+00:04:05,494 --> 00:04:07,834
+expected, the customer returns for the second
+
+122
+00:04:07,854 --> 00:04:09,002
+sale sooner.
+
+123
+00:04:09,022 --> 00:04:11,829
+You are tempted to describe this as a feature.
+
+124
+00:04:11,849 --> 00:04:13,669
+Your boss gives you the look of a person
+
+125
+00:04:13,689 --> 00:04:15,839
+watching a toddler hold a cake knife.
+
+126
+00:04:16,229 --> 00:04:19,089
+The ink box has a page estimate on it.
+
+127
+00:04:19,669 --> 00:04:21,589
+It looks like a promise.
+
+128
+00:04:21,609 --> 00:04:22,879
+It is not one.
+
+129
+00:04:22,899 --> 00:04:25,189
+A page-yield estimate describes how many
+
+130
+00:04:25,209 --> 00:04:27,909
+pages a cartridge can produce under a particular
+
+131
+00:04:27,929 --> 00:04:29,899
+set of test conditions.
+
+132
+00:04:29,919 --> 00:04:32,209
+It is useful as a rough reference.
+
+133
+00:04:32,229 --> 00:04:34,689
+The test asks, “What did this cartridge
+
+134
+00:04:34,709 --> 00:04:36,689
+do under those conditions?”
+
+135
+00:04:36,709 --> 00:04:38,314
+Your customer is asking,
+
+136
+00:04:38,334 --> 00:04:40,444
+“What will it do in my house?”
+
+137
+00:04:40,464 --> 00:04:42,404
+The house has a different calendar,
+
+138
+00:04:42,424 --> 00:04:44,044
+a different printing habit,
+
+139
+00:04:44,064 --> 00:04:46,284
+and, according to the customer’s face,
+
+140
+00:04:46,304 --> 00:04:48,574
+no patience for your diagrams.
+
+141
+00:04:48,594 --> 00:04:50,894
+Your estimate is a map of someone else’s
+
+142
+00:04:50,914 --> 00:04:51,654
+town.
+
+143
+00:04:51,674 --> 00:04:53,054
+You may still use it.
+
+144
+00:04:53,074 --> 00:04:55,094
+You should not be surprised when your street
+
+145
+00:04:55,114 --> 00:04:55,909
+is missing.
+
+146
+00:04:56,289 --> 00:04:59,549
+Allow the narrator to pause time.
+
+147
+00:04:59,569 --> 00:05:01,344
+You will not enjoy it.
+
+148
+00:05:01,364 --> 00:05:03,659
+Here are two printers.
+
+149
+00:05:03,679 --> 00:05:06,019
+Printer A costs forty-nine dollars,
+
+150
+00:05:06,039 --> 00:05:09,054
+and its replacement sets cost forty-two.
+
+151
+00:05:09,074 --> 00:05:11,854
+Printer B costs a hundred and nineteen dollars,
+
+152
+00:05:11,874 --> 00:05:14,584
+and its replacement sets cost fifteen.
+
+153
+00:05:14,604 --> 00:05:16,889
+Both examples are made up.
+
+154
+00:05:16,909 --> 00:05:18,889
+Suppose the customer buys no replacement
+
+155
+00:05:18,909 --> 00:05:20,264
+sets at all.
+
+156
+00:05:20,284 --> 00:05:22,504
+Printer A costs forty-nine.
+
+157
+00:05:22,524 --> 00:05:25,224
+Printer B costs a hundred and nineteen.
+
+158
+00:05:25,244 --> 00:05:27,091
+You win by seventy dollars,
+
+159
+00:05:27,111 --> 00:05:29,144
+and you are very sad about how little this
+
+160
+00:05:29,164 --> 00:05:30,186
+has helped.
+
+161
+00:05:30,206 --> 00:05:32,319
+Suppose the customer buys one replacement
+
+162
+00:05:32,339 --> 00:05:33,199
+set.
+
+163
+00:05:33,219 --> 00:05:35,572
+Printer A now costs ninety-one.
+
+164
+00:05:35,592 --> 00:05:38,159
+Printer B costs a hundred and thirty-four.
+
+165
+00:05:38,179 --> 00:05:39,654
+You are still ahead.
+
+166
+00:05:39,674 --> 00:05:42,117
+Suppose the customer buys two.
+
+167
+00:05:42,137 --> 00:05:44,757
+Printer A costs a hundred and thirty-three.
+
+168
+00:05:44,777 --> 00:05:47,424
+Printer B costs a hundred and forty-nine.
+
+169
+00:05:47,444 --> 00:05:48,904
+The gap shrinks.
+
+170
+00:05:48,924 --> 00:05:51,024
+You begin to sweat in a way that is difficult
+
+171
+00:05:51,044 --> 00:05:52,204
+to animate.
+
+172
+00:05:52,224 --> 00:05:55,002
+Now suppose the customer buys three.
+
+173
+00:05:55,022 --> 00:05:57,509
+Printer A costs a hundred and seventy-five.
+
+174
+00:05:57,529 --> 00:06:00,341
+Printer B costs a hundred and sixty-four.
+
+175
+00:06:00,361 --> 00:06:02,154
+The cheap printer has lost.
+
+176
+00:06:02,174 --> 00:06:03,674
+Not because it changed.
+
+177
+00:06:03,694 --> 00:06:06,117
+Because the customer kept buying things.
+
+178
+00:06:06,137 --> 00:06:07,851
+The receipt gets longer.
+
+179
+00:06:07,871 --> 00:06:09,931
+You hold up your phone to calculate.
+
+180
+00:06:09,951 --> 00:06:11,744
+The crack runs straight through the plus
+
+181
+00:06:11,764 --> 00:06:12,554
+sign.
+
+182
+00:06:12,574 --> 00:06:14,714
+This is why the price on the shelf is only
+
+183
+00:06:14,734 --> 00:06:16,074
+one of the prices.
+
+184
+00:06:16,094 --> 00:06:18,314
+The other is the price of continuing to
+
+185
+00:06:18,334 --> 00:06:19,199
+use the thing.
+
+186
+00:06:19,519 --> 00:06:22,459
+The honest question is not “Which printer
+
+187
+00:06:22,479 --> 00:06:23,339
+wins?”
+
+188
+00:06:23,679 --> 00:06:26,359
+It is “Wins for whom?”
+
+189
+00:06:26,379 --> 00:06:28,839
+Someone who rarely buys ink may be better
+
+190
+00:06:28,859 --> 00:06:31,609
+off with the printer that costs less today.
+
+191
+00:06:31,629 --> 00:06:33,969
+Someone who expects to buy ink often may
+
+192
+00:06:33,989 --> 00:06:35,809
+be better off with a printer that costs
+
+193
+00:06:35,829 --> 00:06:38,369
+more upfront and less to refill.
+
+194
+00:06:38,389 --> 00:06:40,809
+Some inkjets use refillable tanks instead
+
+195
+00:06:40,829 --> 00:06:42,729
+of disposable cartridges.
+
+196
+00:06:42,749 --> 00:06:45,329
+They can be a different way to buy supplies.
+
+197
+00:06:45,349 --> 00:06:47,222
+They are not a guarantee of savings,
+
+198
+00:06:47,242 --> 00:06:49,409
+and they will not rescue anyone who has
+
+199
+00:06:49,429 --> 00:06:51,024
+already named the printer.
+
+200
+00:06:51,044 --> 00:06:52,824
+To make a fair comparison,
+
+201
+00:06:52,844 --> 00:06:54,544
+choose a stretch of time.
+
+202
+00:06:54,564 --> 00:06:56,704
+Estimate what each printer would require
+
+203
+00:06:56,724 --> 00:06:58,864
+during that time, including any ink that
+
+204
+00:06:58,884 --> 00:06:59,984
+comes with it.
+
+205
+00:07:00,004 --> 00:07:02,544
+Use the same printing habits for both.
+
+206
+00:07:02,564 --> 00:07:04,149
+Then compare.
+
+207
+00:07:04,169 --> 00:07:06,456
+It is not a glamorous process.
+
+208
+00:07:06,476 --> 00:07:08,669
+It does, however, have the distinction of
+
+209
+00:07:08,689 --> 00:07:09,719
+being accurate.
+
+210
+00:07:09,984 --> 00:07:12,164
+You turn the sign around.
+
+211
+00:07:12,309 --> 00:07:15,164
+It now says forty-nine dollars for the printer
+
+212
+00:07:15,264 --> 00:07:18,269
+and forty-two dollars for replacement ink.
+
+213
+00:07:18,289 --> 00:07:20,589
+It also says that how much ink you need
+
+214
+00:07:20,609 --> 00:07:22,189
+depends on what you print,
+
+215
+00:07:22,209 --> 00:07:23,629
+how you use the machine,
+
+216
+00:07:23,649 --> 00:07:26,039
+and how the model handles maintenance.
+
+217
+00:07:26,059 --> 00:07:28,516
+It looks much less like a sale.
+
+218
+00:07:28,536 --> 00:07:30,384
+It looks like a price.
+
+219
+00:07:30,404 --> 00:07:32,489
+That is the part you got right.
+
+220
+00:07:32,509 --> 00:07:34,329
+You did not need to make the cheap printer
+
+221
+00:07:34,349 --> 00:07:35,316
+lose.
+
+222
+00:07:35,336 --> 00:07:37,649
+You needed to give the customer enough information
+
+223
+00:07:37,669 --> 00:07:39,539
+to decide whether it won.
+
+224
+00:07:39,559 --> 00:07:41,819
+The customer is no longer holding the receipt
+
+225
+00:07:41,839 --> 00:07:42,979
+like evidence.
+
+226
+00:07:42,999 --> 00:07:45,179
+They are holding it like a receipt.
+
+227
+00:07:45,199 --> 00:07:46,939
+You are tempted to make the second price
+
+228
+00:07:46,959 --> 00:07:48,379
+a little smaller.
+
+229
+00:07:48,399 --> 00:07:50,136
+You reach for the sign.
+
+230
+00:07:50,156 --> 00:07:51,164
+Do not.
+
+231
+00:07:51,184 --> 00:07:53,324
+Thank you to everyone who stopped reading
+
+232
+00:07:53,344 --> 00:07:54,364
+at forty-nine.
+

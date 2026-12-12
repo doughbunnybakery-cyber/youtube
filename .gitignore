@@ -23,3 +23,10 @@ giftcard-explainer/audio/*.wav
 giftcard-explainer/audio/.*
 giftcard-explainer/output/.*
 giftcard-explainer/output/giftcard_master.mp4
+# printer-explainer: regenerated locally (pace.py, make_music.py, render.js, make_base.py, real-sfx mix); master > 100 MB
+printer-explainer/audio/*.wav
+printer-explainer/audio/.*
+printer-explainer/output/work/
+printer-explainer/output/stems/
+printer-explainer/output/.*
+printer-explainer/output/the_business_receipt_printer.mp4

@@ -1,0 +1,9 @@
+[slowly] [gloomy] The ink box has a page estimate on it. It looks like a promise. It is not one.
+
+A page-yield estimate describes how many pages a cartridge can produce under a particular set of test conditions. It is useful as a rough reference.
+
+The test asks, “What did this cartridge do under those conditions?” Your customer is asking, “What will it do in my house?”
+
+The house has a different calendar, a different printing habit, and, according to the customer’s face, no patience for your diagrams.
+
+Your estimate is a map of someone else’s town. You may still use it. You should not be surprised when your street is missing.

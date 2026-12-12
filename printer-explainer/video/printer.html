@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Why Your Cheap Printer Gets Expensive</title>
+<!-- The Business Receipt. Narrator-led animated misadventure; every visual is a pure function of t (window.seek).
+     Cue times come from the final paced VO word timings (video/words.js). All prices, characters and events are fictional.
+     ?v=1 builds the vertical (1080x1920) recomposition; ?scenes=3,6 builds only those scenes; ?hook=TEXT shows a Short's hook. -->
+<link rel="stylesheet" href="printer.css">
+</head>
+<body>
+<div id="frame"></div>
+<script>
+  const Q = new URLSearchParams(location.search); window.VMODE = Q.get("v") === "1"; if (Q.get("win")) window.CAMWIN = Q.get("win").split(",").map(Number);
+  document.getElementById("frame").className = VMODE ? "V" : "W";
+</script>
+<script src="drama.js"></script>
+<script src="kit.js"></script>
+<script src="words.js"></script>
+<script src="pcommon.js"></script>
+<script src="cast.js"></script>
+<script src="props.js"></script>
+<script src="ui.js"></script>
+<script>window.SCENES = {}; window.RCPT = [];</script>
+<script src="s1.js"></script><script src="s2.js"></script><script src="s3.js"></script><script src="s4.js"></script><script src="s5.js"></script>
+<script src="s6.js"></script><script src="s7.js"></script><script src="s8.js"></script><script src="s9.js"></script><script src="s10.js"></script>
+<script>
+(function () {
+  const V = VMODE, K = Kit(V ? { W: 1080, H: 1920, A: 0, drama: 1 } : { W: 1920, H: 1080, A: 0, drama: .45 });
+  const C = Common(K, V), CA = CAST(K), P = PROPS(K);
+  // the ONE receipt (customer's), shared across scenes: lines appear when the narration reaches them
+  const TT = (n, ph) => { const norm = (x) => x.toLowerCase().replace(/’/g, "'").replace(/[^a-z0-9$]/g, ""); const p = ph.split(" ").map(norm);
+    const W = TL.scenes[n - 1].lines.flatMap((l) => l.words); for (let i = 0; i <= W.length - p.length; i++) if (p.every((x, j) => norm(W[i + j].w) === x)) return W[i].s; throw new Error("TT " + n + " " + ph); };
+  window.TT = TT;
+  RCPT.push([TT(2, "holding a receipt"), "PRINTER     $49.00"], [TT(3, "it costs fortytwo"), "INK SET     $42.00"],
+    [TT(6, "you are tempted"), "Expected pages: ?"],
+    [TT(8, "the receipt gets longer"), "INK SET     $42.00"], [TT(8, "the receipt gets longer") + .35, "INK SET     $42.00"], [TT(8, "the receipt gets longer") + .7, "TOTAL      $175.00"],
+    [TT(10, "the customer is no longer"), "Ink use: varies"]);
+  const only = Q.get("scenes"); const want = only ? only.split(",").map(Number) : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+  for (const n of want) SCENES[n](K, C.scene(n), CA, P);
+  C.finish();
+  Overlay(K, V, { pinAt: TT(1, "your printer costs"), hook: Q.get("hook") });
+  window.META = { total: TL.total };
+})();
+</script>
+</body>
+</html>
