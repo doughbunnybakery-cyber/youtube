@@ -3,6 +3,12 @@ SCENES[3] = function (K, s, CA, P) {
   const { T, Te, A, L, beat } = s, S = s.start, U = UI(K, s, P);
   const R = (i) => i * L(1300, 2200), sh = (t, i, dx = 0, dy = 0, z = 1) => [t, L(960, 540) + dx, R(i) + L(540, 960) + dy, z];
   const ndiv = (h) => { const d = document.createElement("div"); d.innerHTML = h; return d.firstElementChild; };
+  // locations experiment (?loc=1, vertical only): a real-looking set behind each row, drawn first so it sits underneath
+  if (window.LOC && window.VMODE) {
+    A(LOCS.store({ shelfY: 623 }), 0, R(0), -10, { kind: "fade" });
+    A(LOCS.office(), 0, R(1), -10, { kind: "fade" });
+    A(LOCS.home({ deskY: 908, chairX: 262 }), 0, R(2), -10, { kind: "fade" });
+  }
   // row 0: the problem
   U.text("t2", "The problem you did not know you had", L(960, 480), L(420, 600), T("here is the problem"), { center: true, until: T("a printer is something") - .1,
     style: L("", "white-space:normal;width:840px;text-align:center"), beat: "title card on navy" });

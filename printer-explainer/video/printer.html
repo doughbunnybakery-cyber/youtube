@@ -11,10 +11,12 @@
 <body>
 <div id="frame"></div>
 <script>
-  const Q = new URLSearchParams(location.search); window.VMODE = Q.get("v") === "1"; if (Q.get("win")) window.CAMWIN = Q.get("win").split(",").map(Number); window.FX = Number(Q.get("fx") || 1);
+  const Q = new URLSearchParams(location.search); window.VMODE = Q.get("v") === "1"; if (Q.get("win")) window.CAMWIN = Q.get("win").split(",").map(Number); window.FX = Number(Q.get("fx") || 1); window.LOC = Q.get("loc") === "1";
   document.getElementById("frame").className = VMODE ? "V" : "W";
 </script>
 <script src="drama.js"></script>
+<script src="loc.js"></script>
+<script src="bg_store.js"></script>
 <script src="kit.js"></script>
 <script src="words.js"></script>
 <script src="pcommon.js"></script>
@@ -27,6 +29,7 @@
 <script>
 (function () {
   const V = VMODE, K = Kit(V ? { W: 1080, H: 1920, A: 0, drama: window.FX >= 2 ? 1.6 : 1 } : { W: 1920, H: 1080, A: 0, drama: .45 });
+  if (Q.get("bg") === "store") BgStore(V ? 1080 : 1920, V ? 1920 : 1080);
   const C = Common(K, V), CA = CAST(K), P = PROPS(K);
   // the ONE receipt (customer's), shared across scenes: lines appear when the narration reaches them
   const TT = (n, ph) => { const norm = (x) => x.toLowerCase().replace(/’/g, "'").replace(/[^a-z0-9$]/g, ""); const p = ph.split(" ").map(norm);

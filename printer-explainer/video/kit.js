@@ -118,6 +118,7 @@
       mat.style.backgroundSize = `${g1}px ${g1}px, ${g1}px ${g1}px, ${g2}px ${g2}px, ${g2}px ${g2}px, 100% 100%`;
       mat.style.backgroundPosition = `${tx}px ${ty}px, ${tx}px ${ty}px, ${tx}px ${ty}px, ${tx}px ${ty}px, 0 0`;
       mat.style.filter = world.style.filter;
+      if (window.BGCAM) window.BGCAM(tx, ty, z);
       world.style.filter = v > 10 ? `blur(${Math.min(blurMax, (v - 10) / 7)}px)` : "none";
       let fo = 0, fc = "#fff"; for (const [h, c, amt, dur] of flashes) { const d = t - h; if (d >= 0 && d < dur * 5) { const o = amt * Math.exp(-d / dur); if (o > fo) { fo = o; fc = c; } } }
       flashEl.style.opacity = fo; flashEl.style.background = fc;
