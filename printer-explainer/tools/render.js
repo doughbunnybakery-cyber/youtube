@@ -6,7 +6,7 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.resolve(__dirname, ".."), FPS = 30;
 (async () => {
   const [out, wk, a0, a1, vv, scenes, hook, win] = process.argv.slice(2); const V = vv === "1", W = Number(wk || 3);
-  const q = [V ? "v=1" : "", scenes ? "scenes=" + scenes : "", hook ? "hook=" + encodeURIComponent(hook) : "", win ? "win=" + win : ""].filter(Boolean).join("&");
+  const q = [V ? "v=1" : "", scenes ? "scenes=" + scenes : "", hook ? "hook=" + encodeURIComponent(hook) : "", win ? "win=" + win : "", process.env.FX ? "fx=" + process.env.FX : ""].filter(Boolean).join("&");
   const PAGE = "file://" + path.join(ROOT, "video/printer.html") + (q ? "?" + q : "");
   const vp = V ? { width: 1080, height: 1920 } : { width: 1920, height: 1080 };
   const probe = await chromium.launch(), pp = await probe.newPage({ viewport: vp });

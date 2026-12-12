@@ -7,12 +7,33 @@ window.CAST = function (K) {
   const SC = window.CAST_SCALE || 1.25;
   const pick = (sched, t, d) => { let v = d; for (const [a, x] of sched) if (t >= a) v = x; return v; };
   const show = (root, cls, val) => root.querySelectorAll(`[data-${cls}]`).forEach((g) => (g.style.display = g.dataset[cls] === val ? "" : "none"));
-  const eyes = (pts, r = 6.5) => pts.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${NAVY}"/>`).join("");
-  const brows = (l, w = 6) => l.map(([a, b, c, d]) => `<path d="M${a} ${b} L${c} ${d}" fill="none" ${O} stroke-width="${w}"/>`).join("");
+  const eyes = (pts, r = 6.5) => pts.map(([x, y]) => `<circle class="ey" cx="${x}" cy="${y}" r="${r}" fill="${NAVY}"/>`).join("");
+  const brows = (l, w = 6) => l.map(([a, b, c, d]) => `<path class="br" d="M${a} ${b} L${c} ${d}" fill="none" ${O} stroke-width="${w}"/>`).join("");
   function wrap(svg, w, h) {
     const d = document.createElement("div"); d.style.cssText = `position:relative;width:${w * SC}px;height:${h * SC}px`;
     d.innerHTML = `<div style="position:absolute;left:0;top:0;width:${w}px;height:${h}px;transform:scale(${SC});transform-origin:0 0">${svg}</div>`;
     return d;
+  }
+  // Experiment layer (?fx=2, Shorts tests only): idle breathing + sway, blinks, and a squash-and-stretch "pop"
+  // (head stretch, eyebrow jump, little hop, wobble) on every expression or pose change. Off by default.
+  let seedN = 0;
+  function alive(d, o, tiltOf) {
+    if (!(window.FX >= 2)) return () => {};
+    const seed = (seedN++ * 1.37) % 3, inner = d.firstElementChild, head = d.querySelector(".head");
+    d.querySelectorAll(".ey,.br").forEach((e) => { e.style.transformBox = "fill-box"; e.style.transformOrigin = "50% 50%"; });
+    const changes = [...(o.ex || []), ...(o.pose || [])].map(([a]) => a).filter((a) => a > 0).sort((a, b) => a - b);
+    return (t) => {
+      const c = changes.filter((a) => a <= t).pop(), q = c === undefined ? 9 : t - c;
+      const k = Math.exp(-q / .16);
+      const sy = 1 + .016 * Math.sin(t * 2.4 + seed) + .11 * k * Math.cos(q * 26), sx = 1 / Math.sqrt(sy);
+      const hop = q < .4 ? -22 * Math.sin(q / .4 * Math.PI) : 0, sway = 1.4 * Math.sin(t * 1.1 + seed);
+      inner.style.transform = `scale(${SC}) translate(130px, 360px) rotate(${sway}deg) scale(${sx}, ${sy}) translate(-130px, -360px) translateY(${hop}px)`;
+      if (head) { const hs = 1 + .08 * k * Math.cos(q * 30 + 1.2), hr = (tiltOf ? tiltOf(t) : 0) + 7 * Math.exp(-q / .22) * Math.sin(q * 18) + 2.2 * Math.sin(t * .9 + seed * 2);
+        head.setAttribute("transform", `translate(130 ${92 + (1 - hs) * 60}) rotate(${hr}) scale(${1 / Math.sqrt(hs)} ${hs})`); }
+      const brow = -9 * Math.exp(-q / .3), ph = (t + seed * 1.9) % 3.3, blink = ph < .13 ? .12 : 1;
+      d.querySelectorAll(".br").forEach((e) => (e.style.transform = `translateY(${brow}px)`));
+      d.querySelectorAll(".ey").forEach((e) => (e.style.transform = `scaleY(${blink})`));
+    };
   }
   // ---------------- YOU ----------------
   const YF = {
@@ -50,10 +71,10 @@ window.CAST = function (K) {
   }
   // you(x, y, parentAnno, {ex:[[t,expr]], pose:[[t,pose]], sweat:[[t,bool]]})
   function you(o = {}) {
-    const d = wrap(youSVG(), 260, 360);
+    const d = wrap(youSVG(), 260, 360), live = alive(d, o, (t) => .9 * (YF[pick(o.ex || [], t, "confident")] || {}).tilt || 0);
     K.tick((t) => { show(d, "ex", pick(o.ex || [], t, "confident")); show(d, "pose", pick(o.pose || [], t, "side"));
       d.querySelector(".sweat").style.display = pick(o.sweat || [], t, false) ? "" : "none";
-      const b = o.bob ? Math.sin(t * 2.1) * 2 : 0; d.firstElementChild.style.transform = `scale(${SC}) translateY(${b}px)`; });
+      const b = o.bob ? Math.sin(t * 2.1) * 2 : 0; d.firstElementChild.style.transform = `scale(${SC}) translateY(${b}px)`; live(t); });
     return d;
   }
   // ---------------- BOSS ----------------
@@ -71,9 +92,9 @@ window.CAST = function (K) {
         <rect x="70" y="196" width="104" height="130" rx="10" fill="${IV}" ${O}/><rect x="100" y="186" width="44" height="20" rx="6" fill="${NAVY}"/>
         <path d="M86 236 L156 236 M86 258 L150 258 M86 280 L140 280" stroke="#8C94A8" stroke-width="5" stroke-linecap="round"/>
         <circle cx="76" cy="300" r="15" fill="${IV}" ${O}/><circle cx="168" cy="296" r="15" fill="${IV}" ${O}/></g>
-      <g transform="translate(130 92)"><circle cx="0" cy="-78" r="16" fill="${NAVY}"/><circle cx="0" cy="0" r="72" fill="${IV}" ${O}/>${faces}</g></svg>`;
-    const d = wrap(svg, 260, 360), clip = d.querySelector(".clip");
-    K.tick((t) => { show(d, "ex", pick(o.ex || [], t, "neutral"));
+      <g class="head" transform="translate(130 92)"><circle cx="0" cy="-78" r="16" fill="${NAVY}"/><circle cx="0" cy="0" r="72" fill="${IV}" ${O}/>${faces}</g></svg>`;
+    const d = wrap(svg, 260, 360), clip = d.querySelector(".clip"), live = alive(d, { ex: [...(o.ex || []), ...(o.taps || []).map((x) => [x, null])] });
+    K.tick((t) => { show(d, "ex", pick(o.ex || [], t, "neutral")); live(t);
       let r = 0, y = 0; for (const tp of o.taps || []) { const q = t - tp; if (q >= 0 && q < .3) { r = -9 * Math.sin(q / .3 * Math.PI); y = -10 * Math.sin(q / .3 * Math.PI); } }
       clip.style.transform = `translateY(${y}px) rotate(${r}deg)`; });
     (o.taps || []).forEach((tp) => K.sfx(tp + .08, "tick", -16));
@@ -92,7 +113,7 @@ window.CAST = function (K) {
     const svg = `<svg width="260" height="360" viewBox="0 0 260 360" style="overflow:visible">
       <rect x="45" y="160" width="170" height="190" rx="48" fill="${AMB}" ${O}/>
       <path d="M182 230 Q222 214 230 172" fill="none" stroke="${NAVY}" stroke-width="30" stroke-linecap="round"/><path d="M182 230 Q222 214 230 172" fill="none" stroke="${AMB}" stroke-width="22" stroke-linecap="round"/>
-      <g transform="translate(130 92)"><circle cx="0" cy="0" r="72" fill="${IV}" ${O}/>${faces}
+      <g class="head" transform="translate(130 92)"><circle cx="0" cy="0" r="72" fill="${IV}" ${O}/>${faces}
         <rect x="-44" y="-20" width="36" height="32" rx="6" fill="none" ${O}/><rect x="8" y="-20" width="36" height="32" rx="6" fill="none" ${O}/><path d="M-8 -6 L8 -6" ${O}/></g>
       </svg>`;
     const d = wrap(svg, 260, 360);
@@ -104,7 +125,8 @@ window.CAST = function (K) {
       const hd = document.createElement("div"); hd.style.cssText = `position:absolute;left:${(230 - 15) * SC}px;top:${(170 - 15) * SC}px;width:${30 * SC}px;height:${30 * SC}px;border-radius:50%;background:${IV};box-shadow:0 0 0 ${4 * SC}px ${NAVY}`;
       d.appendChild(hd);
     }
-    K.tick((t) => { show(d, "ex", pick(o.ex || [], t, "neutral"));
+    const live = alive(d, { ex: [...(o.ex || []), ...(window.RCPT || []).map(([a]) => [a, null])] });
+    K.tick((t) => { show(d, "ex", pick(o.ex || [], t, "neutral")); live(t);
       if (r) { const ls = (window.RCPT || []).filter(([a]) => t >= a).map(([, x]) => x); r.textContent = ls.length ? ls.join("\n") : " "; r.style.display = ls.length ? "" : "none"; } });
     return d;
   }

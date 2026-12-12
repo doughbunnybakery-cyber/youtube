@@ -49,6 +49,25 @@
       draw(d.querySelector("path"), at, .45); return d;
     }
     function sfx(t, name, db) { SFX.push({ t, name, db }); }
+    // fx=2 zoom pulses, built once from the page's beats: attack 0.2 s (overshoot), settle, release before the next beat
+    let FXP = null;
+    function fxZoom(t) {
+      if (!FXP) {
+        const bt = (window.BEATS || []).filter((b) => !b.auto).map((b) => b.t).sort((a, b) => a - b).filter((b, i, l) => !i || b - l[i - 1] > .35);
+        FXP = bt.map((b, i) => {
+          const nx = i + 1 < bt.length ? bt[i + 1] : b + 4, gap = nx - b;
+          let best = null, bd = .25;
+          for (const a of anims) { const d = Math.abs(a.at - b); if (d < bd && a.node.offsetParent) { bd = d; best = a.node; } }
+          let wx, wy; if (best) { let n = best, ox = 0, oy = 0; while (n && n !== world) { ox += n.offsetLeft; oy += n.offsetTop; n = n.offsetParent; }
+            if (n === world) { wx = ox + best.offsetWidth / 2; wy = oy + best.offsetHeight / 2; } }
+          return { b, nx, amp: gap < 1.2 ? .55 : 1, wx, wy, ew: best ? best.offsetWidth : 0, eh: best ? best.offsetHeight : 0 };
+        });
+      }
+      const p = FXP.find((q) => t >= q.b && t < q.nx); if (!p) return null;
+      const q = t - p.b, rel = clamp((p.nx - .05 - t) / .3);
+      const env = (q < .2 ? back(q / .2, 2.2) * .16 : .07 + .09 * Math.exp(-(q - .2) / .25)) * p.amp * rel;
+      return { m: 1 + env, wx: p.wx, wy: p.wy, ew: p.ew, eh: p.eh };
+    }
     function camAt(t) {
       if (t <= keys[0][0]) return keys[0].slice(1);
       for (let i = 0; i < keys.length - 1; i++) {
@@ -70,7 +89,30 @@
       for (const [h, amt, dur] of punches) { const d = t - h; if (d > 0 && d < dur * 4) z *= 1 + amt * (d < .05 ? d / .05 : Math.exp(-(d - .05) / dur)); }
       let sx = 0, sy = 0;
       for (const [h, amp] of hits) { const d = t - h; if (d > 0 && d < .5) { sx += Math.sin(d * 75) * amp * (1 - d / .5); sy += Math.cos(d * 61) * amp * .6 * (1 - d / .5); } }
-      const tx = W / 2 - x * z + sx, ty = H / 2 - y * z + sy;
+      let tx = W / 2 - x * z + sx, ty = H / 2 - y * z + sy;
+      // experiment (?fx=2): a punch-in on every visual beat, toward the element that just appeared
+      if (window.FX >= 2) { const zf = fxZoom(t); if (zf) {
+        // bounding box of everything on screen now (screen px, before the zoom)
+        let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
+        for (const a of anims) { if (t < a.at || t > a.until + .35) continue;
+          if (!a.wr) { let n = a.node, ox = 0, oy = 0; while (n && n !== world) { ox += n.offsetLeft; oy += n.offsetTop; n = n.offsetParent; }
+            a.wr = n === world ? [ox, oy, a.node.offsetWidth, a.node.offsetHeight] : [0, 0, 0, 0]; a.po = ox - a.node.offsetLeft; }
+          if (a.node._center && a.wr[2]) a.wr[0] = a.po + a.node._cx - a.node.offsetWidth / 2;
+          const [wx, wy, ww, wh] = a.wr; if (!ww) continue;
+          const sx0 = tx + wx * z, sx1 = sx0 + ww * z, sy0 = ty + wy * z, sy1 = sy0 + wh * z;
+          if (sx1 < 0 || sx0 > W || sy1 < 0 || sy0 > H) continue;
+          x0 = Math.min(x0, sx0); x1 = Math.max(x1, sx1); y0 = Math.min(y0, sy0); y1 = Math.max(y1, sy1); }
+        let px = W / 2, py = H / 2;
+        if (x1 > x0) { px = (x0 + x1) / 2; py = (y0 + y1) / 2; }
+        if (zf.wx !== undefined) { px = (px + tx + zf.wx * z) / 2; py = (py + ty + zf.wy * z) / 2; }
+        // limits: left 3%, right 85% (Shorts safe zone), top under the hook, bottom above the captions; never worse than now
+        const L0 = Math.min(x0, W * .03), R0 = Math.max(x1, W * .85), T0 = Math.min(y0, H * .15), B0 = Math.max(y1, H * .6);
+        let m = zf.m;
+        if (x1 > x0) {
+          if (x0 < px) m = Math.min(m, (px - L0) / (px - x0)); if (x1 > px) m = Math.min(m, (R0 - px) / (x1 - px));
+          if (y0 < py) m = Math.min(m, (py - T0) / (py - y0)); if (y1 > py) m = Math.min(m, (B0 - py) / (y1 - py)); }
+        m = Math.max(1, m);
+        tx = px - (px - tx) * m; ty = py - (py - ty) * m; z *= m; } }
       world.style.transform = `translate(${tx}px, ${ty}px) scale(${z})`;
       const g1 = 400 * z, g2 = 80 * z;
       mat.style.backgroundSize = `${g1}px ${g1}px, ${g1}px ${g1}px, ${g2}px ${g2}px, ${g2}px ${g2}px, 100% 100%`;

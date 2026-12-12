@@ -11,7 +11,7 @@
 <body>
 <div id="frame"></div>
 <script>
-  const Q = new URLSearchParams(location.search); window.VMODE = Q.get("v") === "1"; if (Q.get("win")) window.CAMWIN = Q.get("win").split(",").map(Number);
+  const Q = new URLSearchParams(location.search); window.VMODE = Q.get("v") === "1"; if (Q.get("win")) window.CAMWIN = Q.get("win").split(",").map(Number); window.FX = Number(Q.get("fx") || 1);
   document.getElementById("frame").className = VMODE ? "V" : "W";
 </script>
 <script src="drama.js"></script>
@@ -26,7 +26,7 @@
 <script src="s6.js"></script><script src="s7.js"></script><script src="s8.js"></script><script src="s9.js"></script><script src="s10.js"></script>
 <script>
 (function () {
-  const V = VMODE, K = Kit(V ? { W: 1080, H: 1920, A: 0, drama: 1 } : { W: 1920, H: 1080, A: 0, drama: .45 });
+  const V = VMODE, K = Kit(V ? { W: 1080, H: 1920, A: 0, drama: window.FX >= 2 ? 1.6 : 1 } : { W: 1920, H: 1080, A: 0, drama: .45 });
   const C = Common(K, V), CA = CAST(K), P = PROPS(K);
   // the ONE receipt (customer's), shared across scenes: lines appear when the narration reaches them
   const TT = (n, ph) => { const norm = (x) => x.toLowerCase().replace(/’/g, "'").replace(/[^a-z0-9$]/g, ""); const p = ph.split(" ").map(norm);
