@@ -4,17 +4,17 @@ Nothing was uploaded or published. All files are local in `printer-explainer/out
 
 ## Verdict
 
-All required deliverables exist and pass the checks below. **One target is not met: runtime.** The episode runs **7:54.37** (474.37 s); the brief asked for 12–15 min. The narration was rendered at its natural pace, as instructed: no silence padding, no time-stretch, no invented lines. Reaching 12 min would take roughly 1,900–2,400 words of script; the current script has 1,319.
+All required deliverables exist and pass the checks below. **One target is not met: runtime.** The episode runs **8:00.00** (480.00 s); the brief asked for 12–15 min. The narration runs 7:54.36 at its natural pace (no padding, no time-stretch, no invented lines). At your request, an end card then holds the final sign shot for 5.64 s to reach 8:00. The original brief said "no end card, hard cut on forty-nine"; your request overrides that.
 
 ## Deliverables
 
 | File | Status |
 |---|---|
-| `the_business_receipt_printer.mp4` | done: 1920×1080, 30 fps, H.264 High + AAC 48 kHz, 7:54.37. 180 MB, so it is not committed (repo limit 100 MB); rebuild with the commands at the end. |
+| `the_business_receipt_printer.mp4` | done: 1920×1080, 30 fps, H.264 High + AAC 48 kHz, 8:00.00 (narration ends 7:54.36, end card to 8:00). 181 MB, so it is not committed (repo limit 100 MB); rebuild with the commands at the end. |
 | `the_business_receipt_printer.srt` | done: 232 cues |
 | `printer_thumbnail.png` | done: 1280×720 |
 | `short_01_second_sale.mp4` … `short_05_which_printer.mp4` | done: 1080×1920, 30 fps, H.264 + AAC |
-| `scene_manifest.json` | done: 162 beats, every one ≤ 6 s (median 2.66 s), SFX resolved from the final mix |
+| `scene_manifest.json` | done: 163 beats (162 narrated + the end card), every one ≤ 6 s (median 2.66 s), SFX resolved from the final mix |
 | `upload_description.txt` | done: 9 chapters from 0:00, all ≥ 10 s apart, plus the 2 sources |
 | `source_notes.md` | done |
 | `qa_report.md` | this file; contact sheets in `qa/` |
@@ -23,7 +23,7 @@ All required deliverables exist and pass the checks below. **One target is not m
 
 | File | Size | Rate | Video | Audio | Duration | Integrated | True peak | File |
 |---|---|---|---|---|---|---|---|---|
-| `the_business_receipt_printer.mp4` | 1920x1080 | 30 fps | h264 | aac 48000 Hz 2ch | 7:54.37 | -14.0 LUFS | -1.4 dBTP | 180.0 MB |
+| `the_business_receipt_printer.mp4` | 1920x1080 | 30 fps | h264 | aac 48000 Hz 2ch | 8:00.00 | -14.0 LUFS | -1.4 dBTP | 181.4 MB |
 | `short_01_second_sale.mp4` | 1080x1920 | 30 fps | h264 | aac 48000 Hz 2ch | 0:42.87 | -14.1 LUFS | -1.9 dBTP | 14.4 MB |
 | `short_02_maintenance_ink.mp4` | 1080x1920 | 30 fps | h264 | aac 48000 Hz 2ch | 0:33.80 | -13.9 LUFS | -1.9 dBTP | 10.6 MB |
 | `short_03_page_yield.mp4` | 1080x1920 | 30 fps | h264 | aac 48000 Hz 2ch | 0:40.10 | -14.0 LUFS | -1.9 dBTP | 14.8 MB |
@@ -32,7 +32,7 @@ All required deliverables exist and pass the checks below. **One target is not m
 
 - **Loudness.** Target about −14 LUFS with true peak below −1 dBTP: **PASS for all six.**
 - **Short 03 fixed.** It first measured −0.7 dBTP after AAC encoding. The Shorts' loudnorm ceiling was lowered to −2.0 dBTP and all five were re-muxed.
-- **Long-form frame count:** 14,231 frames, which matches the narration total of 474.364 s.
+- **Long-form frame count:** 14,400 frames = 480.000 s. The narration ends at 474.364 s; the end card runs from 474.37 to 480.00 s.
 
 ## 2. Mix
 
@@ -41,7 +41,7 @@ All required deliverables exist and pass the checks below. **One target is not m
   - Original synthesized bed (A minor, 76 BPM), at a static gain of −16.6 dB.
   - Measured: voice −16.5 LUFS, music −34.5 LUFS, so the music sits **18.0 LU under the voice**.
   - The music drops out completely at 471.194 s, after "Do not." and before the sign's final line.
-- **End.** Picture and sound end together on "forty-nine" (474.36 s). There is no end card, logo or call to action.
+- **End.** After "forty-nine" (474.36 s), the final sign shot holds as an end card until 8:00. The last 5.6 s of the original music bed come back softly under it: same level as the bed, 0.5 s fade in, 2.5 s fade out. The end card has no logo, call to action or new text. Picture and sound end together at 480.00 s.
 - **SFX.**
   - Real recorded CC0 sounds (Openverse library, 40 recordings) via the real-sfx pipeline: 79 cues, ducked under speech (voice-safe), no synthesized SFX.
   - Round 2 critique scores: hook 10, sync 9.9, headroom 10, loudness 10, balance 10, hierarchy 10, audibility 8.9, speech 7.0, low end 7.0, pacing 3.2, variety 1.0.
@@ -49,7 +49,7 @@ All required deliverables exist and pass the checks below. **One target is not m
   - Variety stays low because the library has only 40 sounds. Pacing is low by design: this is a voice-led film with a music bed under it.
 - **Clipping.** None. Peak limiting is in the mix; the true peak is −1.4 dBTP.
 - **Dead air.**
-  - Full mix: **no** silences longer than 0.7 s below −50 dBFS.
+  - Full mix: **no** silences longer than 0.7 s below −50 dBFS, end card included.
   - Voice stem: no pauses longer than 0.7 s; the longest silence is 0.58 s.
 - **Planned pauses** (measured in the audio before every warning and every first number of a calculation, rule 300–600 ms). All PASS:
   - 0.37 s: cold-open warning
@@ -119,7 +119,7 @@ Contact sheets are in `qa/wide_checkpoints.png` and `qa/shorts_hooks_and_ends.pn
 | Row 3 (358 s, 361 s) | $175 / $164, **B by $11** + "THE CHEAP PRINTER LOST" |
 | Vertical hooks (0.5 s into each Short) | hook title and FICTIONAL PRICES pin visible in all five |
 | Shorts' last frames | sharp, no camera move under way |
-| Final cut (474.3 s) | the sign with both prices at the same size; hard cut on "forty-nine" |
+| Final line (474.3 s) and end card (474.4–480 s) | the sign with both prices at the same size; the caption clears after "forty-nine", then a static hold to 8:00, checked at 474.6, 477.0 and 479.96 s |
 
 Fixes made after this inspection, with only the affected parts re-rendered:
 - **Row 3 hidden.** "B by $11" was hidden behind YOU. The table was narrowed and YOU moved right; frames 9480–10860 were re-rendered and spliced in.
@@ -153,7 +153,7 @@ Fixes made after this inspection, with only the affected parts re-rendered:
 
 ## 8. Known limits (honest list)
 
-- **Runtime** is 7:54, below the 12–15 min target (see the verdict).
+- **Runtime** is 8:00 including the 5.6 s end card, below the 12–15 min target (see the verdict).
 - **Sources not verified.** consumerreports.org is not reachable from this build environment, so the claims follow the brief's fact lock as given and were not re-checked against the articles. `source_notes.md` says so.
 - **SFX variety is limited** by the 40-sound CC0 library. Some thuds and paper sounds repeat.
 - **Camera whips.** Fast moves between rows in the wide cut show about 0.5 s of motion-blurred empty grid. This is intended and never happens mid-calculation.
@@ -167,6 +167,7 @@ node tools/render.js output/work/wide_video.mp4 3
 python3 tools/make_base.py output/work/wide_video.mp4 output/work/film_nosfx.mov
 python3 tools/sfx_events.py output/work/wide_video.meta.json
 # real-sfx: from_cues.py -> sheet edits (see section 2) -> mix.py --voice-safe --target-lufs -14
+# end card: render 474.36667-480 (segC), append the bed's last 5.6 s at -14.1 dB to the master audio, mux to 480 s
 python3 tools/make_shorts.py output/work/master_audio.wav
 python3 tools/qa.py
 ```

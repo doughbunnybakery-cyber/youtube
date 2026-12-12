@@ -38,7 +38,7 @@ for i, g in enumerate(groups):
     sfx = sorted({c["name"] for c in D["sfx"] if a <= c["t"] < z}) if not res else sorted({re.sub(r" x[\d.]+$", "", c["label"]) for c in res if a <= c["t"] < z})
     first = i == 0 or groups[i - 1][0]["scene"] != n
     trans = "cold open (fade from black is not used: starts on the receipt)" if i == 0 else ("scene change: camera travels to a new set" if first else "in-set: elements enter on the phrase (pop / drop / slam)")
-    if z >= TL["total"] - .01: trans = "hard cut to end on “forty-nine” (no end card, logo or CTA)"
+    if z >= TL["total"] - .01: trans = "cut-free hold into the end card after “forty-nine”"
     out.append({"id": f"S{n:02d}-B{sum(1 for x in out if x['id'].startswith(f'S{n:02d}')) + 1:02d}", "start": round(a, 2), "end": round(z, 2),
         "vo_speaker": "NARRATOR", "vo_text": vo, "delivery": "; ".join(dict.fromkeys(dl)),
         "visual": " + ".join(dict.fromkeys(b["visual"] for b in g)), "on_screen_text": " | ".join(dict.fromkeys(b["text"] for b in g if b["text"])),
@@ -48,6 +48,11 @@ for i, g in enumerate(groups):
 # fix the last beat before the music cut (it spans the cut)
 for o in out:
     if o["start"] < lv["music_cut"] < o["end"]: o["music"] = f"original bed ~18 LU under the voice; cut to silence at {lv['music_cut']:.2f} s, before the final line"
+# end card (requested): the final sign shot holds (no narration) to 8:00 under the last bars of the music bed
+END = 480.0
+out.append({"id": "S10-END", "start": round(TL["total"], 2), "end": END, "vo_speaker": "NARRATOR", "vo_text": "", "delivery": "no narration",
+    "visual": "end card: hold on the turned sign ($49 / $42 at the same size), YOU and the customer with the full receipt", "on_screen_text": "PRINTER $49 · REPLACEMENT INK $42 | FICTIONAL PRICES",
+    "camera": "static hold", "sfx": [], "music": "last bars of the original bed return softly (fade in 0.5 s, fade out 2.5 s), same level as the bed", "transition": "cut to black at 8:00"})
 json.dump(out, open(R / "output/scene_manifest.json", "w"), indent=1, ensure_ascii=False)
 d = [o["end"] - o["start"] for o in out]
 print(len(out), "beats; duration min/median/max", round(min(d), 2), sorted(d)[len(d) // 2], round(max(d), 2))

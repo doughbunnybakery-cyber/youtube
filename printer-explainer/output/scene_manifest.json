@@ -2388,6 +2388,20 @@
   "camera": "hold, gentle reframe (zoom 1.01-1.09)",
   "sfx": [],
   "music": "original bed ~18 LU under the voice; cut to silence at 471.19 s, before the final line",
-  "transition": "hard cut to end on “forty-nine” (no end card, logo or CTA)"
+  "transition": "cut-free hold into the end card after “forty-nine”"
+ },
+ {
+  "id": "S10-END",
+  "start": 474.36,
+  "end": 480.0,
+  "vo_speaker": "NARRATOR",
+  "vo_text": "",
+  "delivery": "no narration",
+  "visual": "end card: hold on the turned sign ($49 / $42 at the same size), YOU and the customer with the full receipt",
+  "on_screen_text": "PRINTER $49 · REPLACEMENT INK $42 | FICTIONAL PRICES",
+  "camera": "static hold",
+  "sfx": [],
+  "music": "last bars of the original bed return softly (fade in 0.5 s, fade out 2.5 s), same level as the bed",
+  "transition": "cut to black at 8:00"
  }
 ]
