@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+  body { margin: 0; } #f { position: relative; overflow: hidden; background: #EFE6D2;
+    background-image: linear-gradient(rgba(31,43,64,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(31,43,64,.06) 1px, transparent 1px); background-size: 80px 80px; }
+  .c { position: absolute; text-align: center; } .c svg { display: block; }
+  .l { font: 800 24px "JetBrains Mono", monospace; letter-spacing: 3px; color: #1F2B40; margin-top: 14px; text-transform: uppercase; }
+</style></head><body><div id="f"></div>
+<script src="character.js"></script>
+<script>
+  const q = new URLSearchParams(location.search), vert = q.has("vertical"), f = document.getElementById("f");
+  const W = vert ? 1080 : 1920, H = vert ? 1920 : 1080; f.style.width = W + "px"; f.style.height = H + "px";
+  const ex = ["confident", "frozen_smile", "offended", "calculating", "quietly_pleased"];
+  const pos = vert ? [[270, 180], [810, 180], [270, 760], [810, 760], [540, 1340]] : ex.map((_, i) => [192 + i * 384, 330]);
+  ex.forEach((e, i) => { const d = document.createElement("div"); d.className = "c";
+    d.style.left = pos[i][0] - 130 + "px"; d.style.top = pos[i][1] + "px";
+    d.innerHTML = CHAR(e) + `<div class="l">${e.replace("_", " ")}</div>`; f.appendChild(d); });
+</script></body></html>
